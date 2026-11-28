@@ -1,0 +1,401 @@
+{
+  "target_date_jst": "2026-11-28",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年11月28日（土）",
+    "part1_headline": "Reutersによると、イエメンのフーシ派はサウジアラビアの首都リヤドの空港やエネルギー施設を攻撃したと主張し、サウジ側はミサイルを迎撃したと報じられました。詳しい被害・影響は未確認です。",
+    "part1_points": "・Reutersによると、トランプ氏が支援する暗号資産プロジェクトWorld Liberty Financial関連のトークンWLFIが一夜で約50%下落したと報じられ、The Block・CoinDeskも同トークンが記録的な安値まで下落したと伝えました（Reuters、The Block、CoinDesk、11月28日）。\n・補足できる検証済み材料は確認できない。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $2.040兆（¥325.5兆）｜24時間取引高 $409.0億（¥6.53兆）\n・ #BTC：$59,377（約947.2万円）｜24時間比 -0.45%\n　（24時間レンジ $58,851〜$60,200）\n・ #ETH：$1,646（約26.3万円）｜24時間比 -0.55%\n　（24時間レンジ $1,622〜$1,671）\n・ #BNB：$552（約8.80万円）｜24時間比 -0.05%\n・市場心理：Fear & Greed 9（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 58.54%｜ETH 9.86%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年11月29日07:37 JST、USD/JPY ¥159.52",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $4.06M vs Base上ETH/USDC $28.99M｜参考：Base上DEX全体 $9.216億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $46.15億（¥7,362億）｜24時間比 -0.18%｜USDCドミナンス 89.2%\n・ ETH/USDC（Base）参考APR：0.05% 15.91%（TVL $6.99M／24h出来高 $6.09M）｜0.3% 26.61%（TVL $94.20M／24h出来高 $22.89M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年11月29日07:37 JST",
+    "part2_flow": "・【出来事・ニュース】Reutersによると、トランプ氏が支援する暗号資産プロジェクトWorld Liberty Financial関連のトークンWLFIが一夜で大幅に下落したと報じられ、The Block・CoinDeskも同トークンが記録的な安値まで下落したと伝えました（Reuters、The Block、CoinDesk、11月28日） → 【暗号通貨価格】 #BTC -0.45%、 #ETH -0.55%（24時間比）で、同時期はやや軟調な値動きでした。",
+    "lp_comment": "参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは50.48%→15.91%へ低下しました（24時間出来高 -68.55%、TVL -0.21%）。\nBase 0.3%プールの参考APRは90.16%→26.61%へ低下しました（24時間出来高 -70.66%、TVL -0.60%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-0.55%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "暗号資産関連トークンの急落を伝える報道があり、市場心理は不透明感が意識される地合いとなっています。イーサリアムの次期アップグレードに向けたテストネット実施も予定されており、今後の進捗を見極める必要があります。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "WLFI急落とサウジ攻撃主張が焦点",
+  "audit_ledger": [
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
+      "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters",
+      "published_at": "Sat, 28 Nov 2026 20:53:58 GMT",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: フォークランド沖の英国石油活動を巡る国際裁判所の判断で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+      "published_at": "Sat, 28 Nov 2026 20:40:28 GMT",
+      "candidate_id": 2,
+      "verified_by": "Reuters",
+      "decision": "採用",
+      "reason": "B: フーシ派によるリヤド空港・エネルギー施設攻撃の主張とサウジのミサイル迎撃。産油国に関わる軍事行動として優先掲載対象に該当"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+      "published_at": "Sat, 28 Nov 2026 20:31:27 GMT",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 国連特別報告者の入国に関する内容で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS0JyWmFNeGxmNWJlQTlDa1d3cWozaklCSi1jMi1obkNySzBVTXFmUzJwVF8tU3BldXJXQk1nR1ZUeWNpTVJ5c2VCbWdveE9TdWU5UTBUUXo3ZnUyWTdZOWpJMVJaRHhfOGNBYW5IcF96U1lzV3I4YlFDbEVwTGhRdlBPck1LMElHSjBRU2lUWndsNElJSmc?oc=5",
+      "title": "Taiwan's ruling party makes nationwide gains while opposition holds Taipei - Reuters",
+      "published_at": "Sat, 28 Nov 2026 19:54:48 GMT",
+      "candidate_id": 4,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 台湾の地方選挙結果で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5WSF91Y1FKT2dONlQxcUtLei1ZUFhBQzFJeFFnNWdpYnM1cVhhUUVJbzlHQm1LZ0JzUEdfVWp3WGlGRjF6djN0MFV6eWFWRVBUZ21TMmw4UUpDeGhvV0t6eFpHWUlSQjJNcFVSVVc3ZVFCQmdZT1RBUER6QmVVLWlPLVhpSVBFUWsyVllmWGFLelRNSm1EdS1fOVN5RjlDbkFsMU5pTkpWSWN4UW5PRlZlT2pRcm4tWE9MNUZjOV9uNDFhM2VwdlAweFNlQ0h1aVZF?oc=5",
+      "title": "EPA water tests after Iowa blast show no lead contamination of drinking supplies - Reuters",
+      "published_at": "Sat, 28 Nov 2026 19:49:32 GMT",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: アイオワ州の水質検査結果で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
+      "published_at": "Sat, 28 Nov 2026 19:34:42 GMT",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: イランリアルの国内相場下落で、米国市場の金利・為替・流動性への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
+      "title": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
+      "published_at": "Sat, 28 Nov 2026 18:49:20 GMT",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: インドでのMeta本社前抗議で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdlNQSnFsSFVYOVdtWVMwSGpDY0ZtY0RWM3JLM0RZbXVfeTg1YmxubjFQbl8yREZldllMakhIUUh6ZlRneXVjN3pTSmxsbGVHeXV3dFg1enMtWV9LdU80VGlyOUUyM3R4TEVFeEZzZzZPcUNRdGtWd0E5Uzl5R0JvODV4OF9VcDdaTGd6dFBkWldqanJheXRN?oc=5",
+      "title": "Protests highlight violence against women, high living costs in Paris - Reuters",
+      "published_at": "Sat, 28 Nov 2026 18:27:09 GMT",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: パリでの抗議デモに関する内容で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+      "title": "UK pensions department says cyberattack hit services, payments unaffected - Reuters",
+      "published_at": "Sat, 28 Nov 2026 17:22:34 GMT",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 英年金部門へのサイバー攻撃で、支払いへの影響なしと明記されており波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
+      "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
+      "published_at": "Sat, 28 Nov 2026 17:02:37 GMT",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ガザでのドローン攻撃に関する人道報道で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight - Reuters",
+      "published_at": "Sat, 28 Nov 2026 16:46:13 GMT",
+      "candidate_id": 11,
+      "verified_by": "Reuters",
+      "decision": "採用",
+      "reason": "A: トランプ氏支援のWLFIトークンが一夜で約50%急落したとReutersが報道。暗号資産への直接材料として採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
+      "title": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
+      "published_at": "Sat, 28 Nov 2026 09:05:43 GMT",
+      "candidate_id": 12,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: インドの天候・供給要因によるインフレ見通しで、米国市場への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5",
+      "title": "Russia says it downed 1,246 Ukrainian drones overnight - Reuters",
+      "published_at": "Sat, 28 Nov 2026 07:25:00 GMT",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: ロシア・ウクライナの一般的な戦況の記事で、優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTNrOUM2bGxPN1JCeFAyRWhrUlJoQWN3TThQTERfMGp5ZGRXNTRWR3paSlp0NHludEZZN3ZrV0hSeFYtcUNCQlFTSlFPbWVZYTNSdUpDbzYtUXQ4OXFEdFhxeG80THotOF80X0lPNmlyRGhzVnhBMWMwZkU1WXNKa2VJOV9SZUlHUTh0WEJTdUdWNVl3czFab2h0UWV6dGVyMjNYLVdjOWZDNzZuYlJ6YjE3VF9sODRyQk5ndlJNem5xeW5SM3loRV9pcmFDYm9OUFg4R29MS0pIcTZRcURZajE5UVVQdmpP?oc=5",
+      "title": "United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets - Reuters",
+      "published_at": "Sat, 28 Nov 2026 04:01:00 GMT",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別地方銀行の破綻・買収案件で、金利・為替・流動性等への明確な波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MQXdONDZ5Mm4xR1YwdHlRdmVTenBxOW1iSFNRUDEzUmJVN1FlRGJmSUZHdUxqV19DNjNoWm9VLUQwdTh2NlJidXJ5ODdBXzBpU21YN256Vm0?oc=5",
+      "title": "Amplify Bitcoin Max Income Covered Call ETF (BAGY.N) | Stock Price & Latest News - Reuters",
+      "published_at": "Sat, 28 Nov 2026 03:23:25 GMT",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 見出しだけでは「誰が・何を・どこで」を書けない（株価情報のみ）"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "published_at": "Sat, 28 Nov 2026 20:33:47 +0000",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補11のReuters報道と同じWLFI急落の事実を補強する裏取りとして言及のみ（tier3は単独では新規項目の根拠にしない）"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "published_at": "Sat, 28 Nov 2026 19:06:11 +0000",
+      "candidate_id": 17,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ラトビア中銀のビットコイン準備への慎重姿勢で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "published_at": "Sat, 28 Nov 2026 16:01:54 +0000",
+      "candidate_id": 18,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A該当だがtier3単独のため新規項目の根拠にしない（独立2ソース未該当）"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+      "published_at": "Sat, 28 Nov 2026 15:16:48 +0000",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: CZ氏のNetflix番組への反論で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "published_at": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A該当だがtier3単独のため新規項目の根拠にしない（独立2ソース未該当）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Here’s what happened in crypto today",
+      "published_at": "Sat, 28 Nov 2026 13:55:00 +0000",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 日次まとめ記事で個別事実を特定できず、tier3単独のため採用しない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "published_at": "Sat, 28 Nov 2026 13:28:00 +0000",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補11のReuters報道と同じWLFI急落の事実を補強する裏取りとして言及のみ（tier3は単独では新規項目の根拠にしない）"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "published_at": "Sat, 28 Nov 2026 13:02:18 +0000",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 市場心理に関する論評記事で、tier3単独のため採用しない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+      "published_at": "Sat, 28 Nov 2026 10:31:00 +0000",
+      "candidate_id": 24,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A該当だがtier3単独のため新規項目の根拠にしない（独立2ソース未該当）"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "published_at": "Sat, 28 Nov 2026 09:32:51 +0000",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補11のReuters報道と同じWLFI急落の事実を補強する裏取りとして言及のみ（tier3は単独では新規項目の根拠にしない）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+      "published_at": "Sat, 28 Nov 2026 07:43:00 +0000",
+      "candidate_id": 26,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A該当だがtier3単独のため新規項目の根拠にしない（独立2ソース未該当）"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
+      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+      "published_at": "Sat, 28 Nov 2026 04:11:00 +0000",
+      "candidate_id": 27,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ニュースレター形式の市場分析まとめで、tier3単独のため採用しない"
+    }
+  ],
+  "reusable_for_summary": [
+    "イーサリアム開発者らはGlamsterdamアップグレードのHoodiテストネットでの実施を12月15日に予定していると報じられています（The Block、11月27日）。",
+    "ブラジルの証券取引所B3は大手金融機関と共同でレアル連動のステーブルコインを2027年に開始する計画だと報じられています（CoinDesk、11月27日）。"
+  ],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 0
+    },
+    "米財務省": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 5
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 4
+    },
+    "Cointelegraph Japan": {
+      "status": "failed",
+      "detail": "HTTP 410"
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 3
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 50
+    }
+  },
+  "news_candidate_count": 27,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC -0.45%、 #ETH -0.55%（24時間比）",
+  "part1_md": "【対象日】2026年11月28日（土）\n\n【ヘッドライン】\nReutersによると、イエメンのフーシ派はサウジアラビアの首都リヤドの空港やエネルギー施設を攻撃したと主張し、サウジ側はミサイルを迎撃したと報じられました。詳しい被害・影響は未確認です。\n\n【主要なポイント】\n・Reutersによると、トランプ氏が支援する暗号資産プロジェクトWorld Liberty Financial関連のトークンWLFIが一夜で約50%下落したと報じられ、The Block・CoinDeskも同トークンが記録的な安値まで下落したと伝えました（Reuters、The Block、CoinDesk、11月28日）。\n・補足できる検証済み材料は確認できない。\n",
+  "part2_md": "【市場のフロー】\n・【出来事・ニュース】Reutersによると、トランプ氏が支援する暗号資産プロジェクトWorld Liberty Financial関連のトークンWLFIが一夜で大幅に下落したと報じられ、The Block・CoinDeskも同トークンが記録的な安値まで下落したと伝えました（Reuters、The Block、CoinDesk、11月28日） → 【暗号通貨価格】 #BTC -0.45%、 #ETH -0.55%（24時間比）で、同時期はやや軟調な値動きでした。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは50.48%→15.91%へ低下しました（24時間出来高 -68.55%、TVL -0.21%）。\nBase 0.3%プールの参考APRは90.16%→26.61%へ低下しました（24時間出来高 -70.66%、TVL -0.60%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-0.55%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n暗号資産関連トークンの急落を伝える報道があり、市場心理は不透明感が意識される地合いとなっています。イーサリアムの次期アップグレードに向けたテストネット実施も予定されており、今後の進捗を見極める必要があります。\n",
+  "numeric_record_md": "【対象日】2026年11月28日（土）\n\n【主要指標】\n・市場全体：時価総額 $2.040兆（¥325.5兆）｜24時間取引高 $409.0億（¥6.53兆）\n・ #BTC：$59,377（約947.2万円）｜24時間比 -0.45%\n　（24時間レンジ $58,851〜$60,200）\n・ #ETH：$1,646（約26.3万円）｜24時間比 -0.55%\n　（24時間レンジ $1,622〜$1,671）\n・ #BNB：$552（約8.80万円）｜24時間比 -0.05%\n・市場心理：Fear & Greed 9（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 58.54%｜ETH 9.86%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年11月29日07:37 JST、USD/JPY ¥159.52\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $4.06M vs Base上ETH/USDC $28.99M｜参考：Base上DEX全体 $9.216億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $46.15億（¥7,362億）｜24時間比 -0.18%｜USDCドミナンス 89.2%\n・ ETH/USDC（Base）参考APR：0.05% 15.91%（TVL $6.99M／24h出来高 $6.09M）｜0.3% 26.61%（TVL $94.20M／24h出来高 $22.89M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年11月29日07:37 JST\n"
+}
