@@ -1,0 +1,381 @@
+{
+  "target_date_jst": "2026-11-29",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年11月29日（日）",
+    "part1_headline": "Reutersによると、イエメンのフーシ派はサウジアラビアのジッダ港を攻撃したと主張したと報じられました。詳しい被害・影響は未確認です。",
+    "part1_points": "・Reutersによると、サウジアラビアはリヤド空港やエネルギー施設への攻撃をフーシ派が主張したことを受けミサイルを迎撃したと報じられ、湾岸株式市場はフーシ派の脅威を背景に警戒感が高い状態が続いていると伝えられました（Reuters、11月28日・29日）。\n・Reutersによると、OPEC+は2027年の生産方針を巡る主要な決定で協議が難航し、加盟国間の意見対立が浮上したと報じられました（Reuters、11月29日）。\n・補足できる検証済み材料は確認できない。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $2.036兆（¥324.8兆）｜24時間取引高 $492.2億（¥7.85兆）\n・ #BTC：$59,342（約946.6万円）｜24時間比 -0.03%\n　（24時間レンジ $58,179〜$60,928）\n・ #ETH：$1,636（約26.1万円）｜24時間比 -0.57%\n　（24時間レンジ $1,601〜$1,679）\n・ #BNB：$549（約8.76万円）｜24時間比 -0.47%\n・市場心理：Fear & Greed 9（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 58.65%｜ETH 9.83%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年11月30日07:37 JST、USD/JPY ¥159.52",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $4.76M vs Base上ETH/USDC $61.61M｜参考：Base上DEX全体 $6.689億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $46.50億（¥7,418億）｜24時間比 +0.77%｜USDCドミナンス 89.2%\n・ ETH/USDC（Base）参考APR：0.05% 28.59%（TVL $6.93M／24h出来高 $10.86M）｜0.3% 59.91%（TVL $92.77M／24h出来高 $50.75M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年11月30日07:37 JST",
+    "part2_flow": "①【出来事・ニュース】Reutersによると、イエメンのフーシ派はサウジアラビアのジッダ港を攻撃したと主張したと報じられました。詳しい被害・影響は未確認です（Reuters、11月28日・29日） → 【地政学・マクロの変化】サウジアラビアがリヤド空港やエネルギー施設への攻撃をフーシ派が主張したことを受けミサイルを迎撃したと報じられ、湾岸地域の地政学リスクへの警戒感が意識された可能性があります → 【中間市場指標・市場心理】湾岸株式市場ではフーシ派の脅威を背景とした警戒感が続いていると伝えられました → 【暗号通貨価格】 #BTC -0.03%、 #ETH -0.57%（24時間比）で、同時期はやや軟調な値動きでした。\n②【出来事・ニュース】Reutersによると、OPEC+は2027年の生産方針を巡る主要な決定で協議が難航し、加盟国間の意見対立が浮上したと報じられました（Reuters、11月29日） → 【暗号通貨価格】 #BTC -0.03%、 #ETH -0.57%（24時間比）で、同時期は小幅な下落でした。",
+    "lp_comment": "参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは15.91%→28.59%へ上昇しました（24時間出来高 +78.15%、TVL -0.88%）。\nBase 0.3%プールの参考APRは26.61%→59.91%へ上昇しました（24時間出来高 +121.70%、TVL -1.52%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-0.57%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "湾岸地域の地政学リスクやOPEC+の協議難航を背景に、市場全体ではやや警戒的な地合いが続いており、先行きは不透明感が残ります。ビットコイン準備法案やイーサリアムのアップグレード計画など継続的に注目される材料もあり、今後の動向の見極めが必要です。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "BTC・ETHともに小幅軟調",
+  "audit_ledger": [
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0Z5VTBVakVtWW9TOExQT2xsTk5DbWR5eGtxem40eXhNekZ6YjF5OVRkODVWbHBDT3dRd2J0QUE4SnpBSUtMWXJITnllcXU0LVpsM3hGSHE4eExXRGxWbDVXS3BteXRaNlJCTGdTRHh0RHhWdDR3MEI3WUktZkV4Z0lUR0I2Q1QtMlpVeVJzMTBwbl90YU4xQlJwVkMxZmdUTGhraURaU0ZWcE9iYzFGclhIVzRLZXo4S1FwZXpudWpHUmM?oc=5",
+      "title": "NatWest to name former BBVA exec Gomez Bravo as finance chief, Sky News reports - Reuters",
+      "published_at": "Sun, 29 Nov 2026 21:35:51 GMT",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 銀行の人事に関する内容で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhVlZ5MFVOR242WGdKLXZrVFl6cjhDem1lSFVxUkpZSU9EY003OUpNU3ItWkpzSDZtWGo2VEhkM09GcnpXVUFYZlV0eU1kemdBa09jVEZPSXF5WWh3cURwV1BTNml1TUU?oc=5",
+      "title": "Greece shelters hundreds of migrants after boat rescues and arrival surge - Reuters",
+      "published_at": "Sun, 29 Nov 2026 21:08:50 GMT",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 移民・難民に関する内容で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUZ2VVRGTnFPLWRzOWpMRUNCdGRSVG11YUUybWtEN2FwVFNESHJDSm5kSjhLSnp5TERFeDdhZy1xVjVvR195WlRjcFFOb3kydjVxT2xKWF9iZWh5WjlaRVVPVUtSTGMyY2JnT0hYUXJIZU1IaG4wdzFSWThLTmx6UDBZUFhBdklMb3FQOGRfckdmOHBfdXpGSzk1bk1YZw?oc=5",
+      "title": "Tennessee awaits update on injured QB Faizon Brandon - Reuters",
+      "published_at": "Sun, 29 Nov 2026 20:30:26 GMT",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 米国アメフト選手の負傷状況で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
+      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+      "published_at": "Sun, 29 Nov 2026 20:13:53 GMT",
+      "candidate_id": 4,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "B: フーシ派がサウジのジッダ港を攻撃したと主張したとの報道。主要な海上輸送路・港湾に関わる軍事行動の主張として優先掲載対象"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+      "published_at": "Sun, 29 Nov 2026 19:13:52 GMT",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "B: OPEC+の2027年生産方針協議が難航との報道。原油供給見通しに関わる材料として掲載"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sdU9YUFpYemtSMUtFNEl2Z3p1Tm1zRm5vNzVIVDZ0U05rbDlLSmZVTDNWOUxtNW1vb2FCSkNYQmlHcHlKSi1DSkRxSjFxU2hOcDUwMkpvQUFVRnpINjFHUGhjc2QtX2s?oc=5",
+      "title": "Saudi official says Yemen war could end if Houthis agree to peace plan - Reuters",
+      "published_at": "Sun, 29 Nov 2026 19:10:41 GMT",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KVnVXdFJmU1FLYVNCX3d0RllWa25ZUkxpZTlBWTEzalNHeHBZZHhkc2NJN3pfRmVheUV2SUFtVGFfbURmZ0wwaWR6Wm9DUjhyRWxKaXFkN2Y2LWtnakJNZWpqRzhIaGM?oc=5",
+      "title": "It's election day in Spain. The far right may be in sight of power. - Reuters",
+      "published_at": "Sun, 29 Nov 2026 17:33:36 GMT",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: スペインの選挙に関する内容で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSHpCSHdVNnR5SEpFWHFpUGE0LVZzTTZPTE9wVGtFdUtYTXNmU0NDS3BIazZ3T01TWDEySkNYRm40aUp1NEUxMkdWSXZ0ZTk3emhMQ0lmNFZqeG5pTER2Rk4yM0JyZWY3WkZVaDFBM0tDWDJ4aGdBTGxHVDVfMHdqQk1SUGFEZGhoOHFDYy1LV1BVSHN2UGRhcWtLS2ctY2lMQnhQbVhocw?oc=5",
+      "title": "SP Group letter calls for Tata Sons buyback to allow stake sale - Reuters",
+      "published_at": "Sun, 29 Nov 2026 15:56:09 GMT",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: インド企業の株主間の内部文書で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUGNpRnVyMW5nbVgyVlNLdzRVa1p4QmlqY3JTaFZVQXQyZ1FtcksxYmp1YW1Nb3BFVWtqNHpKQnpmRFhiT0lJZXcwTVBkNE92TUhIYjRiSHVKYXhjcHJVejBfSWhtbUdvSjVXM2huZldJVURvTGtNTW10c04?oc=5",
+      "title": "Swiss vote to ban noisy fireworks - Reuters",
+      "published_at": "Sun, 29 Nov 2026 15:49:43 GMT",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: スイスの花火規制の国民投票で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjZjdWZIZVV5OEdoYTJ0YWNoX3duZDJZcC1VYlRBSnFxbmEtSFg5NVkzY01nNTZTUzJZNjRHd3RsUU5HOXFHUHVDcmdaWjZiczhHMVI0dFEyZ243cEZlRGliUHdRMTNXenB6VDZOTEVEZTJWdEVhcXFBVnJnWkdXajVWXzZkdkxxbjVrSkt3?oc=5",
+      "title": "TW0002606001.TRE%5EK19 - | Stock Price & Latest News - Reuters",
+      "published_at": "Sun, 29 Nov 2026 15:19:03 GMT",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別株価情報のみで、「誰が・何を・どこで」を書けない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfbjVDUGxNNjVSaUpUYzZRNm0wN2VxaFV0Q3pKMVdMY1FfeGJFc183Y04xVWFOYjZqRHFvNlloVVdHdEktZmNSMUlKSjh1YTRVNVZJbWVpX0lHZmxOVThiRjZ0eXpITlVHMDd3aERIVnhFNmRmYkVlUzdKRQ?oc=5",
+      "title": "6506ta.TWO - | Stock Price & Latest News - Reuters",
+      "published_at": "Sun, 29 Nov 2026 13:56:10 GMT",
+      "candidate_id": 11,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別株価情報のみで、「誰が・何を・どこで」を書けない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGw1ZFNOYWxYVXh0N1MyWlE2aWFiX1p3SEpBUHN0aGpWYVkwWGEyOGxYNGw3bWJXaEtDUTB5SUNGaFlIbFZZaHRDSzFuRFhMZlRQVFJXSUN1TF9FQlNGeUJjUUY0ZlBQUlV1bVBiY1U4UWFkbjFaM1VzYkItT2JHVw?oc=5",
+      "title": "6506ta.TWO - | Stock Price & Latest News - Reuters",
+      "published_at": "Sun, 29 Nov 2026 13:53:49 GMT",
+      "candidate_id": 12,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 同じtierの候補11と同じ事実（個別株の株価情報）の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG1KQjBVN1dNUXZKZWZKWHRYQmI1WHp4ZVBYZnRBWXdJcEgzYmdFRHJjMEYxWDFFSXFHNzV4Ri1BdnN5dkJpT1FhZ05YZU5mMmhFQkpLSzRGODZMbHVGQXY0aUNoQ0pnbHNBeWxPeDBGOVo0VTRVMWNBNmFscGhZYUZLdGo0M3JLN2JXdDlfT2g5UEhFaGV2cUZVTU14dG91ejlNeDVJaWdiNFZEeVgyTjdMNlVVbVVaOWRkc1ZHS00wTzFpY0g2Tktaaw?oc=5",
+      "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high - Reuters",
+      "published_at": "Sun, 29 Nov 2026 13:11:43 GMT",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+      "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+      "published_at": "Sun, 29 Nov 2026 08:59:43 GMT",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: パキスタン軍のサウジ駐留は軍事行動だが産油施設・海上輸送路への関与が読み取れず優先対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+      "published_at": "Sat, 28 Nov 2026 22:43:55 GMT",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 候補4・ヘッドラインと同じ事実（フーシ派のリヤド空港・エネルギー施設攻撃主張）の重複"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+      "published_at": "Sun, 29 Nov 2026 21:21:22 +0000",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: VC資金配分の個別動向で、tier3単独のため掲載不可（独立2ソース非該当）"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "published_at": "Sun, 29 Nov 2026 19:53:07 +0000",
+      "candidate_id": 17,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: 暗号セキュリティ関連だがtier3単独のため掲載不可（独立2ソース非該当、候補18と内容重複も裏付け不足）"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "published_at": "Sun, 29 Nov 2026 18:27:05 +0000",
+      "candidate_id": 18,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: 暗号セキュリティ関連だがtier3単独のため掲載不可（候補17と同一事実だが共にtier3のみで独立2ソース要件を厳密に満たすか不明瞭）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Here’s what happened in crypto today",
+      "published_at": "Sun, 29 Nov 2026 13:22:00 +0000",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 日次まとめ記事で個別の事実根拠がなく、tier3単独のため掲載不可"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "published_at": "Sun, 29 Nov 2026 13:18:00 +0000",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: 暗号ATM規制の話だがtier3単独報道のため掲載不可（独立2ソース非該当）"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "published_at": "Sun, 29 Nov 2026 12:43:57 +0000",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: CZ氏の個人的なコメントで、tier3単独のため掲載不可"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "AI agents can already move money — who is accountable when they get it wrong?",
+      "published_at": "Sun, 29 Nov 2026 11:30:00 +0000",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: AIエージェントの責任論に関する論評記事で、事実報道ではない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "published_at": "Sun, 29 Nov 2026 10:38:00 +0000",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: BNBチェーンのハッキング事案だがtier3単独報道のため掲載不可（独立2ソース非該当）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "published_at": "Sun, 29 Nov 2026 07:55:00 +0000",
+      "candidate_id": 24,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: マスク氏の計算資源賃貸に関するコメントで、暗号通貨への波及経路を説明できない"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "published_at": "Sat, 28 Nov 2026 22:09:15 +0000",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: Tether株主に関する報道だがtier3単独（The Block）のため掲載不可（独立2ソース非該当）"
+    }
+  ],
+  "reusable_for_summary": [
+    "イーサリアム開発者らがGlamsterdamアップグレードのHoodiテストネットでの実施を12月15日に予定していると報じられています（The Block、Cointelegraph、11月27日。公式発表は未確認）。",
+    "米議会で戦略的ビットコイン準備を法制化する法案が下院委員会を通過し、本会議採決の対象になったと報じられています（CoinDesk、The Block、11月26日。公式発表は未確認）。"
+  ],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 0
+    },
+    "米財務省": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 2
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 5
+    },
+    "Cointelegraph Japan": {
+      "status": "failed",
+      "detail": "HTTP 410"
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 3
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 48
+    }
+  },
+  "news_candidate_count": 25,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC -0.03%、 #ETH -0.57%（24時間比）",
+  "part1_md": "【対象日】2026年11月29日（日）\n\n【ヘッドライン】\nReutersによると、イエメンのフーシ派はサウジアラビアのジッダ港を攻撃したと主張したと報じられました。詳しい被害・影響は未確認です。\n\n【主要なポイント】\n・Reutersによると、サウジアラビアはリヤド空港やエネルギー施設への攻撃をフーシ派が主張したことを受けミサイルを迎撃したと報じられ、湾岸株式市場はフーシ派の脅威を背景に警戒感が高い状態が続いていると伝えられました（Reuters、11月28日・29日）。\n・Reutersによると、OPEC+は2027年の生産方針を巡る主要な決定で協議が難航し、加盟国間の意見対立が浮上したと報じられました（Reuters、11月29日）。\n・補足できる検証済み材料は確認できない。\n",
+  "part2_md": "【市場のフロー】\n①【出来事・ニュース】Reutersによると、イエメンのフーシ派はサウジアラビアのジッダ港を攻撃したと主張したと報じられました。詳しい被害・影響は未確認です（Reuters、11月28日・29日） → 【地政学・マクロの変化】サウジアラビアがリヤド空港やエネルギー施設への攻撃をフーシ派が主張したことを受けミサイルを迎撃したと報じられ、湾岸地域の地政学リスクへの警戒感が意識された可能性があります → 【中間市場指標・市場心理】湾岸株式市場ではフーシ派の脅威を背景とした警戒感が続いていると伝えられました → 【暗号通貨価格】 #BTC -0.03%、 #ETH -0.57%（24時間比）で、同時期はやや軟調な値動きでした。\n②【出来事・ニュース】Reutersによると、OPEC+は2027年の生産方針を巡る主要な決定で協議が難航し、加盟国間の意見対立が浮上したと報じられました（Reuters、11月29日） → 【暗号通貨価格】 #BTC -0.03%、 #ETH -0.57%（24時間比）で、同時期は小幅な下落でした。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは15.91%→28.59%へ上昇しました（24時間出来高 +78.15%、TVL -0.88%）。\nBase 0.3%プールの参考APRは26.61%→59.91%へ上昇しました（24時間出来高 +121.70%、TVL -1.52%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-0.57%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n湾岸地域の地政学リスクやOPEC+の協議難航を背景に、市場全体ではやや警戒的な地合いが続いており、先行きは不透明感が残ります。ビットコイン準備法案やイーサリアムのアップグレード計画など継続的に注目される材料もあり、今後の動向の見極めが必要です。\n",
+  "numeric_record_md": "【対象日】2026年11月29日（日）\n\n【主要指標】\n・市場全体：時価総額 $2.036兆（¥324.8兆）｜24時間取引高 $492.2億（¥7.85兆）\n・ #BTC：$59,342（約946.6万円）｜24時間比 -0.03%\n　（24時間レンジ $58,179〜$60,928）\n・ #ETH：$1,636（約26.1万円）｜24時間比 -0.57%\n　（24時間レンジ $1,601〜$1,679）\n・ #BNB：$549（約8.76万円）｜24時間比 -0.47%\n・市場心理：Fear & Greed 9（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 58.65%｜ETH 9.83%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年11月30日07:37 JST、USD/JPY ¥159.52\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $4.76M vs Base上ETH/USDC $61.61M｜参考：Base上DEX全体 $6.689億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $46.50億（¥7,418億）｜24時間比 +0.77%｜USDCドミナンス 89.2%\n・ ETH/USDC（Base）参考APR：0.05% 28.59%（TVL $6.93M／24h出来高 $10.86M）｜0.3% 59.91%（TVL $92.77M／24h出来高 $50.75M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年11月30日07:37 JST\n"
+}
