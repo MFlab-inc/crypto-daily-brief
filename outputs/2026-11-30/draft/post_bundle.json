@@ -1,0 +1,557 @@
+{
+  "target_date_jst": "2026-11-30",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年11月30日（月）",
+    "part1_headline": "Reutersによると、日本銀行の植田総裁は12月の利上げの可能性が強いことを示唆したと報じられました。また、メキシコ南部で強い地震が発生し、石油大手ペメックスが一部製油施設の操業を停止したと伝えられました。",
+    "part1_points": "・Reutersによると、米国の戦略石油備蓄が1982年以来の低水準まで減少したと報じられました（Reuters、11月30日）。\n・Cointelegraph・CoinDeskによると、Strategy社はMSCI株価指数からの除外を控える中で追加のビットコイン購入を行ったと報じられました（Cointelegraph、CoinDesk、11月30日。公式発表は未確認）。\n・CoinDeskによると、Galaxy Digitalが主導する投資家グループがSkyのstUSDSレンディングプールの凍結解除に向けて資金拠出に合意したとThe Blockも報じました（CoinDesk、The Block、11月30日。公式発表は未確認）。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $2.032兆（¥324.3兆）｜24時間取引高 $695.0億（¥11.09兆）\n・ #BTC：$58,841（約938.8万円）｜24時間比 -0.89%\n　（24時間レンジ $57,777〜$60,566）\n・ #ETH：$1,650（約26.3万円）｜24時間比 +0.82%\n　（24時間レンジ $1,616〜$1,690）\n・ #BNB：$552（約8.80万円）｜24時間比 +0.48%\n・市場心理：Fear & Greed 9（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 58.25%｜ETH 9.93%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月1日07:37 JST、USD/JPY ¥159.54",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $7.31M vs Base上ETH/USDC $109.91M｜参考：Base上DEX全体 $8.608億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $45.69億（¥7,289億）｜24時間比 -1.76%｜USDCドミナンス 89.2%\n・ ETH/USDC（Base）参考APR：0.05% 45.10%（TVL $6.13M／24h出来高 $15.15M）｜0.3% 109.32%（TVL $94.91M／24h出来高 $94.76M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月1日07:37 JST",
+    "part2_flow": "①【出来事・ニュース】Reutersによると、日本銀行の植田総裁は12月の利上げの可能性が強いことを示唆したと報じられました（Reuters、11月30日） → 【地政学・マクロの変化】日本の金融政策正常化が進むとの見方が市場で意識された可能性があります → 【暗号通貨価格】 #BTC -0.89%、 #ETH +0.82%（24時間比）で、同時期はBTCがやや軟調、ETHは小幅な上昇という形でした。\n②【出来事・ニュース】Reutersによると、米国の戦略石油備蓄が1982年以来の低水準まで減少したと報じられました（Reuters、11月30日） → 【地政学・マクロの変化】エネルギー需給の逼迫が意識された可能性があります → 【暗号通貨価格】 #BTC -0.89%、 #ETH +0.82%（24時間比）で、同時期はBTCがやや軟調、ETHは小幅な上昇という形でした。\n③【出来事・ニュース】Cointelegraph・CoinDeskによると、Strategy社はMSCI株価指数からの除外を控える中で追加のビットコイン購入を行ったと報じられました（Cointelegraph、CoinDesk、11月30日。公式発表は未確認） → 【暗号通貨価格】 #BTC -0.89%、 #ETH +0.82%（24時間比）で、同時期はBTCがやや軟調、ETHは小幅な上昇という形でした。",
+    "lp_comment": "参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは28.59%→45.10%へ上昇しました（24時間出来高 +39.59%、TVL -11.50%）。\nBase 0.3%プールの参考APRは59.91%→109.32%へ上昇しました（24時間出来高 +86.71%、TVL +2.31%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比+0.82%と上昇中のため、USDC偏り・上限側レンジ外・反落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "全体として地合いはやや不透明な状況が続いており、日本銀行の金融政策動向や需給を巡る材料の今後の展開について見極めが必要です。週明け以降の関連報道の継続性にも注目が集まります。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "BTC・ETHともに方向感が分かれる展開",
+  "audit_ledger": [
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）［日程更新］",
+      "published_at": "Mon, 30 Nov 2026 17:00:00 +0900",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 国債買入れの四半期日程更新で、金利・為替・流動性等への波及経路を具体的に説明できない"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
+      "title": "決済動向（10月）",
+      "published_at": "Mon, 30 Nov 2026 11:00:00 +0900",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 決済動向の統計公表で、暗号通貨価格への波及経路を説明できない"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm",
+      "title": "学生向けコンテスト「第22回　日銀グランプリ」決勝大会の結果について",
+      "published_at": "Mon, 30 Nov 2026 11:00:00 +0900",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 学生コンテストの結果発表で、金融市場への波及経路を説明できない"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
+      "published_at": "Mon, 30 Nov 2026 10:05:00 +0900",
+      "candidate_id": 4,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: summaryが空で講演の具体的内容が確認できず「誰が・何を」を書けない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+      "title": "Nominations Sent to the Senate",
+      "published_at": "Mon, 30 Nov 2026 20:27:43 +0000",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 大統領の人事指名で、金融市場への波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/",
+      "title": "Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data",
+      "published_at": "Mon, 30 Nov 2026 18:33:40 +0000",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 感謝祭商戦・経済指標の政府広報で、暗号通貨価格への波及経路を具体的に説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+      "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
+      "published_at": "Mon, 30 Nov 2026 17:34:19 +0000",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ファーストレディの行事に関する内容で、金融市場への波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+      "title": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
+      "published_at": "Mon, 30 Nov 2026 14:00:00 +0000",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ホワイトハウスのクリスマス装飾公開で、金融市場への波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス（大統領令等）",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+      "title": "Nominations Sent to the Senate",
+      "published_at": "Mon, 30 Nov 2026 20:27:43 +0000",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 候補5と同一の大統領人事指名の重複内容"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE?oc=5",
+      "title": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets - Reuters",
+      "published_at": "Mon, 30 Nov 2026 21:11:04 GMT",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: サイバーマンデー売上の記事で、金融・暗号通貨市場への明確な波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RPUk9CZTNUWGZzM21qQ1A0TGMxcHBzeTNHSldlRGIxRUJQVjVRTDktNl9RblFFZ1VFTEMxdnZVR2cyamFhNXVjb3l2MnV6b0NhNVJOU2RKZnQtaFhwbjU4aVZUWHp2ZGRxbXdkWEF0QUN2NmRqWEdWLUVCbTkyTUI4dWlSNG9HVlB6RGhhb3dReFNDMVdUQVFIaGpSVzJjcnIxNllaeU1yLU5UWndacDV4ekhZbkk?oc=5",
+      "title": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
+      "published_at": "Mon, 30 Nov 2026 19:31:55 GMT",
+      "candidate_id": 11,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ECB総裁の人事多様性に関する発言で、金融政策・金利への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdE1xMGthaVZlQkJLemxLMkVkYnBMQzZ0Q2VMbV9jV0JCa0VZZlBqOFhaTklnY3o3MUJxWTNEZWU5MUxCRmVHMUtzWS12RzZPM2FYb09qWEc0XzNPYlJuNnE2WFVldkVtVFdBT3pqV1hTSktzZUY1U3R1dzZBMnJvbjB6YUlJa3BEZHBFN05KUTNQWXFyQWdwNl9PcGExWjE0YUk3QmxTQjFQX0tDUUhPZTZHMGFvV2JIbGp3dU9iQnIzZVZua0V3Nw?oc=5",
+      "title": "Powerful quake hits southern Mexico, Pemex halts some refinery units - Reuters",
+      "published_at": "Mon, 30 Nov 2026 19:30:29 GMT",
+      "candidate_id": 12,
+      "verified_by": "Reuters",
+      "decision": "採用",
+      "reason": "B: メキシコ南部での地震とペメックス製油施設の一部停止という産油・精製施設の被害に該当し、原油市場への波及経路を説明できる"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemZ0VjlObG5vbzU4Q1pndEJWeXp2RkJWNTVNekJaRmRFNi1wY0N6WE5kUFVMeDFKOVFzTEpLdHN1Tl83VGdjSnlGZWE2TUg1MXVWaExHVnhUZE1nN0Y2NGdiYmd4LU8yV2V1MmJtZV8wV1hNZkZaRmEwTVhqT05yam1nWk1qN1RJOE9nZ0V3Z2tuUW1QWjhyck1scndTWkZTUnZVUTR2d3ZRWGpncmVIN0NwcTB1UUFVU2o0eHplNA?oc=5",
+      "title": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
+      "published_at": "Mon, 30 Nov 2026 15:49:32 GMT",
+      "candidate_id": 13,
+      "verified_by": "Reuters",
+      "decision": "採用",
+      "reason": "B: 米戦略石油備蓄が1982年以来の低水準という、原油需給・エネルギー市場に関する具体的事実"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGYzOVZVLWdWa3FPc3VZVlJyOFQwNmlIVVVfM3NsWFRUTGNsSjBjcDdfclpjNDBHZDV0cWFLel9oWTUwbTNtLWl2QURRRFlLMjh4clJVdVRDSF9MV05jU2ZLOTdOTWlUcEVZallMeS1OOVNqOFJ4Wi1RWWZyUEIwZm5BYmdPa0hEa1B6OS1MWmp5RXNxbGZkbUs5dHJiYXNRMURPZ2cxVG4?oc=5",
+      "title": "India cuts windfall tax on diesel and jet fuel exports - Reuters",
+      "published_at": "Mon, 30 Nov 2026 15:29:26 GMT",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGwxY3hJT0xaZmphZEQyc1dFUUZtR1dBNjFHSWxobXQ1UkxhU1dvQmtzcTctWFlQeVA3X3lRbk5aS3JrQlgxSzlpQjF5YVc0eTFFREh4ZFNuc1ZyeUlGTUNiRVU2MTVDWlB2LU9ESThZS3VYdEpuMl9xVTg5a0V5N1c4c19JcU9yb3M1VzB2OFFyaFFWbGVxRUozNjhla3dZeHIyWl9hdDJuYVZROFpDbWtoVQ?oc=5",
+      "title": "Bolivia orders military deployment as nationwide strikes kick off - Reuters",
+      "published_at": "Mon, 30 Nov 2026 14:55:43 GMT",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: ボリビアの国内ストライキで、原油・海上輸送路・制裁等の優先対象に当たらず、優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDgwWk5vNzh2WFBPb3hTTjdsTkZkd3ZuYVctSjNzUXpfQmpYM3hsVGYybGFMZGMwbjltNGdiOUY1X2hBd2pvbnUzV0k3aEUtQkl3QkNoV0RVZHNxdGtyOU8wVThtUUZ4Q0NOd0N3UmgyVnlHNDFiTjM1MU9xbVhyS1owVTJTMC04TFdwdDRJSEZaQUJRMDBPTkgzWm9RSDRvYlAtNTlkTHF5Q2Vmb2c?oc=5",
+      "title": "Tehran plans daily power cuts as Iran faces energy shortages - Reuters",
+      "published_at": "Mon, 30 Nov 2026 13:23:13 GMT",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: イランの電力不足に関する内容で、原油供給への直接の波及経路は明確に説明できず、主要なポイントの順位により入らない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHZDcG8tOVVXRk9aTi1EazEwNkJONmRuQTh5UnlQdnczbXFrc1BsZUY4N0ZLNTM4RWFjNldpSmxFTWhidmQ3MHgwX2lqZGpwaVI3UF9zRUFZQ01yVmc5MFNuWmZyQnJ4MlREUkJpM1l6QVdfTmpENVpPekpVeC1lZVpOZDdWaHRTT2ZBUllaWU91Mi1lc05tYlhaRi11ZENCdlE?oc=5",
+      "title": "Russia pledges to import more fuel as shortages worsen - Reuters",
+      "published_at": "Mon, 30 Nov 2026 12:16:30 GMT",
+      "candidate_id": 17,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: ロシアの燃料輸入拡大方針で、主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnVLRDRpNGRkR3BKTFJfbktuNUhzSHJXYlYwcFlwOURzUTJQczJleFAyZlB4RnBoanUwdENDVmQ2dDlJWTMzTUtFel9YeGdvdjY0RzIwUEZGRDJlV19KcThHT1Z2UjZ2Ui11am1BdjBTT05JbHNBeGRIYXZQb0NRQlVTLXBLbENwN2J3azN4RWVRak5oeG14MklKbVB1ajlFeUQ4VTBXZVNGNXNIXzUxLTRVNjVNZVZFZUllZllNZ2V4dUdXaGkycGZCT3E?oc=5",
+      "title": "Iraq's SOMO delays some Basra crude loading to December from November due to over-allocation - Reuters",
+      "published_at": "Mon, 30 Nov 2026 12:14:08 GMT",
+      "candidate_id": 18,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: イラク産原油の積み出し遅延で、主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVpuX0R2eXBuNF9UYWJpS3pGbmExR1dHYXQzQlk5SEcxZVgzUUNQZWpqbDJsRG4xRXZkd3N5VC1iSU5FQS1ldmpPUmZnRTZUd24yZno4Q2lGZmxtbFpOM0JSbXJ0N0NvOHM1bDhvRzIzNHVsdkxTNHduWlB0UEVfLVFBNUxPSnRZcno3azdIcWhKek1kQjQ2OEJjR1JEX3RJXzVrLTh3Y21oSWFGbHg1dQ?oc=5",
+      "title": "Japan, UAE agree to triple joint oil stockpiling capacity in Japan - Reuters",
+      "published_at": "Mon, 30 Nov 2026 10:21:43 GMT",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 日本とUAEの石油備蓄協力拡大で、主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0w5M0tfbU1TQ3JSNGJDTVdCQmFRMXpLWFF3TFB5NXd2VWpFMDFnTkVRS3FxRUtvTEFEdF8yRWFQWHpkMFczdW5jcU9hLWFtcXVqMTREMlA5M183dkowc3NKMFVLWk5qbmgxVWFSN3hiUnd6R1M1d3JjZ0tYbTFJbHFvdXI0QlRXSFFmM1pZT1NFZk1aQXJEMFVld2pVRk1rQ0xyWk9OcVNpQ0ZFZlgyVHh6d19PeXNPbU9FZVU5THIxc1k?oc=5",
+      "title": "Japan petroleum group head says no big changes in 2027 Mideast oil contracts - Reuters",
+      "published_at": "Mon, 30 Nov 2026 07:01:00 GMT",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 中東原油契約に関する業界団体代表の発言で、主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVZuZVJxSVd4SkhOdEpXTFR6OV9kVDJYOGpmdkxvY2NXVWZrUV9GYy1POTh5RXlxRkRsMGtCaGxLRkEzaXBiV3ZqdEpxOElLMEhzZDBDRElxa3pONF9jV0RYU214QW5CZEo4TnNkNTVpVWZsUkpvQXRFOHpzRUZZdGhDWHdyN0o2SkxkNU9FR0tnWkxvbXNCcm1iQUFaazEtSjhaUlItY1ViOG5mbGJDVDV2RXhJeGFJ?oc=5",
+      "title": "Nigeria's Dangote oil refinery raises $2 billion in Africa's biggest IPO - Reuters",
+      "published_at": "Mon, 30 Nov 2026 06:45:00 GMT",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ナイジェリア製油所のIPOに関する内容で、市場全体への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
+      "title": "Gold heads for third monthly drop on higher dollar and rate-hike bets - Reuters",
+      "published_at": "Mon, 30 Nov 2026 03:50:00 GMT",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 金価格の月間下落見通しで、主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
+      "title": "Oil falls and marks first monthly loss since June on Middle East exports - Reuters",
+      "published_at": "Mon, 30 Nov 2026 01:43:00 GMT",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 原油の月間下落に関する内容で、候補13と同様の原油材料のため順位により入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
+      "title": "BOJ chief signals strong chance of December rate hike - Reuters",
+      "published_at": "Mon, 30 Nov 2026 01:26:00 GMT",
+      "candidate_id": 24,
+      "verified_by": "Reuters",
+      "decision": "採用",
+      "reason": "B: 日銀総裁が12月の利上げの可能性が強いことを示唆したという金融政策材料で、為替・金利への波及経路を説明できる"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "published_at": "Mon, 30 Nov 2026 21:08:37 +0000",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独の量子暗号に関する研究発表で、暗号通貨市場への直接の波及経路が薄く単独では掲載不可"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "published_at": "Mon, 30 Nov 2026 20:38:01 +0000",
+      "candidate_id": 26,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のAI暗号研究記事で、ビットコイン・イーサリアムに影響なしとする内容のため項目化しない"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+      "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+      "published_at": "Mon, 30 Nov 2026 19:30:11 +0000",
+      "candidate_id": 27,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独のマイニング・AI関連株の記事で、単独では掲載不可"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+      "published_at": "Mon, 30 Nov 2026 19:26:45 +0000",
+      "candidate_id": 28,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独のXRPレジャー上のトークン化ファンド成長記事で、単独では掲載不可"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+      "published_at": "Mon, 30 Nov 2026 19:09:31 +0000",
+      "candidate_id": 29,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独のAIショッピングエージェントに関する記事で、単独では掲載不可"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+      "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+      "published_at": "Mon, 30 Nov 2026 18:03:17 +0000",
+      "candidate_id": 30,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独のWorld Liberty Financialに関する予測記事で、単独では掲載不可"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+      "published_at": "Mon, 30 Nov 2026 17:12:32 +0000",
+      "candidate_id": 31,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独の市況解説記事で、単独では掲載不可（値動きの記述は市場のフローで扱う）"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+      "published_at": "Mon, 30 Nov 2026 17:02:15 +0000",
+      "candidate_id": 32,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独の量子耐性署名提案に関する記事で、単独では掲載不可"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+      "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+      "published_at": "Mon, 30 Nov 2026 16:50:00 +0000",
+      "candidate_id": 33,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独のWorld Liberty Financialの負債に関する分析記事で、単独では掲載不可"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "published_at": "Mon, 30 Nov 2026 16:47:12 +0000",
+      "candidate_id": 34,
+      "verified_by": "独立2ソース（CoinDesk・The Block）",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: Galaxy Digital主導でSkyのstUSDSプール凍結解除に向けた資金拠出合意という事実を、CoinDeskとThe Blockが独立して報じている"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
+      "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
+      "published_at": "Mon, 30 Nov 2026 16:30:24 +0000",
+      "candidate_id": 35,
+      "verified_by": "独立2ソース（CoinDesk・The Block）",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: 候補34と同一事実（Galaxy主導のSKYトークン購入によるstUSDSプール補填）を別媒体が報道"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+      "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
+      "published_at": "Mon, 30 Nov 2026 15:53:47 +0000",
+      "candidate_id": 36,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 意見記事（弁護士によるオピニオン）で事実報道ではなく、独立2ソース規定の対象外"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+      "published_at": "Mon, 30 Nov 2026 15:50:02 +0000",
+      "candidate_id": 37,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独のDeFi Developmentのソラナ買い増しに関する記事で、単独では掲載不可"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "published_at": "Mon, 30 Nov 2026 15:25:16 +0000",
+      "candidate_id": 38,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独のマレーシア初のビットコインETFに関する記事で、単独では掲載不可"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "published_at": "Mon, 30 Nov 2026 15:08:11 +0000",
+      "candidate_id": 39,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(f): tier3単独のラテンアメリカにおける暗号決済の解説記事で、単独では掲載不可"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+      "published_at": "Mon, 30 Nov 2026 13:21:58 +0000",
+      "candidate_id": 40,
+      "verified_by": "独立2ソース（Cointelegraph・CoinDesk）",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: StrategyがMSCI指数除外を控えビットコインを追加購入したという事実を、CointelegraphとCoinDeskが独立して報じている"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+      "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+      "published_at": "Mon, 30 Nov 2026 12:37:47 +0000",
+      "candidate_id": 41,
+      "verified_by": "独立2ソース（Cointelegraph・CoinDesk）",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: 候補40と同一事実（StrategyのMSCI指数除外に伴うビットコイン購入）を別媒体が報道"
+    },
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+      "title": "Bitcoin on course to close worst month since June 2022",
+      "published_at": "Mon, 30 Nov 2026 11:30:00 +0000",
+      "candidate_id": 42,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(d): 主要なポイントの順位により上限4項目に入らない（順位外・市況解説のため値動きの記述は市場のフローで扱う）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+      "published_at": "Mon, 30 Nov 2026 10:19:57 +0000",
+      "candidate_id": 43,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "(d): 候補42と同様の市況解説記事で、主要なポイントの順位により上限4項目に入らない（順位外）"
+    }
+  ],
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 4
+    },
+    "米財務省": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 4
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 1
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 17
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 15
+    },
+    "Cointelegraph Japan": {
+      "status": "failed",
+      "detail": "HTTP 410"
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 19,
+      "kept_count": 9
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 50
+    }
+  },
+  "news_candidate_count": 43,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC -0.89%、 #ETH +0.82%（24時間比）",
+  "part1_md": "【対象日】2026年11月30日（月）\n\n【ヘッドライン】\nReutersによると、日本銀行の植田総裁は12月の利上げの可能性が強いことを示唆したと報じられました。また、メキシコ南部で強い地震が発生し、石油大手ペメックスが一部製油施設の操業を停止したと伝えられました。\n\n【主要なポイント】\n・Reutersによると、米国の戦略石油備蓄が1982年以来の低水準まで減少したと報じられました（Reuters、11月30日）。\n・Cointelegraph・CoinDeskによると、Strategy社はMSCI株価指数からの除外を控える中で追加のビットコイン購入を行ったと報じられました（Cointelegraph、CoinDesk、11月30日。公式発表は未確認）。\n・CoinDeskによると、Galaxy Digitalが主導する投資家グループがSkyのstUSDSレンディングプールの凍結解除に向けて資金拠出に合意したとThe Blockも報じました（CoinDesk、The Block、11月30日。公式発表は未確認）。\n",
+  "part2_md": "【市場のフロー】\n①【出来事・ニュース】Reutersによると、日本銀行の植田総裁は12月の利上げの可能性が強いことを示唆したと報じられました（Reuters、11月30日） → 【地政学・マクロの変化】日本の金融政策正常化が進むとの見方が市場で意識された可能性があります → 【暗号通貨価格】 #BTC -0.89%、 #ETH +0.82%（24時間比）で、同時期はBTCがやや軟調、ETHは小幅な上昇という形でした。\n②【出来事・ニュース】Reutersによると、米国の戦略石油備蓄が1982年以来の低水準まで減少したと報じられました（Reuters、11月30日） → 【地政学・マクロの変化】エネルギー需給の逼迫が意識された可能性があります → 【暗号通貨価格】 #BTC -0.89%、 #ETH +0.82%（24時間比）で、同時期はBTCがやや軟調、ETHは小幅な上昇という形でした。\n③【出来事・ニュース】Cointelegraph・CoinDeskによると、Strategy社はMSCI株価指数からの除外を控える中で追加のビットコイン購入を行ったと報じられました（Cointelegraph、CoinDesk、11月30日。公式発表は未確認） → 【暗号通貨価格】 #BTC -0.89%、 #ETH +0.82%（24時間比）で、同時期はBTCがやや軟調、ETHは小幅な上昇という形でした。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは28.59%→45.10%へ上昇しました（24時間出来高 +39.59%、TVL -11.50%）。\nBase 0.3%プールの参考APRは59.91%→109.32%へ上昇しました（24時間出来高 +86.71%、TVL +2.31%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比+0.82%と上昇中のため、USDC偏り・上限側レンジ外・反落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n全体として地合いはやや不透明な状況が続いており、日本銀行の金融政策動向や需給を巡る材料の今後の展開について見極めが必要です。週明け以降の関連報道の継続性にも注目が集まります。\n",
+  "numeric_record_md": "【対象日】2026年11月30日（月）\n\n【主要指標】\n・市場全体：時価総額 $2.032兆（¥324.3兆）｜24時間取引高 $695.0億（¥11.09兆）\n・ #BTC：$58,841（約938.8万円）｜24時間比 -0.89%\n　（24時間レンジ $57,777〜$60,566）\n・ #ETH：$1,650（約26.3万円）｜24時間比 +0.82%\n　（24時間レンジ $1,616〜$1,690）\n・ #BNB：$552（約8.80万円）｜24時間比 +0.48%\n・市場心理：Fear & Greed 9（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 58.25%｜ETH 9.93%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月1日07:37 JST、USD/JPY ¥159.54\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $7.31M vs Base上ETH/USDC $109.91M｜参考：Base上DEX全体 $8.608億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $45.69億（¥7,289億）｜24時間比 -1.76%｜USDCドミナンス 89.2%\n・ ETH/USDC（Base）参考APR：0.05% 45.10%（TVL $6.13M／24h出来高 $15.15M）｜0.3% 109.32%（TVL $94.91M／24h出来高 $94.76M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月1日07:37 JST\n"
+}
