@@ -1,0 +1,536 @@
+{
+  "target_date_jst": "2026-12-04",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年12月4日（金）",
+    "part1_headline": "Reutersによると、大手テクノロジー企業による暗号解読技術への警告を背景に投資家心理が悪化し、暗号資産の時価総額が2兆ドルを下回ったと報じられました。ビットコインは節目の5万ドルを割り込んだと伝えられています。",
+    "part1_points": "・Reutersによると、ステーブルコイン発行体が保有する米国債について、今回の暗号資産市場の混乱が償還急増による保有解消にはつながりにくいとの見方が示されたと報じられました（Reuters、12月4日）。\n・Reutersによると、ウクライナの同盟国がロシア向け燃料輸送を妨げる追加制裁を検討していると報じられました（Reuters、12月4日）。\n・Reutersによると、11月の米雇用統計は市場予想より弱い結果となり、利上げ観測がやや後退したと報じられました。一方で金価格は週間ベースで上昇が続いたと伝えられています（Reuters、12月4日）。\n・The Block・Cointelegraphによると、Metaplanetが年内10万BTC保有目標を撤回し、保有ビットコインの一部売却を検討していると報じられました（The Block、Cointelegraph、12月4日。公式発表は未確認）。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $1.749兆（¥281.1兆）｜24時間取引高 $1496.0億（¥24.05兆）\n・ #BTC：$47,937（約770.5万円）｜24時間比 -11.12%\n　（24時間レンジ $47,410〜$54,263）\n・ #ETH：$1,496（約24.0万円）｜24時間比 -8.82%\n　（24時間レンジ $1,484〜$1,649）\n・ #BNB：$472（約7.59万円）｜24時間比 -10.19%\n・市場心理：Fear & Greed 3（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 55.25%｜ETH 10.47%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月5日07:37 JST、USD/JPY ¥160.74",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $16.97M vs Base上ETH/USDC $221.71M｜参考：Base上DEX全体 $22.026億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $39.33億（¥6,323億）｜24時間比 -6.80%｜USDCドミナンス 85.7%\n・ ETH/USDC（Base）参考APR：0.05% 102.23%（TVL $5.22M／24h出来高 $29.23M）｜0.3% 224.91%（TVL $93.71M／24h出来高 $192.48M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月5日07:37 JST",
+    "part2_flow": "①【出来事・ニュース】Reutersによると、大手テクノロジー企業による暗号解読技術への警告を背景に投資家心理が悪化し、暗号資産の時価総額が2兆ドルを下回ったと報じられました（Reuters、12月4日） → 【地政学・マクロの変化】量子コンピューターによる暗号解読リスクが市場で改めて意識された可能性がある変化として受け止められました → 【中間市場指標・市場心理】Reutersによれば、ステーブルコイン発行体が保有する米国債について償還急増による保有解消にはつながりにくいとの見方が示され、過度なリスク回避の広がりには一定の歯止めがかかった可能性があります → 【暗号通貨価格】 #BTC -11.12%、 #ETH -8.82%（24時間比）で、同時期は一時的に下落幅が拡大した後、下げ幅をやや縮小する場面もみられました。\n②【出来事・ニュース】Reutersによると、11月の米雇用統計は市場予想より弱い結果となり、利上げ観測がやや後退したと報じられました（Reuters、12月4日） → 【地政学・マクロの変化】雇用の鈍化を受けて金融引き締めペースが和らぐとの見方が意識された可能性がある一方、金価格の週間上昇が伝えられる中で安全資産への資金シフトも意識された可能性があります → 【中間市場指標・市場心理】金価格の週間上昇が伝えられ、リスク回避的な心理が一部で強まった可能性があります → 【暗号通貨価格】 #BTC -11.12%、 #ETH -8.82%（24時間比）で、同時期は値幅の大きい展開となり、下落基調の中で一時的な下げ渋りもみられました。\n③【出来事・ニュース】The Block・Cointelegraphによると、Metaplanetが年内10万BTC保有目標を撤回し、保有ビットコインの一部売却を検討していると報じられました（The Block、Cointelegraph、12月4日。公式発表は未確認） → 【暗号通貨価格】 #BTC -11.12%、 #ETH -8.82%（24時間比）で、同時期は下落基調が続く中で値動きの荒い展開となりました。",
+    "lp_comment": "参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは181.99%→102.23%へ低下しました（24時間出来高 -46.62%、TVL -4.97%）。\nBase 0.3%プールの参考APRは343.29%→224.91%へ低下しました（24時間出来高 -38.80%、TVL -6.59%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-8.82%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "暗号解読リスクを巡る報道や大口保有企業の方針転換観測が重なり、投資家心理は悪化した模様で、地合いは不安定な状態が続いています。米雇用統計を受けた金融政策見通しの変化もあり、今後の指標や関連企業の公式発表を見極める必要がありそうです。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "BTC・ETHともに急落、心理的節目を割り込む",
+  "audit_ledger": [
+    {
+      "source": "SEC",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "published_at": "Fri, 04 Dec 2026 08:55:00 -0500",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: Nasdaqの上場審査違反に関する行政処分で、暗号通貨・金融市場全体への波及経路を説明できない"
+    },
+    {
+      "source": "SEC",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "published_at": "Fri, 04 Dec 2026 06:47:02 -0500",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別企業の詐欺訴追で、暗号通貨・金利等への波及経路を説明できない"
+    },
+    {
+      "source": "FRB",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "published_at": "Fri, 4 Dec 2026 21:30:00 GMT",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別銀行の合併・業務認可で、暗号通貨市場への波及経路を説明できない"
+    },
+    {
+      "source": "OCC",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-111.html",
+      "title": "Comptroller Statement on FFIEC Final Recommendation to Make Changes to the Uniform Financial Institutions Rating System",
+      "published_at": "4 Dec 2026 15:30:00 -0500",
+      "candidate_id": 4,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 銀行監督の評価制度（CAMELS）の見直しで、金融政策・金利の見通しとの関係が薄い"
+    },
+    {
+      "source": "CFTC",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+      "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
+      "published_at": "Fri, 04 Dec 2026 15:07:03 +0000",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 予測市場の公益性判断基準に関する最終規則だが、手続き的な発表のため不採用"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+      "title": "Presidential Message on Hanukkah",
+      "published_at": "Fri, 04 Dec 2026 20:00:00 +0000",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ハヌカに関する大統領声明で、波及経路を説明できない一般ニュース"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/",
+      "title": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
+      "published_at": "Fri, 04 Dec 2026 19:49:38 +0000",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 不法移民のトラック運転手取締りに関する発表で、波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
+      "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
+      "published_at": "Fri, 04 Dec 2026 01:39:15 +0000",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 許認可改革法案の署名に関する発表で、暗号通貨・金利等への直接の波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
+      "title": "Presidential Message on National Impaired Driving Prevention Month",
+      "published_at": "Thu, 03 Dec 2026 22:45:13 +0000",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 飲酒運転防止月間に関する大統領声明で、波及経路を説明できない一般ニュース"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
+      "published_at": "Fri, 04 Dec 2026 21:19:22 GMT",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 同じtierの候補12と同じ事実（FRB利上げ観測と株式市場への影響）の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries - Reuters",
+      "published_at": "Fri, 04 Dec 2026 19:24:13 GMT",
+      "candidate_id": 11,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、金相場の記事）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+      "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+      "published_at": "Fri, 04 Dec 2026 18:46:33 GMT",
+      "candidate_id": 12,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "B: Reuters報道によるFRB利上げ観測の強まりと米雇用統計の結果を根拠に採用。候補22と統合して記述"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDc5d19TR3QtWXhMNE1PcnAxMUQtYmQtQm8zRkg3MnNSX1pobElQNXF0anNlaDQwa210QkdUekVua1RqT3RXVFY0RURjLS1NYXNXYXRnTU5UZVNXTnRfUmNyc0IzSTNoclJwWFdIT0dDLTd4U3dvQV96RHhWRkdsZWh6UHpEWGlXbEg3VjRaUTMtZUdocFlJOW5fMS1RVjk5WFI0VkJIZEoxYTNHdjdlTUxNYnI?oc=5",
+      "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - Reuters",
+      "published_at": "Fri, 04 Dec 2026 16:26:57 GMT",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "A: Reuters報道によるステーブルコイン発行体の米国債保有に関する分析を根拠に採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWThYUllZUS1reENwMi1VRm91STNPQmtfX0dnUVBuazd0Uk1fLWZYRXp3Qkh3TW81eDg5ZFV4SjlLS2dUZ1VqTlRzYm5zQkh6STlSbFZMYVhhZ2ItRGxMX29UT3o0c2luTHotT3Q1U2p1S0sybzJZZzZFNlhXQ2dSYkZYVmRUdGFUdXBabVA5dFkxMWdHV3loMUdYUHpsWGs?oc=5",
+      "title": "US consumer sentiment improves further in early December - Reuters",
+      "published_at": "Fri, 04 Dec 2026 15:55:28 GMT",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、消費者信頼感の記事）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+      "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
+      "published_at": "Fri, 04 Dec 2026 15:15:47 GMT",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "A: Reuters報道によるビットコイン価格急落と量子コンピューター警告を根拠にヘッドラインの主材料として採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
+      "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
+      "published_at": "Fri, 04 Dec 2026 14:40:07 GMT",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "B: Reuters報道によるウクライナ同盟国の対ロシア燃料輸送制裁検討（主要国の制裁）を根拠に採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDFIOHNTbk90RlFpS0JGNlRLTEJHOU9nSHdrbGZjaTlrajdnenpHRm40WmxkX2pxOXhtcVEzS1d1VmdCUXNNWGxMU2M3WGtMT1VrVWNES3dWekcwbms0NExBWFg0RlBMRzBpaGV5V2xpNDNhVXhzYXZIODM5ckhpOGw2SWREeGwwNjJ4RnNvZnlCOUJHLWFzNnp6TmcxRFFYZG8tX3hrX1ZvN2V2dmIzUEJ3aWZjT2ZkY1I3cA?oc=5",
+      "title": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes - Reuters",
+      "published_at": "Fri, 04 Dec 2026 12:14:19 GMT",
+      "candidate_id": 17,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、MMF資金流入の記事）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
+      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
+      "published_at": "Fri, 04 Dec 2026 10:43:47 GMT",
+      "candidate_id": 18,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: インド中銀の利上げとインド株式市場の記事で、暗号通貨市場への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+      "published_at": "Fri, 04 Dec 2026 08:13:30 GMT",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "A: Reuters報道による暗号資産時価総額2兆ドル割れを根拠にヘッドラインの主材料として採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSmh2endJTjZqTk5OcDlCeE94dUtEMGxhdWxrRDJUSElFbER5OHNISGtlWGJ2LVhuNE1XTV9ZRW13SWZ6el9VOXpjTi1xc20teGhxRnJ2U2xGNmRRNlFFdUhIb3Q3N0JvSTNqanJnWms0c1RDcGI0cEs5YmhmLWNjcEZHS3ZZUHFhRzdHUkVWS0xhcWRreUsxeUpkWmlYX3RvdTlfWko1SUo3YjNWak9TNU85NW8ycWJQcTNqcGlvalRDQQ?oc=5",
+      "title": "Argentina sanctions four more companies, funds over Falklands oil project - Reuters",
+      "published_at": "Fri, 04 Dec 2026 06:21:24 GMT",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: アルゼンチンによるフォークランド石油事業関連企業への制裁で、主要な海上輸送路や産油国に関わる軍事行動に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFN6SlRlZ2xnd2ZNMWtTdUFMVzIweWI5Rk9yakdpMXhpZ1ptNlRaME9NZXVQWF9qbk5KWlEtcWpqLWZ6QkxGZmVwNWQzQ2RQdFNwX1BUVUEwX1pNb1dkbmlYZVY2LUl4ZU82LXZDaE9uQ2VGSi1yQXdEZnFfQ0RLcXpZYw?oc=5",
+      "title": "Morning Bid: From AI jitters to crypto nerves - Reuters",
+      "published_at": "Fri, 04 Dec 2026 05:56:37 GMT",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: AI懸念と暗号資産市場に関する概況記事（モーニングビッド）で、候補15・19と同じ事実の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGdsdkdKQWI2bWdMQ0xOVHE2blBMdXdmR1N4Ry10RExINTFNMnFELXJRbklzc1dwX1JNazdUd2NhVjhWYjlVa21jX0JROUxJMC1ZMVNnN0VCeUhodW5XOWN5YUJacTU4QXVCbzdDS002bXJTT1lPWlBiejE0aTJmNUVDOVVoU1B1RHFVTUxmMXZaczFqTjNsOC1iRzFRU3BzZnE4NVBhVTNiUk1ia2JSa2tn?oc=5",
+      "title": "Slower pace of US job growth anticipated in November after October's surge - Reuters",
+      "published_at": "Fri, 04 Dec 2026 05:04:08 GMT",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "B: Reuters報道による米雇用統計の結果（10月からの伸び鈍化見通し）を根拠に採用。候補12と統合して記述"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENLOWRXU1NkRUpHZGxDUjF3Qi11V25SeVljd0pFVS0xdVBocnZwaWpRcnNZMVRRZkRKekh4eGlPTmVUY0JncENKRG5xZnE0X2VQR2QzbXJSR29fbldybmhPTTl3eGFqR3p6SkRIWjhEUmVsdFZTcy12RTBDb1p6TnByX2Rmbl9pRElKZDUtZjFBM0RPblA4dkxiRnZuTXZ1TzdQeW9pbVktVVIwUnVySlRuLUNxbDd3Q1Rkdm5R?oc=5",
+      "title": "China's central bank to assess AI impact, keep policy supportive - Reuters",
+      "published_at": "Fri, 04 Dec 2026 01:44:19 GMT",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 中国人民銀行のAI影響評価と緩和的政策維持の記事で、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaHhFWkxKbHZQeHRtZVozZ01RLVB6dy00M0lqN2VIbDRleXltLWJEM0FNN1pyVXdMSnYzbE5vT2FJX2xlaW51VTNEQ3NBSzF4a2Ryd3FEVlQ2UzhKZDVCeUpzWXdRcXdxZnliOUc4SnhBV1RjQ0VBYUU4ekpkQUsySFdmVnd5aF9wZEVqYXZCRVZoa0pCWlZnSVlRMVkyREx5SV9hV185RGFTRG52ckpha2s2d2VnRHg4T205Y1ExVTNIdXRPVGZ5blBJV19mdw?oc=5",
+      "title": "Indonesia central bank remains in the market to stabilise rupiah after new record low - Reuters",
+      "published_at": "Fri, 04 Dec 2026 01:40:39 GMT",
+      "candidate_id": 24,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: インドネシア中銀のルピア安定化に向けた為替介入の記事で、波及経路を説明できない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "published_at": "Fri, 04 Dec 2026 21:48:33 +0000",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 見出しだけでは「誰が・何を・どこで」を超える裏付けが乏しく、tier1・tier2の裏取りも無い単独報道"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "published_at": "Fri, 04 Dec 2026 21:46:45 +0000",
+      "candidate_id": 26,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: フィデリティによるNEAR・HyperliquidのETF申請だが、tier1・tier2の裏付けおよび独立2ソースが無い単独報道"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+      "published_at": "Fri, 04 Dec 2026 21:18:52 +0000",
+      "candidate_id": 27,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: Binanceによるセキュリティ警告だが、tier1・tier2の裏付けおよび独立2ソースが無い単独報道"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+      "published_at": "Fri, 04 Dec 2026 20:39:45 +0000",
+      "candidate_id": 28,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: Solana幹部へのインタビュー記事で、波及経路を説明できない論評・分析"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "published_at": "Fri, 04 Dec 2026 20:37:43 +0000",
+      "candidate_id": 29,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: 民主党によるWLF銀行認可取消要求の動きだが、tier1・tier2の裏付けおよび独立2ソースが無い単独報道"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "published_at": "Fri, 04 Dec 2026 20:15:03 +0000",
+      "candidate_id": 30,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: ビットコイン取引所流入急増に関する分析記事だが、tier1・tier2の裏付けおよび独立2ソースが無い単独報道"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Token Terminal to acquire Artemis’ crypto data business",
+      "published_at": "Fri, 04 Dec 2026 19:52:10 +0000",
+      "candidate_id": 31,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: Token TerminalによるArtemis買収だが、tier1・tier2の裏付けおよび独立2ソースが無い単独報道"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+      "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+      "published_at": "Fri, 04 Dec 2026 19:40:40 +0000",
+      "candidate_id": 32,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: AI脅威に関する暗号資産幹部の見解を伝える論評記事で、事実報道ではなく意見・分析"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "published_at": "Fri, 04 Dec 2026 19:15:59 +0000",
+      "candidate_id": 33,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: ビットコイン価格急落と清算額に関する記事だが、tier1・tier2の裏付けおよび独立2ソースが無い単独報道"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "published_at": "Fri, 04 Dec 2026 18:22:11 +0000",
+      "candidate_id": 34,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: スタンダードチャータードによる価格予想引き下げで、意見・予想であり事実報道ではない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "published_at": "Fri, 04 Dec 2026 17:48:49 +0000",
+      "candidate_id": 35,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 候補5・38と同じ事実（CFTCの予測市場公益性テスト規則）の重複で、tier1・tier2の裏付けはあるがtier3単独の新規項目にはしない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "published_at": "Fri, 04 Dec 2026 17:18:57 +0000",
+      "candidate_id": 36,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 候補12・22と同じ事実（11月雇用統計とFRB利上げ観測）の重複"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "published_at": "Fri, 04 Dec 2026 17:02:57 +0000",
+      "candidate_id": 37,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: 雇用統計弱含みを受けた株式・ビットコイン動向の分析記事だが、tier1・tier2の裏付けおよび独立2ソースが無い単独報道"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+      "title": "CFTC moves to cement sports betting oversight with public interest rule",
+      "published_at": "Fri, 04 Dec 2026 16:49:11 +0000",
+      "candidate_id": 38,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 候補5と同じ事実（CFTCの予測市場公益性テスト最終規則）の重複"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+      "published_at": "Fri, 04 Dec 2026 16:28:51 +0000",
+      "candidate_id": 39,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "A: ビットコインの耐量子暗号アップグレードに関する支持の動きだが、tier1・tier2の裏付けおよび独立2ソースが無い単独報道"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "published_at": "Fri, 04 Dec 2026 07:52:32 +0000",
+      "candidate_id": 40,
+      "verified_by": "",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: Cointelegraph・The Blockの独立2ソースにより、Metaplanetの10万BTC目標撤回と一部売却検討の事実を確認し採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+      "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+      "published_at": "Fri, 04 Dec 2026 07:25:25 +0000",
+      "candidate_id": 41,
+      "verified_by": "",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: The Block・Cointelegraphの独立2ソースにより、Metaplanetの10万BTC目標撤回と一部売却検討の事実を確認し採用"
+    }
+  ],
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 2
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 1
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 1
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 1
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 0
+    },
+    "米財務省": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 4
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "failed",
+      "detail": "HTTP 429"
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 20
+    },
+    "Cointelegraph Japan": {
+      "status": "failed",
+      "detail": "HTTP 410"
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 17
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 50
+    }
+  },
+  "news_candidate_count": 41,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC -11.12%、 #ETH -8.82%（24時間比）",
+  "part1_md": "【対象日】2026年12月4日（金）\n\n【ヘッドライン】\nReutersによると、大手テクノロジー企業による暗号解読技術への警告を背景に投資家心理が悪化し、暗号資産の時価総額が2兆ドルを下回ったと報じられました。ビットコインは節目の5万ドルを割り込んだと伝えられています。\n\n【主要なポイント】\n・Reutersによると、ステーブルコイン発行体が保有する米国債について、今回の暗号資産市場の混乱が償還急増による保有解消にはつながりにくいとの見方が示されたと報じられました（Reuters、12月4日）。\n・Reutersによると、ウクライナの同盟国がロシア向け燃料輸送を妨げる追加制裁を検討していると報じられました（Reuters、12月4日）。\n・Reutersによると、11月の米雇用統計は市場予想より弱い結果となり、利上げ観測がやや後退したと報じられました。一方で金価格は週間ベースで上昇が続いたと伝えられています（Reuters、12月4日）。\n・The Block・Cointelegraphによると、Metaplanetが年内10万BTC保有目標を撤回し、保有ビットコインの一部売却を検討していると報じられました（The Block、Cointelegraph、12月4日。公式発表は未確認）。\n",
+  "part2_md": "【市場のフロー】\n①【出来事・ニュース】Reutersによると、大手テクノロジー企業による暗号解読技術への警告を背景に投資家心理が悪化し、暗号資産の時価総額が2兆ドルを下回ったと報じられました（Reuters、12月4日） → 【地政学・マクロの変化】量子コンピューターによる暗号解読リスクが市場で改めて意識された可能性がある変化として受け止められました → 【中間市場指標・市場心理】Reutersによれば、ステーブルコイン発行体が保有する米国債について償還急増による保有解消にはつながりにくいとの見方が示され、過度なリスク回避の広がりには一定の歯止めがかかった可能性があります → 【暗号通貨価格】 #BTC -11.12%、 #ETH -8.82%（24時間比）で、同時期は一時的に下落幅が拡大した後、下げ幅をやや縮小する場面もみられました。\n②【出来事・ニュース】Reutersによると、11月の米雇用統計は市場予想より弱い結果となり、利上げ観測がやや後退したと報じられました（Reuters、12月4日） → 【地政学・マクロの変化】雇用の鈍化を受けて金融引き締めペースが和らぐとの見方が意識された可能性がある一方、金価格の週間上昇が伝えられる中で安全資産への資金シフトも意識された可能性があります → 【中間市場指標・市場心理】金価格の週間上昇が伝えられ、リスク回避的な心理が一部で強まった可能性があります → 【暗号通貨価格】 #BTC -11.12%、 #ETH -8.82%（24時間比）で、同時期は値幅の大きい展開となり、下落基調の中で一時的な下げ渋りもみられました。\n③【出来事・ニュース】The Block・Cointelegraphによると、Metaplanetが年内10万BTC保有目標を撤回し、保有ビットコインの一部売却を検討していると報じられました（The Block、Cointelegraph、12月4日。公式発表は未確認） → 【暗号通貨価格】 #BTC -11.12%、 #ETH -8.82%（24時間比）で、同時期は下落基調が続く中で値動きの荒い展開となりました。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは181.99%→102.23%へ低下しました（24時間出来高 -46.62%、TVL -4.97%）。\nBase 0.3%プールの参考APRは343.29%→224.91%へ低下しました（24時間出来高 -38.80%、TVL -6.59%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-8.82%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n暗号解読リスクを巡る報道や大口保有企業の方針転換観測が重なり、投資家心理は悪化した模様で、地合いは不安定な状態が続いています。米雇用統計を受けた金融政策見通しの変化もあり、今後の指標や関連企業の公式発表を見極める必要がありそうです。\n",
+  "numeric_record_md": "【対象日】2026年12月4日（金）\n\n【主要指標】\n・市場全体：時価総額 $1.749兆（¥281.1兆）｜24時間取引高 $1496.0億（¥24.05兆）\n・ #BTC：$47,937（約770.5万円）｜24時間比 -11.12%\n　（24時間レンジ $47,410〜$54,263）\n・ #ETH：$1,496（約24.0万円）｜24時間比 -8.82%\n　（24時間レンジ $1,484〜$1,649）\n・ #BNB：$472（約7.59万円）｜24時間比 -10.19%\n・市場心理：Fear & Greed 3（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 55.25%｜ETH 10.47%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月5日07:37 JST、USD/JPY ¥160.74\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $16.97M vs Base上ETH/USDC $221.71M｜参考：Base上DEX全体 $22.026億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $39.33億（¥6,323億）｜24時間比 -6.80%｜USDCドミナンス 85.7%\n・ ETH/USDC（Base）参考APR：0.05% 102.23%（TVL $5.22M／24h出来高 $29.23M）｜0.3% 224.91%（TVL $93.71M／24h出来高 $192.48M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月5日07:37 JST\n"
+}
