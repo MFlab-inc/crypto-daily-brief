@@ -176,7 +176,7 @@ def main() -> int:
                     det7.append(f"{ku}: ratio={ratio:.4f}")
         au.add("C7_jpy_macro", ok7, "; ".join(det7) or "整合")
 
-    # C8 参考APRの再計算（vol×fee÷TVL×365、±0.06pt）
+    # C8 参考APRの再計算（vol×fee÷TVL×365、±max(0.06pt, APRの0.2%)。表示用に丸めた値から再計算するため、APRが高い日は丸め誤差が比例して大きくなる）
     ok8, det8 = True, []
     for p in d.get("lp", {}).get("pools", []):
         apr = parse_money(p.get("apr", ""))
@@ -186,7 +186,7 @@ def main() -> int:
         if None in (apr, tvl, vol) or not fee_m or not tvl:
             continue
         calc = vol * (float(fee_m.group(1)) / 100) / tvl * 365 * 100
-        if abs(calc - apr) > 0.06:
+        if abs(calc - apr) > max(0.06, apr * 0.002):
             ok8 = False
             det8.append(f"{p['name']}: 表示{apr:.2f} 再計算{calc:.2f}")
     au.add("C8_apr_recalc", ok8, "; ".join(det8) or "算式整合")
