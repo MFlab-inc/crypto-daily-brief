@@ -1,0 +1,127 @@
+{
+  "target_date_jst": "2026-12-07",
+  "weekday_jp": "月",
+  "date_title": "2026年12月7日（月）暗号通貨・DEX市場概況",
+  "summary": "（シャドー運用中：ヘッドラインはフェーズ2で生成）",
+  "assets": [
+    {
+      "asset": "BTC",
+      "usd": "$47,759",
+      "jpy": "約767.6万円",
+      "change_24h": "+4.50%",
+      "direction": "up"
+    },
+    {
+      "asset": "ETH",
+      "usd": "$1,454",
+      "jpy": "約23.4万円",
+      "change_24h": "+1.99%",
+      "direction": "up"
+    },
+    {
+      "asset": "BNB",
+      "usd": "$451",
+      "jpy": "約7.25万円",
+      "change_24h": "-1.15%",
+      "direction": "down"
+    }
+  ],
+  "intraday_range": {
+    "BTC": {
+      "high": "$48,737",
+      "low": "$45,516",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-08T07:38:00.254415+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "ETH": {
+      "high": "$1,518",
+      "low": "$1,415",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-08T07:38:00.405449+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": true
+    },
+    "BNB": {
+      "high": "$468",
+      "low": "$444",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-08T07:38:00.541033+09:00",
+      "representative": false,
+      "inconsistent": false
+    }
+  },
+  "scheduled_events": [
+    {
+      "title": "ECB President-Designate Hernandez de Cos Speaks",
+      "country": "EUR",
+      "impact": "High",
+      "time_jst": "2026-12-07T22:30:00+09:00"
+    }
+  ],
+  "market": {
+    "fear_greed": {
+      "value": 3,
+      "label": "Extreme fear"
+    },
+    "market_cap": "$1.731兆",
+    "market_cap_jpy": "¥278.2兆",
+    "volume_24h": "$944.3億",
+    "volume_24h_jpy": "¥15.18兆",
+    "btc_dominance": "55.51%",
+    "eth_dominance": "10.27%"
+  },
+  "base": {
+    "tvl": "$36.83億",
+    "tvl_jpy": "¥5,919億",
+    "tvl_change": "+0.67%",
+    "tvl_direction": "up",
+    "dex_volume": "$9.822億",
+    "dex_volume_jpy": "¥1,579億",
+    "dex_volume_eth_usdc": "$80.58M",
+    "dex_volume_eth_usdc_jpy": "¥130億",
+    "usdc_dominance": "86.1%"
+  },
+  "lp": {
+    "pools": [
+      {
+        "name": "Base 0.05%プール",
+        "apr": "47.43%",
+        "tvl": "$4.21M",
+        "volume_24h": "$10.95M",
+        "change_vs_prev": {
+          "apr_change": "+2.34%",
+          "volume_24h_change": "+3.34%",
+          "tvl_change": "+0.98%"
+        }
+      },
+      {
+        "name": "Base 0.3%プール",
+        "apr": "104.84%",
+        "tvl": "$72.73M",
+        "volume_24h": "$69.63M",
+        "change_vs_prev": {
+          "apr_change": "-13.28%",
+          "volume_24h_change": "-12.20%",
+          "tvl_change": "+1.24%"
+        }
+      }
+    ],
+    "check_message": "#ETHが上昇中。#USDC偏り・上限側レンジ外・反落耐性を確認"
+  },
+  "domestic": {
+    "bitflyer_eth_24h": "5,055.69 ETH",
+    "coincheck_eth_24h": "1,153.07 ETH",
+    "combined_eth": "6,208.76 ETH",
+    "combined_usd": "$9.03M",
+    "retrieved_at": "2026-12-08 07:38 JST"
+  },
+  "footer": {
+    "retrieved_at": "2026-12-08 07:37–07:38 JST",
+    "usd_jpy": "¥160.72",
+    "sources": "CoinMarketCap API / GeckoTerminal / DefiLlama / ExchangeRate-API / bitFlyer公式API / Coincheck公式API"
+  }
+}
