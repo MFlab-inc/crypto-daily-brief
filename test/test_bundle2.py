@@ -3652,13 +3652,17 @@ def _repair_fn_rescue(kw, n):
 
 # 9/9型: 同一セクション(part2_flow)内に2件同時（1ラウンドでまとめて修正する
 # 設計＝オーナー承認済みのラウンド定義）。あわせてpart1_headlineにC13
-# （'#'直前のスペース欠落。9/9で実際に同時発生していたパターン）も仕込む。
+# （'#'直前のスペース欠落）も仕込む。
+# v1.116: 9/9で実際に同時発生していた「文末の「。」の直後に「#」が続く」形は、前編を一文ごとに改行する書式になった結果、
+# 「#」が行頭に来て違反にならなくなった（v1.116のテストで確認）。このテストは、改行では救えない形
+# （全角かっこ「）」の直後に「#」が続く）で、C13の局所修正が従来どおり動くことを確かめる。
 b_repair_src = json.loads(json.dumps(b_ok))
 b_repair_src["sections"]["part2_flow"] = (
     "米国の経済指標発表を受けてBTC価格が上昇した。"
     "規制強化の発表を受けてETH価格が下落した。"
 )
-b_repair_src["sections"]["part1_headline"] = CALL_A_DATA["part1_headline"] + "#BTC #ETH #BNB"
+_C13_BAD_HEADLINE = CALL_A_DATA["part1_headline"] + "（注）#BTC #ETH #BNB"
+b_repair_src["sections"]["part1_headline"] = _C13_BAD_HEADLINE
 b_repair_src["part1_md"], b_repair_src["part2_md"] = compose_post.render_markdown(
     b_repair_src["sections"], b_repair_src["level"])
 _pre_au = verify_post.run_all(b_repair_src, DAILY_DATA)
@@ -3692,7 +3696,7 @@ check("repair(): 修正後の文がBTC/上昇・ETH/下落という元の事実�
 check("repair(): 句点の二重化（「。。」）が発生していない",
       "。。" not in _repaired_bundle["sections"]["part2_flow"], _repaired_bundle["sections"]["part2_flow"])
 check("repair(): C13は半角スペース挿入のみで修正されている（元の文言はそのまま）",
-      _repaired_bundle["sections"]["part1_headline"] == CALL_A_DATA["part1_headline"] + " #BTC #ETH #BNB",
+      _repaired_bundle["sections"]["part1_headline"] == CALL_A_DATA["part1_headline"] + "（注） #BTC #ETH #BNB",
       _repaired_bundle["sections"]["part1_headline"])
 
 _status_note = repair_post.render_status_note(_result)
@@ -8476,6 +8480,148 @@ check("v1.115 プロンプト（そのほかの追記）: 絶対規則5・十分
 _b115 = json.loads(json.dumps(b_ok)); _b115["sections"]["part2_flow"] = "規制強化が原因で下落した。"
 check("v1.115 C18は変わらない: 因果を示す語と価格の語が同じ文にあり限定表現が無ければ、従来どおりFAIL",
       any(x["id"].startswith("C18") and x["result"] == "FAIL" for x in verify_post.run_all(_b115, DAILY_DATA).checks))
+
+
+print("=== v1.116（2026-12-08・オーナー指示）: 前編【ヘッドライン】【主要なポイント】を一文ごとに改行し、【主要なポイント】の2つ目以降の項目の前に空行を入れる ===")
+_sp116 = compose_post.split_sentences_outside_parens
+_fh116 = compose_post.format_part1_headline
+_fp116 = compose_post.format_part1_points
+
+# --- 文の分割（全角かっこの中の「。」では分けない）---
+check("v1.116 文の分割: 「。」のたびに分ける", _sp116("甲です。乙です。丙です。") == ["甲です。", "乙です。", "丙です。"])
+check("v1.116 文の分割: 全角かっこの中の「。」では分けない（12/7の3つ目の項目と同じ形）",
+      _sp116("支援を表明したと報じられました（The Block、Cointelegraph、12月7日。公式発表は未確認）。")
+      == ["支援を表明したと報じられました（The Block、Cointelegraph、12月7日。公式発表は未確認）。"])
+check("v1.116 文の分割: かっこが複数あっても、かっこの外の「。」だけで分ける",
+      _sp116("甲（A。B）です。乙（C。D）です。") == ["甲（A。B）です。", "乙（C。D）です。"])
+check("v1.116 文の分割: 入れ子のかっこの中でも分けない", _sp116("甲（A（B。C）D。E）です。乙です。") == ["甲（A（B。C）D。E）です。", "乙です。"])
+check("v1.116 文の分割: 「。」の直後の空白・改行は取り除く（改行として入れ直すため）",
+      _sp116("甲です。 乙です。\n丙です。　丁です。") == ["甲です。", "乙です。", "丙です。", "丁です。"])
+check("v1.116 文の分割: 「。」で終わらない末尾（旧形式のハッシュタグ行など）も1つの文として残す",
+      _sp116("甲です。 #BTC #ETH") == ["甲です。", "#BTC #ETH"])
+check("v1.116 文の分割: かっこが閉じていない場合は、その後ろでは分けない（文を壊さない）。例外にならない",
+      _sp116("甲（A。B。C") == ["甲（A。B。C"])
+check("v1.116 文の分割: 閉じかっこだけが余っても、その後の「。」では分ける", _sp116("甲）です。乙です。") == ["甲）です。", "乙です。"])
+check("v1.116 文の分割: 空文字・空白だけは空のリスト", _sp116("") == [] and _sp116(" \n　") == [])
+check("v1.116 文の分割: 半角かっこ・「」の中の「。」は、依頼どおり保護しない（全角の（）だけ）",
+      _sp116("甲(A。B)です。") == ["甲(A。", "B)です。"] and _sp116("「甲です。乙です」。") == ["「甲です。", "乙です」。"])
+
+# --- ヘッドライン ---
+check("v1.116 ヘッドライン: 一文ごとに改行する（かっこの中の「。」では改行しない）",
+      _fh116("甲です。乙です（出典、12月7日。補足）。") == "甲です。\n乙です（出典、12月7日。補足）。")
+check("v1.116 ヘッドライン: 1文だけなら変わらない（既存のテストの前提）", _fh116(CALL_A_DATA["part1_headline"]) == CALL_A_DATA["part1_headline"])
+check("v1.116 ヘッドライン: 定型文（材料なしの日）は変わらない", _fh116(generate_post.FIXED_HEADLINE) == generate_post.FIXED_HEADLINE)
+check("v1.116 ヘッドライン: 文字列でなければそのまま返す（従来の型エラーの挙動を変えない）", _fh116(None) is None and _fp116(None) is None)
+
+# --- 主要なポイント ---
+_pts116 = "・甲です。乙です（A。B）。\n・丙です。\n・丁です。戊です。"
+_fpts116 = _fp116(_pts116)
+check("v1.116 主要なポイント: 一文ごとに改行し、2つ目以降の「・」の前に空行を1行入れる。かっこの中は改行しない",
+      _fpts116 == "・甲です。\n乙です（A。B）。\n\n・丙です。\n\n・丁です。\n戊です。", repr(_fpts116))
+check("v1.116 主要なポイント: 先頭の項目の前に空行を入れない／空行は項目の数−1回", _fpts116.startswith("・") and _fpts116.count("\n\n・") == 2)
+check("v1.116 主要なポイント: 項目が1つだけなら空行は入らない", "\n\n" not in _fp116("・甲です。乙です。"))
+check("v1.116 主要なポイント: 定型文（「・」なし。材料なしの日）は変わらない", _fp116(generate_post.FIXED_POINTS) == generate_post.FIXED_POINTS)
+check("v1.116 冪等: 整形済みの文字列を渡しても結果が変わらない（再描画・再実行で二重に空行・改行が入らない）",
+      _fp116(_fpts116) == _fpts116 and _fh116(_fh116("甲です。乙です。")) == _fh116("甲です。乙です。"))
+check("v1.116 文字を足さず削らない: 空白・改行を除いて、整形の前後で同一（句読点・かっこ・数値・出典・ハッシュタグ）",
+      "".join(_fpts116.split()) == "".join(_pts116.split())
+      and "".join(_fh116("甲です。乙です（出典、12月7日。補足）。 #BTC #ETH").split()) == "".join("甲です。乙です（出典、12月7日。補足）。 #BTC #ETH".split()))
+
+check("v1.116 主要なポイント: 項目の中に改行がある場合（続きの行）は元の改行を残し、単語をくっつけない。行頭の「#」も保つ（独立した確認の指摘）",
+      _fp116("・Reuters\nsaid it。") == "・Reuters\nsaid it。"
+      and _fp116("・甲です\n#BTC #ETH\n・乙です。") == "・甲です\n#BTC #ETH\n\n・乙です。")
+check("v1.116 主要なポイント: 同じ行で「。」の直後に「・」が続く場合は、そこから新しい項目として空行を入れる。冪等",
+      _fp116("・甲です。・乙です。") == "・甲です。\n\n・乙です。" and _fp116(_fp116("・甲です。・乙です。")) == "・甲です。\n\n・乙です。")
+check("v1.116 文の分割: 「。。」は1つの文の終わりとして扱う（「。」だけの行を作らない）",
+      _sp116("甲です。。乙です。") == ["甲です。。", "乙です。"] and "\n。\n" not in _fh116("甲です。。乙です。"))
+import random as _random116
+_rng116 = _random116.Random(116)
+_toks116 = ["。", "（", "）", "・", "甲です", "乙", "\n", " ", "\u3000", "\t", "#BTC", "！", "(", ")", "「", "」", "。。", "\r\n", "Reuters"]
+_bad116 = {"exception": 0, "idempotent_headline": 0, "idempotent_points": 0, "content": 0}
+for _ in range(3000):
+    _t116 = "".join(_rng116.choice(_toks116) for _ in range(_rng116.randint(0, 14)))
+    try:
+        _h116, _q116 = _fh116(_t116), _fp116(_t116)
+    except Exception:  # noqa: BLE001
+        _bad116["exception"] += 1
+        continue
+    _bad116["idempotent_headline"] += int(_fh116(_h116) != _h116)
+    _bad116["idempotent_points"] += int(_fp116(_q116) != _q116)
+    _bad116["content"] += int("".join(_h116.split()) != "".join(_t116.split()) or "".join(_q116.split()) != "".join(_t116.split()))
+check("v1.116 乱数の入力3000件: 例外なし・冪等・文字を足さず削らない（空白・改行を除いて同一）", all(v == 0 for v in _bad116.values()), _bad116)
+
+# --- 描画（render_markdown）: 2026-12-07の自動下書きの入力（sections）を例に ---
+_S116 = {
+    "part0_target_date": "2026年12月7日（月）",
+    "part1_headline": "Reutersによると、FRBが年内最後の政策金利決定を控える中、ドルや株式・金価格が調整の動きを見せたと報じられました。",
+    "part1_points": (
+        "・Reutersによると、イラン側がホルムズ海峡でタンカー4隻が機雷により被害を受け火災が発生したと主張したと報じられました。詳しい被害・影響は未確認です（Reuters、12月7日）。\n"
+        "・Reutersによると、フーシ派によるとみられるドローン攻撃でリヤドの象徴的な高層ビルが被害を受けたと報じられました（Reuters、12月7日）。\n"
+        "・The Block・Cointelegraphによると、BlackRockやCoinbase、Strategyなどが参加するビットコイン・セキュリティ・コンソーシアムが、耐量子暗号への署名方式移行に向けた資金・検証面での支援を表明したと報じられました（The Block、Cointelegraph、12月7日。公式発表は未確認）。\n"
+        "・Reutersによると、11月の米雇用統計についてFRB内で労働市場の健全性を巡る論争が再燃する可能性があるものの、利上げ自体は見送られない見通しと報じられました（Reuters、12月7日）。"),
+    "part2_flow": "・フロー",
+    "lp_comment": "LP",
+    "part2_summary": "総括",
+}
+_EXPECT116 = (
+    "【対象日】2026年12月7日（月）\n\n"
+    "【ヘッドライン】\n"
+    "Reutersによると、FRBが年内最後の政策金利決定を控える中、ドルや株式・金価格が調整の動きを見せたと報じられました。\n\n"
+    "【主要なポイント】\n"
+    "・Reutersによると、イラン側がホルムズ海峡でタンカー4隻が機雷により被害を受け火災が発生したと主張したと報じられました。\n"
+    "詳しい被害・影響は未確認です（Reuters、12月7日）。\n\n"
+    "・Reutersによると、フーシ派によるとみられるドローン攻撃でリヤドの象徴的な高層ビルが被害を受けたと報じられました（Reuters、12月7日）。\n\n"
+    "・The Block・Cointelegraphによると、BlackRockやCoinbase、Strategyなどが参加するビットコイン・セキュリティ・コンソーシアムが、耐量子暗号への署名方式移行に向けた資金・検証面での支援を表明したと報じられました（The Block、Cointelegraph、12月7日。公式発表は未確認）。\n\n"
+    "・Reutersによると、11月の米雇用統計についてFRB内で労働市場の健全性を巡る論争が再燃する可能性があるものの、利上げ自体は見送られない見通しと報じられました（Reuters、12月7日）。\n")
+_S116_before = json.dumps(_S116, ensure_ascii=False, sort_keys=True)
+_p1_116, _p2_116 = compose_post.render_markdown(_S116, "L0")
+check("v1.116 描画: 12/7の入力から、期待どおりの前編ができる（1項目目は2文で改行、3項目目のかっこ内の「。」は改行しない、項目の前に空行、見出し直後は空行なし）",
+      _p1_116 == _EXPECT116, repr(_p1_116))
+check("v1.116 描画: 【主要なポイント】の直後は空行なし／【ヘッドライン】の直後も空行なし／末尾は改行1つだけ",
+      "【主要なポイント】\n・" in _p1_116 and "【ヘッドライン】\nReuters" in _p1_116 and _p1_116.endswith("。\n") and not _p1_116.endswith("\n\n"))
+check("v1.116 描画: sections（整形前の本文）は書き換えない／後編（part2_md）は従来どおり",
+      json.dumps(_S116, ensure_ascii=False, sort_keys=True) == _S116_before
+      and _p2_116 == "【市場のフロー】\n・フロー\n\n【LP運用者向けに一言】\nLP\n\n【総括】\n総括\n")
+check("v1.116 描画: L2の冒頭ノートは、これまでどおり先頭に入る（前編の書式変更の影響を受けない）",
+      compose_post.render_markdown(_S116, "L2")[0].startswith(compose_post.L2_TOP_NOTE.rstrip("\n") + "\n\n【対象日】"))
+check("v1.116 描画: 前編の文字は、整形の前後で空白・改行を除いて同一（12/7）",
+      "".join(_p1_116.split()) == "".join(("【対象日】" + _S116["part0_target_date"] + "【ヘッドライン】" + _S116["part1_headline"] + "【主要なポイント】" + _S116["part1_points"]).split()))
+
+# --- 機械監査・警告への影響（誤ってFAIL・警告にならない／結果が変わらない）---
+def _sig116(au):
+    return ([(c["id"], c["result"], c.get("detail")) for c in au.checks], [(w["id"], w["detail"]) for w in au.warnings])
+
+def _old_part1_116(sections, level):  # v1.115までの前編の組み立て（整形なし）
+    parts = ["【対象日】" + sections["part0_target_date"], "【ヘッドライン】\n" + sections["part1_headline"], "【主要なポイント】\n" + sections["part1_points"]]
+    if level == "L2":
+        parts.insert(0, compose_post.L2_TOP_NOTE.rstrip("\n"))
+    return "\n\n".join(parts) + "\n"
+
+_gen116 = json.loads(json.dumps(CALL_A_DATA))
+_gen116["part1_headline"] = "米規制当局の発言が確認され、同時期に主要銘柄は軒並み動意づいたと報じられました（Reuters、8月17日。公式発表は未確認）。規制の議論は継続中です（SEC、8月17日）。"
+_gen116["part1_points"] = ["規制当局高官が友好的な発言をしたと報じられました。詳細は未確認です（SEC、2026-08-17。公式発表は未確認）。",
+                           "機関投資家の資金流入が継続との報道です。時期は未確認です（Bloomberg、2026-08-17）。"]
+_gl116 = json.loads(json.dumps(gen_l0)); _gl116["call_a"]["data"] = _gen116
+_b116 = compose_post.compose(DAILY_DATA, _gl116)
+check("v1.116 compose(): part1_mdは一文ごと・項目ごとの書式で、sectionsは整形前のまま（1行の項目）",
+      _b116["part1_md"] == compose_post.render_markdown(_b116["sections"], _b116["level"])[0]
+      and "\n\n・" in _b116["part1_md"] and "\n規制の議論は継続中です（SEC、8月17日）。\n\n【主要なポイント】\n・" in _b116["part1_md"]
+      and "\n" not in _b116["sections"]["part1_headline"] and _b116["sections"]["part1_points"].count("\n") == 1)
+_b116_old = json.loads(json.dumps(_b116)); _b116_old["part1_md"] = _old_part1_116(_b116["sections"], _b116["level"])
+check("v1.116 機械監査: 整形前後で、C12〜C28の全結果と警告が同一（改行・空行でFAIL・警告が増減しない）",
+      _sig116(verify_post.run_all(_b116, DAILY_DATA)) == _sig116(verify_post.run_all(_b116_old, DAILY_DATA)), json.dumps(_sig116(verify_post.run_all(_b116, DAILY_DATA)), ensure_ascii=False)[:600])
+check("v1.116 機械監査: 整形後の本文で、C12（禁止語）・C13（ハッシュタグ）・C14（表）・C15（見出し順）はPASS",
+      {c["id"]: c["result"] for c in verify_post.run_all(_b116, DAILY_DATA).checks if c["id"] in ("C12_banned_terms", "C13_hashtag_boundary", "C14_no_table", "C15_heading_order")}
+      == {"C12_banned_terms": "PASS", "C13_hashtag_boundary": "PASS", "C14_no_table": "PASS", "C15_heading_order": "PASS"})
+_bh116 = json.loads(json.dumps(_b116)); _bh116["sections"]["part1_headline"] = CALL_A_DATA["part1_headline"] + "#BTC #ETH #BNB"  # 9/9で実際に起きた形（文末の「。」の直後に「#」）
+_bh116["part1_md"], _bh116["part2_md"] = compose_post.render_markdown(_bh116["sections"], _bh116["level"])
+_c13_116 = {c["id"]: c["result"] for c in verify_post.run_all(_bh116, DAILY_DATA).checks}["C13_hashtag_boundary"]
+check("v1.116 C13: 「。」の直後の「#」は、改行で行頭に来るためPASS（行頭はC13が認める境界。従来は半角スペースの挿入で救済していた）。全角かっこ「）」の直後の「#」は従来どおりFAIL",
+      "。\n#BTC #ETH #BNB" in _bh116["part1_md"] and _c13_116 == "PASS"
+      and verify_post._hashtag_violations(_bh116["part1_md"]) == []
+      and verify_post._hashtag_violations("【ヘッドライン】\n甲です（注）#BTC\n") != [])
+check("v1.116 版: repair_postの再描画（render_markdown）も同じ書式を使う（局所修正後も書式が崩れない）",
+      repair_post.compose_post.render_markdown is compose_post.render_markdown)
 
 print(f"PASS: {len(PASS)}  FAIL: {len(FAIL)}")
 if FAIL:

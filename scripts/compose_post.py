@@ -94,6 +94,89 @@ def _render_bullets(items: list[str]) -> str:
     return "\n".join(f"・{generate_post.normalize_item_head(p)}" for p in items)
 
 
+# v1.116（オーナー指示 2026-12-08）: 前編【ヘッドライン】【主要なポイント】の改行・空行の書式。
+# 投稿本文（part1_md）を組み立てるときだけの整形で、sections（part1_headline・part1_points）の
+# 中身は変えない（機械監査C16〜C28・警告・図版は従来どおりsectionsを見る）。
+#   1. 一文ごと（「。」のたび）に改行する。ただし、全角かっこ（ ）の中の「。」では改行しない
+#      （例: 「（The Block、12月7日。公式発表は未確認）。」は1行のまま）。
+#   2. 【主要なポイント】の2つ目以降の項目（行頭の「・」）の前に空行を1行入れる。
+#      見出し【主要なポイント】の直後には空行を入れない。
+# 文字（句読点・かっこ・数値・出典）は一切足さず・削らず、改行・空行と、「。」直後の空白だけを変える。
+# 冪等（整形済みの文字列を渡しても同じ結果になる）。
+_PAREN_OPEN = "（"
+_PAREN_CLOSE = "）"
+_AFTER_PERIOD_WS = " 　\t\r\n"
+
+
+def split_sentences_outside_parens(text: str) -> list[str]:
+    """「。」で文に分ける。全角かっこ（ ）の中の「。」では分けない。
+    「。」の直後の空白・改行は、改行として再び入れるため取り除く。かっこが閉じていない場合は、
+    その後ろでは分けない（分けすぎて文を壊すより、分けない側に倒す）。空の文は返さない。"""
+    sentences: list[str] = []
+    buf: list[str] = []
+    depth = 0
+    i, n = 0, len(text)
+    while i < n:
+        ch = text[i]
+        buf.append(ch)
+        if ch == _PAREN_OPEN:
+            depth += 1
+        elif ch == _PAREN_CLOSE:
+            depth = max(0, depth - 1)
+        elif ch == "。" and depth == 0:
+            while i + 1 < n and text[i + 1] == "。":  # 「。。」は1つの文の終わり（「。」だけの行を作らない）
+                i += 1
+                buf.append("。")
+            sentences.append("".join(buf).strip())
+            buf = []
+            while i + 1 < n and text[i + 1] in _AFTER_PERIOD_WS:
+                i += 1
+        i += 1
+    tail = "".join(buf).strip()
+    if tail:
+        sentences.append(tail)
+    return [s for s in sentences if s]
+
+
+def format_part1_headline(text: Any) -> Any:
+    """【ヘッドライン】の本文: 一文ごとに改行する。文字列でないものはそのまま返す。"""
+    if not isinstance(text, str):
+        return text
+    return "\n".join(split_sentences_outside_parens(text))
+
+
+def format_part1_points(text: Any) -> Any:
+    """【主要なポイント】の本文: 項目（行頭の「・」）ごとに、一文ごとに改行し、
+    2つ目以降の項目の前に空行を1行入れる（先頭の項目の前には入れない）。
+    「・」で始まらない行は、直前の項目の続きとして扱う（元の改行は残す。整形済みの文字列でも同じ結果になる）。
+    同じ行の中で「。」の直後に「・」が続く場合は、そこから新しい項目として扱う。
+    「・」で始まる行が1つも無い定型文（generate_post.FIXED_POINTS）は、1項目として扱う。
+    文字列でないものはそのまま返す。"""
+    if not isinstance(text, str):
+        return text
+    items: list[str] = []
+    for line in text.split("\n"):
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("・") or not items:
+            items.append(s)
+        else:
+            items[-1] += "\n" + s
+    out_items: list[str] = []
+    for item in items:
+        cur: list[str] = []
+        for k, sentence in enumerate(split_sentences_outside_parens(item)):
+            if k > 0 and sentence.startswith("・"):
+                out_items.append("\n".join(cur))
+                cur = [sentence]
+            else:
+                cur.append(sentence)
+        if cur:
+            out_items.append("\n".join(cur))
+    return "\n\n".join(out_items)
+
+
 _FLOW_NUMBER_PREFIXES = ("①", "②", "③")
 
 
@@ -134,10 +217,13 @@ def render_markdown(sections: dict[str, Any], level: str) -> tuple[str, str]:
     固定は、投稿本文への掲載義務としては数値2見出しについて解除し、
     監査専用ファイルでの保全に代える。
     """
+    # v1.116（オーナー指示 2026-12-08）: 前編の【ヘッドライン】【主要なポイント】は、一文ごとに改行し、
+    # 【主要なポイント】の2つ目以降の項目の前に空行を入れて描画する（format_part1_headline・format_part1_points。
+    # sectionsの中身は変えない）。【対象日】・後編・数値（numeric_record.md）・図版は変更しない。
     part1_parts = [
         "【対象日】" + sections["part0_target_date"],
-        "【ヘッドライン】\n" + sections["part1_headline"],
-        "【主要なポイント】\n" + sections["part1_points"],
+        "【ヘッドライン】\n" + format_part1_headline(sections["part1_headline"]),
+        "【主要なポイント】\n" + format_part1_points(sections["part1_points"]),
     ]
     part2_parts = [
         "【市場のフロー】\n" + sections["part2_flow"],
