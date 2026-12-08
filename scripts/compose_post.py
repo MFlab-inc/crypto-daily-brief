@@ -124,6 +124,9 @@ def split_sentences_outside_parens(text: str) -> list[str]:
         elif ch == _PAREN_CLOSE:
             depth = max(0, depth - 1)
         elif ch == "。" and depth == 0:
+            while i + 1 < n and text[i + 1] == "。":  # 「。。」は1つの文の終わり（「。」だけの行を作らない）
+                i += 1
+                buf.append("。")
             sentences.append("".join(buf).strip())
             buf = []
             while i + 1 < n and text[i + 1] in _AFTER_PERIOD_WS:
@@ -145,7 +148,8 @@ def format_part1_headline(text: Any) -> Any:
 def format_part1_points(text: Any) -> Any:
     """【主要なポイント】の本文: 項目（行頭の「・」）ごとに、一文ごとに改行し、
     2つ目以降の項目の前に空行を1行入れる（先頭の項目の前には入れない）。
-    「・」で始まらない行は、直前の項目の続きとして扱う（整形済みの文字列でも同じ結果になる）。
+    「・」で始まらない行は、直前の項目の続きとして扱う（元の改行は残す。整形済みの文字列でも同じ結果になる）。
+    同じ行の中で「。」の直後に「・」が続く場合は、そこから新しい項目として扱う。
     「・」で始まる行が1つも無い定型文（generate_post.FIXED_POINTS）は、1項目として扱う。
     文字列でないものはそのまま返す。"""
     if not isinstance(text, str):
@@ -158,8 +162,19 @@ def format_part1_points(text: Any) -> Any:
         if s.startswith("・") or not items:
             items.append(s)
         else:
-            items[-1] += s
-    return "\n\n".join("\n".join(split_sentences_outside_parens(item)) for item in items)
+            items[-1] += "\n" + s
+    out_items: list[str] = []
+    for item in items:
+        cur: list[str] = []
+        for k, sentence in enumerate(split_sentences_outside_parens(item)):
+            if k > 0 and sentence.startswith("・"):
+                out_items.append("\n".join(cur))
+                cur = [sentence]
+            else:
+                cur.append(sentence)
+        if cur:
+            out_items.append("\n".join(cur))
+    return "\n\n".join(out_items)
 
 
 _FLOW_NUMBER_PREFIXES = ("①", "②", "③")

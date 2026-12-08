@@ -8527,6 +8527,29 @@ check("v1.116 文字を足さず削らない: 空白・改行を除いて、整�
       "".join(_fpts116.split()) == "".join(_pts116.split())
       and "".join(_fh116("甲です。乙です（出典、12月7日。補足）。 #BTC #ETH").split()) == "".join("甲です。乙です（出典、12月7日。補足）。 #BTC #ETH".split()))
 
+check("v1.116 主要なポイント: 項目の中に改行がある場合（続きの行）は元の改行を残し、単語をくっつけない。行頭の「#」も保つ（独立した確認の指摘）",
+      _fp116("・Reuters\nsaid it。") == "・Reuters\nsaid it。"
+      and _fp116("・甲です\n#BTC #ETH\n・乙です。") == "・甲です\n#BTC #ETH\n\n・乙です。")
+check("v1.116 主要なポイント: 同じ行で「。」の直後に「・」が続く場合は、そこから新しい項目として空行を入れる。冪等",
+      _fp116("・甲です。・乙です。") == "・甲です。\n\n・乙です。" and _fp116(_fp116("・甲です。・乙です。")) == "・甲です。\n\n・乙です。")
+check("v1.116 文の分割: 「。。」は1つの文の終わりとして扱う（「。」だけの行を作らない）",
+      _sp116("甲です。。乙です。") == ["甲です。。", "乙です。"] and "\n。\n" not in _fh116("甲です。。乙です。"))
+import random as _random116
+_rng116 = _random116.Random(116)
+_toks116 = ["。", "（", "）", "・", "甲です", "乙", "\n", " ", "\u3000", "\t", "#BTC", "！", "(", ")", "「", "」", "。。", "\r\n", "Reuters"]
+_bad116 = {"exception": 0, "idempotent_headline": 0, "idempotent_points": 0, "content": 0}
+for _ in range(3000):
+    _t116 = "".join(_rng116.choice(_toks116) for _ in range(_rng116.randint(0, 14)))
+    try:
+        _h116, _q116 = _fh116(_t116), _fp116(_t116)
+    except Exception:  # noqa: BLE001
+        _bad116["exception"] += 1
+        continue
+    _bad116["idempotent_headline"] += int(_fh116(_h116) != _h116)
+    _bad116["idempotent_points"] += int(_fp116(_q116) != _q116)
+    _bad116["content"] += int("".join(_h116.split()) != "".join(_t116.split()) or "".join(_q116.split()) != "".join(_t116.split()))
+check("v1.116 乱数の入力3000件: 例外なし・冪等・文字を足さず削らない（空白・改行を除いて同一）", all(v == 0 for v in _bad116.values()), _bad116)
+
 # --- 描画（render_markdown）: 2026-12-07の自動下書きの入力（sections）を例に ---
 _S116 = {
     "part0_target_date": "2026年12月7日（月）",
