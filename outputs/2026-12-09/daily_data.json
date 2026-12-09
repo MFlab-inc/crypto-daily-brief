@@ -1,0 +1,187 @@
+{
+  "target_date_jst": "2026-12-09",
+  "weekday_jp": "水",
+  "date_title": "2026年12月9日（水）暗号通貨・DEX市場概況",
+  "summary": "（シャドー運用中：ヘッドラインはフェーズ2で生成）",
+  "assets": [
+    {
+      "asset": "BTC",
+      "usd": "$50,261",
+      "jpy": "約807.5万円",
+      "change_24h": "+5.71%",
+      "direction": "up"
+    },
+    {
+      "asset": "ETH",
+      "usd": "$1,508",
+      "jpy": "約24.2万円",
+      "change_24h": "+5.09%",
+      "direction": "up"
+    },
+    {
+      "asset": "BNB",
+      "usd": "$456",
+      "jpy": "約7.33万円",
+      "change_24h": "+1.65%",
+      "direction": "up"
+    }
+  ],
+  "intraday_range": {
+    "BTC": {
+      "high": "$51,081",
+      "low": "$46,802",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-10T07:37:57.378024+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "ETH": {
+      "high": "$1,540",
+      "low": "$1,401",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-10T07:37:57.574186+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "BNB": {
+      "high": "$467",
+      "low": "$440",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-10T07:37:57.705453+09:00",
+      "representative": false,
+      "inconsistent": false
+    }
+  },
+  "scheduled_events": [
+    {
+      "title": "Official Cash Rate",
+      "country": "NZD",
+      "impact": "High",
+      "time_jst": "2026-12-09T10:00:00+09:00"
+    },
+    {
+      "title": "RBNZ Monetary Policy Statement",
+      "country": "NZD",
+      "impact": "High",
+      "time_jst": "2026-12-09T10:00:00+09:00"
+    },
+    {
+      "title": "RBNZ Rate Statement",
+      "country": "NZD",
+      "impact": "High",
+      "time_jst": "2026-12-09T10:00:00+09:00"
+    },
+    {
+      "title": "RBNZ Press Conference",
+      "country": "NZD",
+      "impact": "High",
+      "time_jst": "2026-12-09T11:00:00+09:00"
+    },
+    {
+      "title": "BOC Rate Statement",
+      "country": "CAD",
+      "impact": "High",
+      "time_jst": "2026-12-09T23:45:00+09:00"
+    },
+    {
+      "title": "Overnight Rate",
+      "country": "CAD",
+      "impact": "High",
+      "time_jst": "2026-12-09T23:45:00+09:00"
+    },
+    {
+      "title": "BOC Press Conference",
+      "country": "CAD",
+      "impact": "High",
+      "time_jst": "2026-12-10T00:30:00+09:00"
+    },
+    {
+      "title": "Federal Funds Rate",
+      "country": "USD",
+      "impact": "High",
+      "time_jst": "2026-12-10T04:00:00+09:00"
+    },
+    {
+      "title": "FOMC Economic Projections",
+      "country": "USD",
+      "impact": "High",
+      "time_jst": "2026-12-10T04:00:00+09:00"
+    },
+    {
+      "title": "FOMC Statement",
+      "country": "USD",
+      "impact": "High",
+      "time_jst": "2026-12-10T04:00:00+09:00"
+    },
+    {
+      "title": "FOMC Press Conference",
+      "country": "USD",
+      "impact": "High",
+      "time_jst": "2026-12-10T04:30:00+09:00"
+    }
+  ],
+  "market": {
+    "fear_greed": {
+      "value": 5,
+      "label": "Extreme fear"
+    },
+    "market_cap": "$1.796兆",
+    "market_cap_jpy": "¥288.5兆",
+    "volume_24h": "$824.2億",
+    "volume_24h_jpy": "¥13.24兆",
+    "btc_dominance": "56.30%",
+    "eth_dominance": "10.27%"
+  },
+  "base": {
+    "tvl": "$38.20億",
+    "tvl_jpy": "¥6,137億",
+    "tvl_change": "+3.97%",
+    "tvl_direction": "up",
+    "dex_volume": "$8.885億",
+    "dex_volume_jpy": "¥1,427億",
+    "dex_volume_eth_usdc": "$101.64M",
+    "dex_volume_eth_usdc_jpy": "¥163億",
+    "usdc_dominance": "85.6%"
+  },
+  "lp": {
+    "pools": [
+      {
+        "name": "Base 0.05%プール",
+        "apr": "53.31%",
+        "tvl": "$4.34M",
+        "volume_24h": "$12.69M",
+        "change_vs_prev": {
+          "apr_change": "+42.88%",
+          "volume_24h_change": "+52.60%",
+          "tvl_change": "+6.80%"
+        }
+      },
+      {
+        "name": "Base 0.3%プール",
+        "apr": "128.60%",
+        "tvl": "$75.74M",
+        "volume_24h": "$88.95M",
+        "change_vs_prev": {
+          "apr_change": "+73.61%",
+          "volume_24h_change": "+81.68%",
+          "tvl_change": "+4.65%"
+        }
+      }
+    ],
+    "check_message": "#ETHが上昇中。#USDC偏り・上限側レンジ外・反落耐性を確認"
+  },
+  "domestic": {
+    "bitflyer_eth_24h": "4,720.13 ETH",
+    "coincheck_eth_24h": "1,321.04 ETH",
+    "combined_eth": "6,041.17 ETH",
+    "combined_usd": "$9.11M",
+    "retrieved_at": "2026-12-10 07:37 JST"
+  },
+  "footer": {
+    "retrieved_at": "2026-12-10 07:37 JST",
+    "usd_jpy": "¥160.66",
+    "sources": "CoinMarketCap API / GeckoTerminal / DefiLlama / ExchangeRate-API / bitFlyer公式API / Coincheck公式API"
+  }
+}
