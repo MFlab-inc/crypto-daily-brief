@@ -1,0 +1,163 @@
+{
+  "target_date_jst": "2026-12-10",
+  "weekday_jp": "木",
+  "date_title": "2026年12月10日（木）暗号通貨・DEX市場概況",
+  "summary": "（シャドー運用中：ヘッドラインはフェーズ2で生成）",
+  "assets": [
+    {
+      "asset": "BTC",
+      "usd": "$47,273",
+      "jpy": "約761.7万円",
+      "change_24h": "-5.87%",
+      "direction": "down"
+    },
+    {
+      "asset": "ETH",
+      "usd": "$1,456",
+      "jpy": "約23.5万円",
+      "change_24h": "-3.39%",
+      "direction": "down"
+    },
+    {
+      "asset": "BNB",
+      "usd": "$443",
+      "jpy": "約7.13万円",
+      "change_24h": "-2.94%",
+      "direction": "down"
+    }
+  ],
+  "intraday_range": {
+    "BTC": {
+      "high": "$50,632",
+      "low": "$47,133",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-11T07:37:58.585717+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": true
+    },
+    "ETH": {
+      "high": "$1,516",
+      "low": "$1,445",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-11T07:37:58.631743+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": true
+    },
+    "BNB": {
+      "high": "$459",
+      "low": "$441",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-11T07:37:58.672133+09:00",
+      "representative": false,
+      "inconsistent": false
+    }
+  },
+  "scheduled_events": [
+    {
+      "title": "SNB Monetary Policy Assessment",
+      "country": "CHF",
+      "impact": "High",
+      "time_jst": "2026-12-10T17:30:00+09:00"
+    },
+    {
+      "title": "SNB Policy Rate",
+      "country": "CHF",
+      "impact": "High",
+      "time_jst": "2026-12-10T17:30:00+09:00"
+    },
+    {
+      "title": "SNB Press Conference",
+      "country": "CHF",
+      "impact": "High",
+      "time_jst": "2026-12-10T18:00:00+09:00"
+    },
+    {
+      "title": "Core CPI m/m",
+      "country": "USD",
+      "impact": "High",
+      "time_jst": "2026-12-10T22:30:00+09:00"
+    },
+    {
+      "title": "Core CPI y/y",
+      "country": "USD",
+      "impact": "High",
+      "time_jst": "2026-12-10T22:30:00+09:00"
+    },
+    {
+      "title": "CPI m/m",
+      "country": "USD",
+      "impact": "High",
+      "time_jst": "2026-12-10T22:30:00+09:00"
+    },
+    {
+      "title": "CPI y/y",
+      "country": "USD",
+      "impact": "High",
+      "time_jst": "2026-12-10T22:30:00+09:00"
+    }
+  ],
+  "market": {
+    "fear_greed": {
+      "value": 4,
+      "label": "Extreme fear"
+    },
+    "market_cap": "$1.721兆",
+    "market_cap_jpy": "¥277.2兆",
+    "volume_24h": "$663.6億",
+    "volume_24h_jpy": "¥10.69兆",
+    "btc_dominance": "55.32%",
+    "eth_dominance": "10.36%"
+  },
+  "base": {
+    "tvl": "$37.59億",
+    "tvl_jpy": "¥6,056億",
+    "tvl_change": "-1.60%",
+    "tvl_direction": "down",
+    "dex_volume": "$10.091億",
+    "dex_volume_jpy": "¥1,626億",
+    "dex_volume_eth_usdc": "$55.45M",
+    "dex_volume_eth_usdc_jpy": "¥89億",
+    "usdc_dominance": "85.2%"
+  },
+  "lp": {
+    "pools": [
+      {
+        "name": "Base 0.05%プール",
+        "apr": "33.82%",
+        "tvl": "$4.26M",
+        "volume_24h": "$7.89M",
+        "change_vs_prev": {
+          "apr_change": "-36.57%",
+          "volume_24h_change": "-37.84%",
+          "tvl_change": "-2.02%"
+        }
+      },
+      {
+        "name": "Base 0.3%プール",
+        "apr": "72.65%",
+        "tvl": "$71.68M",
+        "volume_24h": "$47.56M",
+        "change_vs_prev": {
+          "apr_change": "-43.50%",
+          "volume_24h_change": "-46.53%",
+          "tvl_change": "-5.36%"
+        }
+      }
+    ],
+    "check_message": "#ETHが下落中。#ETH偏り・下限側レンジ外・下落耐性を確認"
+  },
+  "domestic": {
+    "bitflyer_eth_24h": "3,183.78 ETH",
+    "coincheck_eth_24h": "727.47 ETH",
+    "combined_eth": "3,911.25 ETH",
+    "combined_usd": "$5.70M",
+    "retrieved_at": "2026-12-11 07:37 JST"
+  },
+  "footer": {
+    "retrieved_at": "2026-12-11 07:37 JST",
+    "usd_jpy": "¥161.12",
+    "sources": "CoinMarketCap API / GeckoTerminal / DefiLlama / ExchangeRate-API / bitFlyer公式API / Coincheck公式API"
+  }
+}
