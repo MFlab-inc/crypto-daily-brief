@@ -1,0 +1,120 @@
+{
+  "target_date_jst": "2026-12-13",
+  "weekday_jp": "日",
+  "date_title": "2026年12月13日（日）暗号通貨・DEX市場概況",
+  "summary": "（シャドー運用中：ヘッドラインはフェーズ2で生成）",
+  "assets": [
+    {
+      "asset": "BTC",
+      "usd": "$47,789",
+      "jpy": "約770.9万円",
+      "change_24h": "-0.55%",
+      "direction": "down"
+    },
+    {
+      "asset": "ETH",
+      "usd": "$1,472",
+      "jpy": "約23.8万円",
+      "change_24h": "+0.26%",
+      "direction": "up"
+    },
+    {
+      "asset": "BNB",
+      "usd": "$450",
+      "jpy": "約7.26万円",
+      "change_24h": "-0.51%",
+      "direction": "down"
+    }
+  ],
+  "intraday_range": {
+    "BTC": {
+      "high": "$48,721",
+      "low": "$47,372",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-14T07:38:09.191891+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "ETH": {
+      "high": "$1,496",
+      "low": "$1,451",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-14T07:38:09.323839+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "BNB": {
+      "high": "$460",
+      "low": "$447",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-14T07:38:09.444508+09:00",
+      "representative": false,
+      "inconsistent": false
+    }
+  },
+  "scheduled_events": [],
+  "market": {
+    "fear_greed": {
+      "value": 5,
+      "label": "Extreme fear"
+    },
+    "market_cap": "$1.735兆",
+    "market_cap_jpy": "¥279.8兆",
+    "volume_24h": "$388.5億",
+    "volume_24h_jpy": "¥6.27兆",
+    "btc_dominance": "55.45%",
+    "eth_dominance": "10.39%"
+  },
+  "base": {
+    "tvl": "$38.68億",
+    "tvl_jpy": "¥6,240億",
+    "tvl_change": "+0.14%",
+    "tvl_direction": "up",
+    "dex_volume": "$5.469億",
+    "dex_volume_jpy": "¥882億",
+    "dex_volume_eth_usdc": "$23.98M",
+    "dex_volume_eth_usdc_jpy": "¥39億",
+    "usdc_dominance": "84.2%"
+  },
+  "lp": {
+    "pools": [
+      {
+        "name": "Base 0.05%プール",
+        "apr": "17.15%",
+        "tvl": "$4.30M",
+        "volume_24h": "$4.04M",
+        "change_vs_prev": {
+          "apr_change": "+17.95%",
+          "volume_24h_change": "+18.10%",
+          "tvl_change": "+0.12%"
+        }
+      },
+      {
+        "name": "Base 0.3%プール",
+        "apr": "29.82%",
+        "tvl": "$73.20M",
+        "volume_24h": "$19.94M",
+        "change_vs_prev": {
+          "apr_change": "+104.68%",
+          "volume_24h_change": "+107.09%",
+          "tvl_change": "+1.18%"
+        }
+      }
+    ],
+    "check_message": "#ETHが上昇中。#USDC偏り・上限側レンジ外・反落耐性を確認"
+  },
+  "domestic": {
+    "bitflyer_eth_24h": "1,949.02 ETH",
+    "coincheck_eth_24h": "240.15 ETH",
+    "combined_eth": "2,189.17 ETH",
+    "combined_usd": "$3.22M",
+    "retrieved_at": "2026-12-14 07:38 JST"
+  },
+  "footer": {
+    "retrieved_at": "2026-12-14 07:38 JST",
+    "usd_jpy": "¥161.32",
+    "sources": "CoinMarketCap API / GeckoTerminal / DefiLlama / ExchangeRate-API / bitFlyer公式API / Coincheck公式API"
+  }
+}
