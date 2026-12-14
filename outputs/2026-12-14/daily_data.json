@@ -1,0 +1,139 @@
+{
+  "target_date_jst": "2026-12-14",
+  "weekday_jp": "月",
+  "date_title": "2026年12月14日（月）暗号通貨・DEX市場概況",
+  "summary": "（シャドー運用中：ヘッドラインはフェーズ2で生成）",
+  "assets": [
+    {
+      "asset": "BTC",
+      "usd": "$45,827",
+      "jpy": "約739.7万円",
+      "change_24h": "-4.13%",
+      "direction": "down"
+    },
+    {
+      "asset": "ETH",
+      "usd": "$1,398",
+      "jpy": "約22.6万円",
+      "change_24h": "-5.10%",
+      "direction": "down"
+    },
+    {
+      "asset": "BNB",
+      "usd": "$435",
+      "jpy": "約7.02万円",
+      "change_24h": "-3.38%",
+      "direction": "down"
+    }
+  ],
+  "intraday_range": {
+    "BTC": {
+      "high": "$48,002",
+      "low": "$46,100",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-15T07:37:54.972960+09:00",
+      "representative": true,
+      "inconsistent": true,
+      "notable_move": true
+    },
+    "ETH": {
+      "high": "$1,489",
+      "low": "$1,414",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-15T07:37:55.134255+09:00",
+      "representative": true,
+      "inconsistent": true,
+      "notable_move": true
+    },
+    "BNB": {
+      "high": "$452",
+      "low": "$436",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-15T07:37:55.302425+09:00",
+      "representative": false,
+      "inconsistent": true
+    }
+  },
+  "scheduled_events": [
+    {
+      "title": "CPI m/m",
+      "country": "CAD",
+      "impact": "High",
+      "time_jst": "2026-12-14T22:30:00+09:00"
+    },
+    {
+      "title": "Median CPI y/y",
+      "country": "CAD",
+      "impact": "High",
+      "time_jst": "2026-12-14T22:30:00+09:00"
+    },
+    {
+      "title": "Trimmed CPI y/y",
+      "country": "CAD",
+      "impact": "High",
+      "time_jst": "2026-12-14T22:30:00+09:00"
+    }
+  ],
+  "market": {
+    "fear_greed": {
+      "value": 5,
+      "label": "Extreme fear"
+    },
+    "market_cap": "$1.673兆",
+    "market_cap_jpy": "¥270.0兆",
+    "volume_24h": "$538.3億",
+    "volume_24h_jpy": "¥8.69兆",
+    "btc_dominance": "54.97%",
+    "eth_dominance": "10.18%"
+  },
+  "base": {
+    "tvl": "$37.76億",
+    "tvl_jpy": "¥6,094億",
+    "tvl_change": "-2.38%",
+    "tvl_direction": "down",
+    "dex_volume": "$6.126億",
+    "dex_volume_jpy": "¥989億",
+    "dex_volume_eth_usdc": "$48.20M",
+    "dex_volume_eth_usdc_jpy": "¥78億",
+    "usdc_dominance": "83.6%"
+  },
+  "lp": {
+    "pools": [
+      {
+        "name": "Base 0.05%プール",
+        "apr": "30.74%",
+        "tvl": "$4.14M",
+        "volume_24h": "$6.98M",
+        "change_vs_prev": {
+          "apr_change": "+79.25%",
+          "volume_24h_change": "+72.70%",
+          "tvl_change": "-3.66%"
+        }
+      },
+      {
+        "name": "Base 0.3%プール",
+        "apr": "65.17%",
+        "tvl": "$69.26M",
+        "volume_24h": "$41.22M",
+        "change_vs_prev": {
+          "apr_change": "+118.52%",
+          "volume_24h_change": "+106.75%",
+          "tvl_change": "-5.38%"
+        }
+      }
+    ],
+    "check_message": "#ETHが下落中。#ETH偏り・下限側レンジ外・下落耐性を確認"
+  },
+  "domestic": {
+    "bitflyer_eth_24h": "2,729.51 ETH",
+    "coincheck_eth_24h": "736.07 ETH",
+    "combined_eth": "3,465.57 ETH",
+    "combined_usd": "$4.84M",
+    "retrieved_at": "2026-12-15 07:37 JST"
+  },
+  "footer": {
+    "retrieved_at": "2026-12-15 07:37 JST",
+    "usd_jpy": "¥161.40",
+    "sources": "CoinMarketCap API / GeckoTerminal / DefiLlama / ExchangeRate-API / bitFlyer公式API / Coincheck公式API"
+  }
+}
