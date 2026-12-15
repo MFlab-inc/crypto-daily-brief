@@ -1,0 +1,606 @@
+{
+  "target_date_jst": "2026-12-15",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年12月15日（火）",
+    "part1_headline": "Reutersによると、11月の米卸売物価指数（PPI）は市場予想ほど伸びが鈍化せず、基調的な価格上昇圧力が根強いことが示されたと報じられました。",
+    "part1_points": "・SECの開示部門がWisdomTreeのトークン化ETF株式運用について責任追及を勧告しない方針を示したと報じられました（The Block、Cointelegraph、12月15日。公式発表は未確認）。\n・イングランド銀行が、準備金からの収益制限や発行上限を含むスターリング建てステーブルコインの最終規則を公表したと報じられました（The Block、Cointelegraph、12月15日。公式発表は未確認）。\n・Reutersによると、根強いインフレ懸念を背景に金価格が上昇し、FRBによる追加利上げ観測が意識された可能性があると報じられました（Reuters、12月15日）。\n・Reutersによると、イラクのバスラ石油港付近でタンカーがドローン攻撃を受けたと関係者が述べたと報じられました。攻撃主体・被害の詳細は未確認です（Reuters、12月15日）。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $1.658兆（¥268.2兆）｜24時間取引高 $777.4億（¥12.57兆）\n・ #BTC：$44,984（約727.7万円）｜24時間比 -1.73%\n　（24時間レンジ $43,629〜$46,419）\n・ #ETH：$1,398（約22.6万円）｜24時間比 +0.02%\n　（24時間レンジ $1,350〜$1,425）\n・ #BNB：$436（約7.05万円）｜24時間比 +0.27%\n・市場心理：Fear & Greed 5（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.61%｜ETH 10.31%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月16日07:37 JST、USD/JPY ¥161.76",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $6.55M vs Base上ETH/USDC $54.67M｜参考：Base上DEX全体 $9.785億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $37.59億（¥6,081億）｜24時間比 -0.43%｜USDCドミナンス 82.7%\n・ ETH/USDC（Base）参考APR：0.05% 41.88%（TVL $3.98M／24h出来高 $9.13M）｜0.3% 71.86%（TVL $69.41M／24h出来高 $45.55M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月16日07:37 JST",
+    "part2_flow": "①【出来事・ニュース】Reutersによると、11月の米卸売物価指数（PPI）は市場予想ほど伸びが鈍化せず、基調的な価格上昇圧力が根強いことが示されたと報じられました → 【地政学・マクロの変化】根強いインフレ圧力を背景に、FRBによる追加利上げ観測が改めて意識された可能性があります → 【中間市場指標・市場心理】Reutersによれば金価格が上昇し、インフレ懸念の高まりが市場心理に影響した可能性があります → 【暗号通貨価格】 #BTC -1.73%、 #ETH +0.02%（24時間比）で、同時期はBTCがやや軟調に推移する一方、ETHはほぼ横ばいの値動きでした。\n②【出来事・ニュース】SECの開示部門がWisdomTreeのトークン化ETF株式運用について責任追及を勧告しない方針を示したと報じられました（The Block、Cointelegraph、公式発表は未確認） → 【暗号通貨価格】 #BTC -1.73%、 #ETH +0.02%（24時間比）で、同時期はBTC・ETHともに顕著な反応は確認されていません。\n③【出来事・ニュース】イングランド銀行が、準備金からの収益制限や発行上限を含むスターリング建てステーブルコインの最終規則を公表したと報じられました（The Block、Cointelegraph、公式発表は未確認） → 【暗号通貨価格】 #BTC -1.73%、 #ETH +0.02%（24時間比）で、同時期はBTC・ETHともに顕著な反応は確認されていません。",
+    "lp_comment": "参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは30.74%→41.88%へ上昇しました（24時間出来高 +30.83%、TVL -3.99%）。\nBase 0.3%プールの参考APRは65.17%→71.86%へ上昇しました（24時間出来高 +10.50%、TVL +0.22%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比+0.02%と上昇中のため、USDC偏り・上限側レンジ外・反落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "インフレ圧力の根強さを示す指標やFRBの金融政策を巡る思惑に加え、地政学面の緊張も重なり、地合いはやや不透明な状況です。今後の金融政策や規制動向の進展について、見極めが必要な局面が続いています。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "米PPI発表、BTC軟調推移",
+  "audit_ledger": [
+    {
+      "source": "SEC",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "published_at": "Tue, 15 Dec 2026 13:00:14 -0500",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 規制当局間の監督サミット開催の手続き的発表で波及経路なし"
+    },
+    {
+      "source": "FRB（speeches）",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+      "title": "Bowman, Introductory Remarks",
+      "published_at": "Tue, 15 Dec 2026 12:00:00 GMT",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: FRB高官の規制協調に関する講演で金融政策と無関係"
+    },
+    {
+      "source": "OCC",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-116.html",
+      "title": "Comptroller Jonathan V. Gould Testifies on Agency Priorities",
+      "published_at": "15 Dec 2026 10:15:00 -0500",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: OCC長官の議会証言紹介で手続き的発表のため不採用"
+    },
+    {
+      "source": "CFTC",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
+      "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
+      "published_at": "Tue, 15 Dec 2026 18:52:36 +0000",
+      "candidate_id": 4,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 候補1と同じ監督サミットの共同発表で手続き的"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
+      "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
+      "published_at": "Tue, 15 Dec 2026 17:00:00 +0900",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 国債市場モニタリング指標の市中協議で波及経路なし"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
+      "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
+      "published_at": "Tue, 15 Dec 2026 17:00:00 +0900",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 銀行流動性リスク管理原則の市中協議で波及経路なし"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
+      "title": "短観（12月）＜調査全容＞",
+      "published_at": "Tue, 15 Dec 2026 08:50:00 +0900",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 日銀短観の調査全容リンクのみで内容記載なし"
+    },
+    {
+      "source": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
+      "title": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
+      "published_at": "Mon, 14 Dec 2026 22:53:34 +0000",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 米印貿易協定の一般政治発表で波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
+      "title": "Presidential Message on Bill of Rights Day",
+      "published_at": "Tue, 15 Dec 2026 20:13:33 +0000",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 権利章典記念日の大統領声明で市場と無関係"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+      "title": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
+      "published_at": "Tue, 15 Dec 2026 20:07:44 +0000",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ファーストレディの教育関連行事で市場と無関係"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "title": "Doral Declaration",
+      "published_at": "Tue, 15 Dec 2026 19:34:10 +0000",
+      "candidate_id": 11,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: G20宣言の一般声明で波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court/",
+      "title": "Newsom’s Gutless Mercy-for-Killers Scheme Rebuked by California Supreme Court",
+      "published_at": "Tue, 15 Dec 2026 19:01:01 +0000",
+      "candidate_id": 12,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 州司法に関する政治的声明で市場と無関係"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
+      "title": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
+      "published_at": "Tue, 15 Dec 2026 17:58:10 +0000",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: エネルギー政策の一般声明で具体的材料を欠く"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+      "title": "The Trump Route for International Peace and Prosperity Accords Declaration",
+      "published_at": "Tue, 15 Dec 2026 16:07:33 +0000",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 地域和平宣言の一般声明で波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス（大統領令等）",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "title": "Doral Declaration",
+      "published_at": "Tue, 15 Dec 2026 19:34:10 +0000",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 候補11と同一の宣言（重複）"
+    },
+    {
+      "source": "ホワイトハウス（大統領令等）",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+      "title": "The Trump Route for International Peace and Prosperity Accords Declaration",
+      "published_at": "Tue, 15 Dec 2026 16:07:33 +0000",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 候補14と同一の宣言（重複）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+      "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+      "published_at": "Tue, 15 Dec 2026 19:19:22 GMT",
+      "candidate_id": 17,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: インフレ懸念と金価格上昇、FRB利上げ観測継続の市場環境材料として採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ?oc=5",
+      "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers - Reuters",
+      "published_at": "Tue, 15 Dec 2026 19:06:51 GMT",
+      "candidate_id": 18,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: メキシコ関税交渉の一般通商記事で優先対象外"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1ZkYUZheXdaWlBOMy00dHhCY1NPZWdHRkc5OG9qMld2b2tYd0Rici0ya2hLamRBam13SVJocmp6b0VrMmQtYVZPZ09yVFRLeW1TdXQ4dlZ3R3NGT2M4OWpISUllNmJ6alVVSEl2NDNxZWhIV1NFcnl4bDh1Z2dDaklsUmFxeDU3YjhUUUcyLTJfZm9ZcmdGazZTc2Jqd1RoZ1dKRWNINA?oc=5",
+      "title": "Venezuela's Rodriguez asks EU to drop sanction discussion - Reuters",
+      "published_at": "Tue, 15 Dec 2026 18:31:43 GMT",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 制裁撤回要請の記事だが優先対象の種類に該当せず"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDBXM09LSE5KNmtFLXVoOE55N08zcmFqRW1jVTh5eTl2bUZiZkFrZzZiVmJhdWNZRkp0NDVHWnJVdTdlMEhObVhXNFJXWlVMQkt6cTh5T0dqQUhqMEFQSDIxTElRX1N3bEZvSkdlUTZUbllfLWZoLXctYWozMFZKeTVjZ0NxVmdtY1EtbEF4YUV1QmVPdlpWTThpR3FsSkVwaHlINXBhUQ?oc=5",
+      "title": "US monthly producer prices ease; underlying trend firmer - Reuters",
+      "published_at": "Tue, 15 Dec 2026 18:06:42 GMT",
+      "candidate_id": 20,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: 米PPIが予想ほど鈍化せず基調的圧力が根強い、指標日の主材料として採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUlONURYTzhPZUtGcnVQb1JyRTlHeVlmN2VXbDRrMGNpMWUzenVmNUJiN3E2TEFZRzNMb0JaWmx3dGItYXFOWnFLLWxxQ0VPdnVLV2REczZWRU9VSEtkU1BHMkRBUDZyVHo2TTJ1NjFXUGZoZW01WUVra2QwQzd3YVQ1NlJrWEk5MVZySXdFOVpyUUxicFlZZFZhZktnR0JUM3dGNEY2blpOTlN5Q2pSamI4MXE4bVhXdW1LMHN0NktTSzItYm5QUVpSMWY?oc=5",
+      "title": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries - Reuters",
+      "published_at": "Tue, 15 Dec 2026 17:29:57 GMT",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 製油所再開提携の発表で優先対象の種類に該当せず"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53?oc=5",
+      "title": "Drone hits tanker near Iraq's Basra oil port, officials say - Reuters",
+      "published_at": "Tue, 15 Dec 2026 16:47:25 GMT",
+      "candidate_id": 22,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: バスラ石油港近くでタンカーがドローン攻撃を受けたと関係者が言及、産油施設攻撃として採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
+      "title": "Dollar near one-year high ahead of central bank meetings - Reuters",
+      "published_at": "Tue, 15 Dec 2026 15:34:19 GMT",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0ZJMm9YTkhTRWlOa3RiOG9hOVRLVThfQVRaWERXZGNVR1lCTGZ1aW9ua2FDUmdGeXN3YjVaSnRnejZIbUVhb1lrZ0hXR25rbGU2WXl4MTNPWi1oWEJlM0RwUGR0Qm1GMmo1bG1CbVJtTEVFb2hLRl9MdzRFQkRDMjJkbGh2VHMyUTZvalZjeG9LSndZem1ZZi1GZWxSQmNvUHVTLTNRR0xXdzFwREZ1ZzBBUkNIM3FSdUl6Y2hNSEJJQ3NhN241STdn?oc=5",
+      "title": "Belarus interested in North Korean military technology, Lukashenko says - Reuters",
+      "published_at": "Tue, 15 Dec 2026 14:47:24 GMT",
+      "candidate_id": 24,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: ベラルーシの一般的地政学発言で優先対象の種類に該当せず"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQW1wM0lhR3NBRTZ4YmF5OGFaVEVSR29LMnQ3LUd0eE1hcWRmUWIxdGxkWGVwS1ZUQkhMeTFTcWhUaFhnQngzY2N6ZTkycDhub01DelVqMGtFZEJObUJIMUliUlZiZDk5WXJVOUpDdGVSbS1PalNxTnByRjJyZnNJOHJ5MUFVT0REc3NGTFNHV29lUEZnQ1Z0Vy1kOA?oc=5",
+      "title": "South African rand steady ahead of inflation data - Reuters",
+      "published_at": "Tue, 15 Dec 2026 12:26:12 GMT",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 南アフリカランド為替の指標待ち記事で波及経路薄い"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
+      "published_at": "Tue, 15 Dec 2026 10:01:51 GMT",
+      "candidate_id": 26,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWhyYjQ0MkllNHlqa24tODlTX242NUFFNDZEeEE5enVlNW5weGt3U3NoMk5HZGV6OGw0VDMzM0lvYmcwRWVVVS13b1dMM0NQLVRmX0dCdTZuOE5KcVVuczU2SWJRMG5kcVhSY1ZZRGFKSTNqdnQ1OEw1R21DbXRnbkpOSVp1NkRTeFhyc0UtTUp1ZVdDYXU4QXFnZXExTkduYTFTeWdmbkM2UHl5ZTdHbXA1cGV1a1h4S3hBQV9GZktxc1k1?oc=5",
+      "title": "Two Indian seafarers missing after attack on ship off Oman coast - Reuters",
+      "published_at": "Tue, 15 Dec 2026 09:40:34 GMT",
+      "candidate_id": 27,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNak9sLTAtV0NaR29XUHhWc2pSZnN5RVMtYmE2RkpYQWxhamNzZElta0RJQ2xXaEJYNG82UG5ZM25ZWm5CbnExUExEblRIWlI3cG03SWQ4YTZKSnJHWExJVWhPZ2p1bVptZENIMExUdVFwaTVKMXY2WENMOGgtM0xKaW92RVotLWRGRXNUbjZPYzVuZnBXRHM0ZldSRmg5STV1Zjc5WF96cWs?oc=5",
+      "title": "South Africa's inflation quickens; economists divided on rate outlook - Reuters",
+      "published_at": "Tue, 15 Dec 2026 09:23:40 GMT",
+      "candidate_id": 28,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 南アフリカインフレ加速の一般経済記事で波及経路薄い"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGQwdjFhdk1XZGZSZEZaTkY3aVVERnpWVkRPRVFfb1FUanhlc2pDRUppZC1pSHE4OG9BdURsaXBiX0NBTjFVY2ZDYms5eGNSejRWQjlKTHRfdGpuM284QnNpQlluZ0Y0N1hFbnNvVXNXdnlWWWVOdnYwTm10cVc1bW1HcFBwTzcxdjkwSk1rd0pwSHF3clc0blRsX01JX2RBMmhsTkUwTWYxNUxtLS1hOFFoRjh6bmNWbkQ4RU1Rc1c?oc=5",
+      "title": "China's November refinery throughput falls 3.1% as crude imports lift implied stockbuild - Reuters",
+      "published_at": "Tue, 15 Dec 2026 06:19:36 GMT",
+      "candidate_id": 29,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 中国製油所稼働率の一般統計記事で波及経路薄い"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1h1Z3Rob2daYzZTLXpMcEpQanhUQjJSVE53cFdvYk5XNmE2QkQ5ZzQyUmU4Q1RwekFObU41SldvLUkzY0ZqZzFpXzhXeDFQRVFLWElnamU4V2lIdmtJR0FvcGtqdWZET3lyb1hJODU0N0NFS2wyQzd4R0YwM3dLZUFsUkVQYW5hX2oxeHNXWWJZbWFMRnpxalI0V2xEUzZLeFFLdHVFWQ?oc=5",
+      "title": "Bank of Japan set to hike rates to 31-year high, signal more to come - Reuters",
+      "published_at": "Tue, 15 Dec 2026 02:31:41 GMT",
+      "candidate_id": 30,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5",
+      "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - Reuters",
+      "published_at": "Tue, 15 Dec 2026 01:35:56 GMT",
+      "candidate_id": 31,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+      "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+      "published_at": "Tue, 15 Dec 2026 21:56:53 +0000",
+      "candidate_id": 32,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独の詐欺センター起訴記事で裏付けなし"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "published_at": "Tue, 15 Dec 2026 21:47:40 +0000",
+      "candidate_id": 33,
+      "verified_by": "The Block・Cointelegraphの独立2ソース",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: SECがWisdomTreeのトークン化ETFに無措置文書、独立2ソースで採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+      "published_at": "Tue, 15 Dec 2026 21:10:26 +0000",
+      "candidate_id": 34,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のAaveガバナンス提案で裏付けなし"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bank of England lays out final terms for sterling stablecoins",
+      "published_at": "Tue, 15 Dec 2026 20:44:48 +0000",
+      "candidate_id": 35,
+      "verified_by": "The Block・Cointelegraphの独立2ソース",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: イングランド銀行のステーブルコイン最終規則、独立2ソースで採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
+      "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+      "published_at": "Tue, 15 Dec 2026 20:21:25 +0000",
+      "candidate_id": 36,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のWLFI関連議員書簡記事で裏付けなし"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "published_at": "Tue, 15 Dec 2026 19:10:43 +0000",
+      "candidate_id": 37,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のイーサリアム出金テスト記事で裏付けなし"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+      "published_at": "Tue, 15 Dec 2026 18:19:39 +0000",
+      "candidate_id": 38,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のステーブルコイン準備規制分析記事で裏付けなし"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "published_at": "Tue, 15 Dec 2026 18:03:32 +0000",
+      "candidate_id": 39,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 候補20と同じPPI事実のtier3重複、裏取り済みのため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Google Cloud shuts down blockchain node services amid institutional push",
+      "published_at": "Tue, 15 Dec 2026 17:38:26 +0000",
+      "candidate_id": 40,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のGoogle Cloudサービス終了記事で裏付けなし"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+      "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+      "published_at": "Tue, 15 Dec 2026 17:37:29 +0000",
+      "candidate_id": 41,
+      "verified_by": "The Block・Cointelegraphの独立2ソース",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: SECのWisdomTree無措置文書に関する独立2ソース報道として採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+      "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
+      "published_at": "Tue, 15 Dec 2026 16:39:55 +0000",
+      "candidate_id": 42,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のCoinbase耐量子化対応記事で裏付けなし"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+      "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+      "published_at": "Tue, 15 Dec 2026 16:05:02 +0000",
+      "candidate_id": 43,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のBTC含み損保有比率分析記事で裏付けなし"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+      "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+      "published_at": "Tue, 15 Dec 2026 16:00:00 +0000",
+      "candidate_id": 44,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のCoinbase株式パーペチュアル上場記事で裏付けなし"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+      "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+      "published_at": "Tue, 15 Dec 2026 15:10:47 +0000",
+      "candidate_id": 45,
+      "verified_by": "The Block・Cointelegraphの独立2ソース",
+      "decision": "採用（独立2ソース）",
+      "reason": "A: イングランド銀行ステーブルコイン上限規則の独立2ソース報道として採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+      "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+      "published_at": "Tue, 15 Dec 2026 13:59:32 +0000",
+      "candidate_id": 46,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のLedger脆弱性詳細記事で裏付けなし"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+      "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+      "published_at": "Tue, 15 Dec 2026 07:20:59 +0000",
+      "candidate_id": 47,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: tier3単独のButerin技術提案で意見・分析のため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "published_at": "Tue, 15 Dec 2026 05:38:11 +0000",
+      "candidate_id": 48,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 候補47と同一提案の意見記事で独立2ソース要件の事実報道に該当せず"
+    }
+  ],
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 1
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 1
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 1
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 1
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 3
+    },
+    "米財務省": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 1
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 6
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 2
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "failed",
+      "detail": "HTTP 429"
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 19
+    },
+    "Cointelegraph Japan": {
+      "status": "failed",
+      "detail": "HTTP 410"
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 18
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 49
+    }
+  },
+  "news_candidate_count": 48,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC -1.73%、 #ETH +0.02%（24時間比）",
+  "part1_md": "【対象日】2026年12月15日（火）\n\n【ヘッドライン】\nReutersによると、11月の米卸売物価指数（PPI）は市場予想ほど伸びが鈍化せず、基調的な価格上昇圧力が根強いことが示されたと報じられました。\n\n【主要なポイント】\n・SECの開示部門がWisdomTreeのトークン化ETF株式運用について責任追及を勧告しない方針を示したと報じられました（The Block、Cointelegraph、12月15日。公式発表は未確認）。\n・イングランド銀行が、準備金からの収益制限や発行上限を含むスターリング建てステーブルコインの最終規則を公表したと報じられました（The Block、Cointelegraph、12月15日。公式発表は未確認）。\n・Reutersによると、根強いインフレ懸念を背景に金価格が上昇し、FRBによる追加利上げ観測が意識された可能性があると報じられました（Reuters、12月15日）。\n・Reutersによると、イラクのバスラ石油港付近でタンカーがドローン攻撃を受けたと関係者が述べたと報じられました。攻撃主体・被害の詳細は未確認です（Reuters、12月15日）。\n",
+  "part2_md": "【市場のフロー】\n①【出来事・ニュース】Reutersによると、11月の米卸売物価指数（PPI）は市場予想ほど伸びが鈍化せず、基調的な価格上昇圧力が根強いことが示されたと報じられました → 【地政学・マクロの変化】根強いインフレ圧力を背景に、FRBによる追加利上げ観測が改めて意識された可能性があります → 【中間市場指標・市場心理】Reutersによれば金価格が上昇し、インフレ懸念の高まりが市場心理に影響した可能性があります → 【暗号通貨価格】 #BTC -1.73%、 #ETH +0.02%（24時間比）で、同時期はBTCがやや軟調に推移する一方、ETHはほぼ横ばいの値動きでした。\n②【出来事・ニュース】SECの開示部門がWisdomTreeのトークン化ETF株式運用について責任追及を勧告しない方針を示したと報じられました（The Block、Cointelegraph、公式発表は未確認） → 【暗号通貨価格】 #BTC -1.73%、 #ETH +0.02%（24時間比）で、同時期はBTC・ETHともに顕著な反応は確認されていません。\n③【出来事・ニュース】イングランド銀行が、準備金からの収益制限や発行上限を含むスターリング建てステーブルコインの最終規則を公表したと報じられました（The Block、Cointelegraph、公式発表は未確認） → 【暗号通貨価格】 #BTC -1.73%、 #ETH +0.02%（24時間比）で、同時期はBTC・ETHともに顕著な反応は確認されていません。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは30.74%→41.88%へ上昇しました（24時間出来高 +30.83%、TVL -3.99%）。\nBase 0.3%プールの参考APRは65.17%→71.86%へ上昇しました（24時間出来高 +10.50%、TVL +0.22%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比+0.02%と上昇中のため、USDC偏り・上限側レンジ外・反落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\nインフレ圧力の根強さを示す指標やFRBの金融政策を巡る思惑に加え、地政学面の緊張も重なり、地合いはやや不透明な状況です。今後の金融政策や規制動向の進展について、見極めが必要な局面が続いています。\n",
+  "numeric_record_md": "【対象日】2026年12月15日（火）\n\n【主要指標】\n・市場全体：時価総額 $1.658兆（¥268.2兆）｜24時間取引高 $777.4億（¥12.57兆）\n・ #BTC：$44,984（約727.7万円）｜24時間比 -1.73%\n　（24時間レンジ $43,629〜$46,419）\n・ #ETH：$1,398（約22.6万円）｜24時間比 +0.02%\n　（24時間レンジ $1,350〜$1,425）\n・ #BNB：$436（約7.05万円）｜24時間比 +0.27%\n・市場心理：Fear & Greed 5（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.61%｜ETH 10.31%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月16日07:37 JST、USD/JPY ¥161.76\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $6.55M vs Base上ETH/USDC $54.67M｜参考：Base上DEX全体 $9.785億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $37.59億（¥6,081億）｜24時間比 -0.43%｜USDCドミナンス 82.7%\n・ ETH/USDC（Base）参考APR：0.05% 41.88%（TVL $3.98M／24h出来高 $9.13M）｜0.3% 71.86%（TVL $69.41M／24h出来高 $45.55M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月16日07:37 JST\n"
+}
