@@ -1,0 +1,87 @@
+{
+  "run_id": "20261218T073827_JST",
+  "fetched_at": "2026-12-18T07:38:27.032396+09:00",
+  "cmc": {
+    "BTC": {
+      "price": 45698.39149984161,
+      "chg": 3.565871969652
+    },
+    "ETH": {
+      "price": 1475.5170081405447,
+      "chg": 8.717280086883
+    },
+    "BNB": {
+      "price": 442.8175932614517,
+      "chg": 3.011993747815
+    },
+    "global": {
+      "mcap": 1690198412125.7324,
+      "vol": 67504397756.54,
+      "btc_d": 54.353007122987,
+      "eth_d": 10.672228822132
+    },
+    "fg": {
+      "value": 5,
+      "label": "Extreme fear"
+    }
+  },
+  "fx": 162.110275,
+  "gecko_005": {
+    "apr": 44.45670627088529,
+    "tvl": 4413997.8755,
+    "vol": 10752427.7825433
+  },
+  "gecko_03": {
+    "apr": 62.01147512455446,
+    "tvl": 70795123.8724,
+    "vol": 40092329.3420373
+  },
+  "base_tvl": 3864199882.484164,
+  "base_tvl_chg": 5.222778363782748,
+  "base_dex": 1035541018.6100001,
+  "usdc_dominance": 83.01791974019807,
+  "bitflyer": {
+    "volume_eth": 4262.9361311,
+    "source": "bitFlyer公式API",
+    "field": "volume (rolling 24h)",
+    "retrieved_at": "2026-12-18T07:38:29.493294+09:00"
+  },
+  "coincheck": {
+    "volume_eth": 1011.64598,
+    "source": "Coincheck公式API",
+    "field": "volume (24h)",
+    "retrieved_at": "2026-12-18T07:38:29.860059+09:00"
+  },
+  "intraday_range": {
+    "BTC": {
+      "high": "$46,444",
+      "low": "$43,701",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-18T07:38:29.860266+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "ETH": {
+      "high": "$1,507",
+      "low": "$1,348",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-18T07:38:29.995749+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "BNB": {
+      "high": "$447",
+      "low": "$427",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-18T07:38:30.118341+09:00",
+      "representative": false,
+      "inconsistent": false
+    }
+  },
+  "intraday_window": {
+    "start": "2026-12-16T17:00:00-05:00",
+    "end": "2026-12-17T17:00:00-05:00"
+  }
+}

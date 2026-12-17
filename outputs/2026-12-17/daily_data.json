@@ -1,0 +1,169 @@
+{
+  "target_date_jst": "2026-12-17",
+  "weekday_jp": "木",
+  "date_title": "2026年12月17日（木）暗号通貨・DEX市場概況",
+  "summary": "（シャドー運用中：ヘッドラインはフェーズ2で生成）",
+  "assets": [
+    {
+      "asset": "BTC",
+      "usd": "$45,698",
+      "jpy": "約740.8万円",
+      "change_24h": "+3.57%",
+      "direction": "up"
+    },
+    {
+      "asset": "ETH",
+      "usd": "$1,476",
+      "jpy": "約23.9万円",
+      "change_24h": "+8.72%",
+      "direction": "up"
+    },
+    {
+      "asset": "BNB",
+      "usd": "$443",
+      "jpy": "約7.18万円",
+      "change_24h": "+3.01%",
+      "direction": "up"
+    }
+  ],
+  "intraday_range": {
+    "BTC": {
+      "high": "$46,444",
+      "low": "$43,701",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-18T07:38:29.860266+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "ETH": {
+      "high": "$1,507",
+      "low": "$1,348",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-18T07:38:29.995749+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": false
+    },
+    "BNB": {
+      "high": "$447",
+      "low": "$427",
+      "source": "coinbase",
+      "retrieved_at": "2026-12-18T07:38:30.118341+09:00",
+      "representative": false,
+      "inconsistent": false
+    }
+  },
+  "scheduled_events": [
+    {
+      "title": "Employment Change",
+      "country": "AUD",
+      "impact": "High",
+      "time_jst": "2026-12-17T09:30:00+09:00"
+    },
+    {
+      "title": "Unemployment Rate",
+      "country": "AUD",
+      "impact": "High",
+      "time_jst": "2026-12-17T09:30:00+09:00"
+    },
+    {
+      "title": "Monetary Policy Summary",
+      "country": "GBP",
+      "impact": "High",
+      "time_jst": "2026-12-17T21:00:00+09:00"
+    },
+    {
+      "title": "MPC Official Bank Rate Votes",
+      "country": "GBP",
+      "impact": "High",
+      "time_jst": "2026-12-17T21:00:00+09:00"
+    },
+    {
+      "title": "Official Bank Rate",
+      "country": "GBP",
+      "impact": "High",
+      "time_jst": "2026-12-17T21:00:00+09:00"
+    },
+    {
+      "title": "Main Refinancing Rate",
+      "country": "EUR",
+      "impact": "High",
+      "time_jst": "2026-12-17T22:15:00+09:00"
+    },
+    {
+      "title": "Monetary Policy Statement",
+      "country": "EUR",
+      "impact": "High",
+      "time_jst": "2026-12-17T22:15:00+09:00"
+    },
+    {
+      "title": "ECB Press Conference",
+      "country": "EUR",
+      "impact": "High",
+      "time_jst": "2026-12-17T22:45:00+09:00"
+    }
+  ],
+  "market": {
+    "fear_greed": {
+      "value": 5,
+      "label": "Extreme fear"
+    },
+    "market_cap": "$1.690兆",
+    "market_cap_jpy": "¥274.0兆",
+    "volume_24h": "$675.0億",
+    "volume_24h_jpy": "¥10.94兆",
+    "btc_dominance": "54.35%",
+    "eth_dominance": "10.67%"
+  },
+  "base": {
+    "tvl": "$38.64億",
+    "tvl_jpy": "¥6,264億",
+    "tvl_change": "+5.22%",
+    "tvl_direction": "up",
+    "dex_volume": "$10.355億",
+    "dex_volume_jpy": "¥1,679億",
+    "dex_volume_eth_usdc": "$50.84M",
+    "dex_volume_eth_usdc_jpy": "¥82億",
+    "usdc_dominance": "83.0%"
+  },
+  "lp": {
+    "pools": [
+      {
+        "name": "Base 0.05%プール",
+        "apr": "44.46%",
+        "tvl": "$4.41M",
+        "volume_24h": "$10.75M",
+        "change_vs_prev": {
+          "apr_change": "+62.14%",
+          "volume_24h_change": "+77.70%",
+          "tvl_change": "+9.60%"
+        }
+      },
+      {
+        "name": "Base 0.3%プール",
+        "apr": "62.01%",
+        "tvl": "$70.80M",
+        "volume_24h": "$40.09M",
+        "change_vs_prev": {
+          "apr_change": "-23.23%",
+          "volume_24h_change": "-19.13%",
+          "tvl_change": "+5.34%"
+        }
+      }
+    ],
+    "check_message": "#ETHが上昇中。#USDC偏り・上限側レンジ外・反落耐性を確認"
+  },
+  "domestic": {
+    "bitflyer_eth_24h": "4,262.94 ETH",
+    "coincheck_eth_24h": "1,011.65 ETH",
+    "combined_eth": "5,274.58 ETH",
+    "combined_usd": "$7.78M",
+    "retrieved_at": "2026-12-18 07:38 JST"
+  },
+  "footer": {
+    "retrieved_at": "2026-12-18 07:38 JST",
+    "usd_jpy": "¥162.11",
+    "sources": "CoinMarketCap API / GeckoTerminal / DefiLlama / ExchangeRate-API / bitFlyer公式API / Coincheck公式API"
+  }
+}
