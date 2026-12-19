@@ -1,0 +1,356 @@
+{
+  "target_date_jst": "2026-12-19",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年12月19日（土）",
+    "part1_headline": "Reutersによると、トランプ米大統領がFRB理事のクック氏の解任を望んでいると述べ、ハセット氏が関連の報告書を準備していると報じられました。",
+    "part1_points": "・Reutersによると、イエメンのフーシ派がラスイサでの作戦後、サウジアラビアの港湾を脅迫したと主張しました。被害・影響は未確認です（Reuters、12月19日）。\n・Reutersによると、イエメンのフーシ派がサウジアラビアのジザン地域の発電所を攻撃したと主張しました。被害・影響は未確認です（Reuters、12月19日）。\n・Reutersによると、ウクライナがロシア南部の製油所を攻撃したと発表し、別のドローン攻撃で3人が負傷したと報じられました（Reuters、12月19日）。\n・Reutersによると、米財務省が6社および石油タンカー9隻への制裁を解除したと報じられました（Reuters、12月19日）。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $1.740兆（¥281.3兆）｜24時間取引高 $489.0億（¥7.91兆）\n・ #BTC：$47,137（約762.2万円）｜24時間比 +3.23%\n　（24時間レンジ $45,516〜$47,438）\n・ #ETH：$1,561（約25.2万円）｜24時間比 +3.08%\n　（24時間レンジ $1,508〜$1,589）\n・ #BNB：$454（約7.35万円）｜24時間比 +2.59%\n・市場心理：Fear & Greed 8（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.50%｜ETH 10.97%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月20日07:37 JST、USD/JPY ¥161.70",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $7.00M vs Base上ETH/USDC $54.90M｜参考：Base上DEX全体 $9.446億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $39.69億（¥6,417億）｜24時間比 +3.13%｜USDCドミナンス 82.8%\n・ ETH/USDC（Base）参考APR：0.05% 35.69%（TVL $4.73M／24h出来高 $9.26M）｜0.3% 69.95%（TVL $71.45M／24h出来高 $45.64M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月20日07:37 JST",
+    "part2_flow": "①【出来事・ニュース】Reutersによると、トランプ米大統領がFRB理事のクック氏の解任を望んでいると述べ、ハセット氏が関連の報告書を準備していると報じられました（Reuters、12月19日） → 【地政学・マクロの変化】FRBの人事・独立性を巡る不透明感が市場で意識された可能性があります → 【暗号通貨価格】 #BTC +3.23%、 #ETH +3.08%（24時間比）で、同時期はやや強含みの展開でした。\n②【出来事・ニュース】Reutersによると、イエメンのフーシ派がサウジアラビアの港湾を脅迫したと主張し、ジザン地域の発電所を攻撃したと主張しました。被害・影響は未確認です（Reuters、12月19日） → 【地政学・マクロの変化】中東情勢の緊迫化が市場で意識された可能性があります → 【暗号通貨価格】 #BTC +3.23%、 #ETH +3.08%（24時間比）で、同時期は上昇傾向でした。\n③【出来事・ニュース】Reutersによると、ウクライナがロシア南部の製油所を攻撃したと発表し、米財務省が6社および石油タンカー9隻への制裁を解除したと報じられました（Reuters、12月19日） → 【地政学・マクロの変化】エネルギー市場や対ロシア制裁の方向性を巡る不透明感が市場で意識された可能性があります → 【暗号通貨価格】 #BTC +3.23%、 #ETH +3.08%（24時間比）で、同時期はしっかりとした値動きでした。",
+    "lp_comment": "参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは48.06%→35.69%へ低下しました（24時間出来高 -23.62%、TVL +2.83%）。\nBase 0.3%プールの参考APRは107.20%→69.95%へ低下しました（24時間出来高 -33.12%、TVL +2.50%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比+3.08%と上昇中のため、USDC偏り・上限側レンジ外・反落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "FRB人事を巡る思惑や中東・ウクライナ情勢など地政学リスクが重なり、市場心理は不透明な状況が続いています。今後もこれらの動向の見極めが必要です。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "FRB人事と中東情勢に関心集まる",
+  "audit_ledger": [
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+      "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
+      "published_at": "Sat, 19 Dec 2026 20:11:03 +0000",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ソマリア国籍者の難民資格終了に関する移民政策で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+      "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+      "published_at": "Sat, 19 Dec 2026 02:12:18 +0000",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 候補1と同様の移民政策ファクトシートで、暗号通貨・マクロへの波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+      "title": "25 America First Wins This Week",
+      "published_at": "Fri, 18 Dec 2026 23:11:23 +0000",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 政権の実績まとめの一般広報で、暗号通貨・マクロへの波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+      "title": "Vance tests 2028 message with young conservatives after Republican midterm losses - Reuters",
+      "published_at": "Sat, 19 Dec 2026 21:10:28 GMT",
+      "candidate_id": 4,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: バンス氏の2028年に向けた政治動向で、金利・為替等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
+      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - Reuters",
+      "published_at": "Sat, 19 Dec 2026 20:34:33 GMT",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: チリの銅山操業停止で、暗号通貨・金利・為替等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+      "published_at": "Sat, 19 Dec 2026 19:47:32 GMT",
+      "candidate_id": 6,
+      "verified_by": "Reuters記事本文の記載",
+      "decision": "採用",
+      "reason": "B: フーシ派がサウジ港湾を脅迫したとの主張で、主要な海上輸送路・産油国に関わる軍事行動の優先対象に該当"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ?oc=5",
+      "title": "Costa Rica extradites suspected drug trafficking ringleader to US - Reuters",
+      "published_at": "Sat, 19 Dec 2026 18:51:47 GMT",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: コスタリカの麻薬密売人引き渡しで、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+      "title": "Grief and anger mount as death toll rises to 50 in India mine blast - Reuters",
+      "published_at": "Sat, 19 Dec 2026 18:11:42 GMT",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: インドの鉱山爆発事故で、暗号通貨・マクロへの波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+      "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
+      "published_at": "Sat, 19 Dec 2026 16:08:09 GMT",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 見出しだけでは今後のインフレ統計の結果が書けず、発表前の見通し記事のため不採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "published_at": "Sat, 19 Dec 2026 15:26:28 GMT",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: イラン開戦経緯の上院調査方針で、地政学の解説・手続き的な内容のため優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+      "published_at": "Sat, 19 Dec 2026 14:17:35 GMT",
+      "candidate_id": 11,
+      "verified_by": "Reuters記事本文の記載",
+      "decision": "採用",
+      "reason": "B: フーシ派がサウジの発電所を攻撃したとの主張で、エネルギー施設への攻撃の優先対象に該当"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+      "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks - Reuters",
+      "published_at": "Sat, 19 Dec 2026 14:12:24 GMT",
+      "candidate_id": 12,
+      "verified_by": "Reuters記事本文の記載",
+      "decision": "採用",
+      "reason": "B: ウクライナがロシア南部の製油所を攻撃したとの発表で、産油・精製施設への攻撃の優先対象に該当"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
+      "published_at": "Sat, 19 Dec 2026 13:12:12 GMT",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 黒海での船舶へのドローン攻撃で、ロシア・ウクライナの一般的な戦況に近く優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+      "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
+      "published_at": "Sat, 19 Dec 2026 09:17:43 GMT",
+      "candidate_id": 14,
+      "verified_by": "Reuters記事本文の記載",
+      "decision": "採用",
+      "reason": "B: 米財務省が6社・タンカー9隻への制裁を解除したとの報道で、主要国の制裁の優先対象に該当"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByNGJyVlRoMjlkamQxSVp3alF0SXNyRngtRDNmUjRFN3NpMDR3VEpoWGNKTnMyNmI2bDBEWFFReVdUOHpUTFZOTVVBVWVIZTRiNG5ZeEVGTjF4WDRvd21oVm45Y2NPTEpzb1RMRHp3?oc=5",
+      "title": "Tourmaline Oil Corp (TRMOY.PK) | Stock Price & Latest News - Reuters",
+      "published_at": "Sat, 19 Dec 2026 07:19:21 GMT",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別銘柄の株価ページのみで内容が無く、誰が・何を・どこでを書けない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwMmhQVklDWmFkVlJrZTNPRWdCb1NybnhZV3c1SFk3N2t3WThyMmlZT2wtQllHYmVDd3hDV3B0NjZFWWo1QUpFbndWc1lEc1RDbEFIWnNxN1otWHZSNHBBQ0pTZ1hheHQ5VjRVMW8zbHE?oc=5",
+      "title": "OIL REFINERIES LTD. (OILRF.PK) | Stock Price & Latest News - Reuters",
+      "published_at": "Sat, 19 Dec 2026 07:19:21 GMT",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別銘柄の株価ページのみで内容が無く、誰が・何を・どこでを書けない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
+      "title": "US agrees to extend Trump tariff refunds for smaller importers - Reuters",
+      "published_at": "Fri, 18 Dec 2026 23:15:03 GMT",
+      "candidate_id": 17,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 関税還付延長の通商政策材料だが、主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
+      "title": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
+      "published_at": "Fri, 18 Dec 2026 22:54:46 GMT",
+      "candidate_id": 18,
+      "verified_by": "Reuters記事本文の記載",
+      "decision": "採用",
+      "reason": "B: トランプ氏がFRB理事クック氏の解任を望みハセット氏が報告書準備中との報道で、金融政策・FRB人事の区分で最上位のためヘッドラインの主題として採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "published_at": "Sat, 19 Dec 2026 21:47:34 +0000",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独かつ独立2ソース規定に該当する相手候補が無いため不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "published_at": "Sat, 19 Dec 2026 18:32:21 +0000",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独かつ独立2ソース規定に該当する相手候補が無いため不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "published_at": "Sat, 19 Dec 2026 05:30:00 +0000",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独かつ独立2ソース規定に該当する相手候補が無いため不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "published_at": "Fri, 18 Dec 2026 22:09:09 +0000",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独かつ独立2ソース規定に該当する相手候補が無いため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "published_at": "Fri, 18 Dec 2026 22:05:48 +0000",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独かつ独立2ソース規定に該当する相手候補が無いため不採用"
+    }
+  ],
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 0
+    },
+    "米財務省": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 3
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "failed",
+      "detail": "HTTP 429"
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 1
+    },
+    "Cointelegraph Japan": {
+      "status": "failed",
+      "detail": "HTTP 410"
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 4
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 49
+    }
+  },
+  "news_candidate_count": 23,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC +3.23%、 #ETH +3.08%（24時間比）",
+  "part1_md": "【対象日】2026年12月19日（土）\n\n【ヘッドライン】\nReutersによると、トランプ米大統領がFRB理事のクック氏の解任を望んでいると述べ、ハセット氏が関連の報告書を準備していると報じられました。\n\n【主要なポイント】\n・Reutersによると、イエメンのフーシ派がラスイサでの作戦後、サウジアラビアの港湾を脅迫したと主張しました。被害・影響は未確認です（Reuters、12月19日）。\n・Reutersによると、イエメンのフーシ派がサウジアラビアのジザン地域の発電所を攻撃したと主張しました。被害・影響は未確認です（Reuters、12月19日）。\n・Reutersによると、ウクライナがロシア南部の製油所を攻撃したと発表し、別のドローン攻撃で3人が負傷したと報じられました（Reuters、12月19日）。\n・Reutersによると、米財務省が6社および石油タンカー9隻への制裁を解除したと報じられました（Reuters、12月19日）。\n",
+  "part2_md": "【市場のフロー】\n①【出来事・ニュース】Reutersによると、トランプ米大統領がFRB理事のクック氏の解任を望んでいると述べ、ハセット氏が関連の報告書を準備していると報じられました（Reuters、12月19日） → 【地政学・マクロの変化】FRBの人事・独立性を巡る不透明感が市場で意識された可能性があります → 【暗号通貨価格】 #BTC +3.23%、 #ETH +3.08%（24時間比）で、同時期はやや強含みの展開でした。\n②【出来事・ニュース】Reutersによると、イエメンのフーシ派がサウジアラビアの港湾を脅迫したと主張し、ジザン地域の発電所を攻撃したと主張しました。被害・影響は未確認です（Reuters、12月19日） → 【地政学・マクロの変化】中東情勢の緊迫化が市場で意識された可能性があります → 【暗号通貨価格】 #BTC +3.23%、 #ETH +3.08%（24時間比）で、同時期は上昇傾向でした。\n③【出来事・ニュース】Reutersによると、ウクライナがロシア南部の製油所を攻撃したと発表し、米財務省が6社および石油タンカー9隻への制裁を解除したと報じられました（Reuters、12月19日） → 【地政学・マクロの変化】エネルギー市場や対ロシア制裁の方向性を巡る不透明感が市場で意識された可能性があります → 【暗号通貨価格】 #BTC +3.23%、 #ETH +3.08%（24時間比）で、同時期はしっかりとした値動きでした。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは48.06%→35.69%へ低下しました（24時間出来高 -23.62%、TVL +2.83%）。\nBase 0.3%プールの参考APRは107.20%→69.95%へ低下しました（24時間出来高 -33.12%、TVL +2.50%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比+3.08%と上昇中のため、USDC偏り・上限側レンジ外・反落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\nFRB人事を巡る思惑や中東・ウクライナ情勢など地政学リスクが重なり、市場心理は不透明な状況が続いています。今後もこれらの動向の見極めが必要です。\n",
+  "numeric_record_md": "【対象日】2026年12月19日（土）\n\n【主要指標】\n・市場全体：時価総額 $1.740兆（¥281.3兆）｜24時間取引高 $489.0億（¥7.91兆）\n・ #BTC：$47,137（約762.2万円）｜24時間比 +3.23%\n　（24時間レンジ $45,516〜$47,438）\n・ #ETH：$1,561（約25.2万円）｜24時間比 +3.08%\n　（24時間レンジ $1,508〜$1,589）\n・ #BNB：$454（約7.35万円）｜24時間比 +2.59%\n・市場心理：Fear & Greed 8（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.50%｜ETH 10.97%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月20日07:37 JST、USD/JPY ¥161.70\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $7.00M vs Base上ETH/USDC $54.90M｜参考：Base上DEX全体 $9.446億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $39.69億（¥6,417億）｜24時間比 +3.13%｜USDCドミナンス 82.8%\n・ ETH/USDC（Base）参考APR：0.05% 35.69%（TVL $4.73M／24h出来高 $9.26M）｜0.3% 69.95%（TVL $71.45M／24h出来高 $45.64M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月20日07:37 JST\n"
+}
