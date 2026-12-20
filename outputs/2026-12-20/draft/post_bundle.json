@@ -1,0 +1,386 @@
+{
+  "target_date_jst": "2026-12-20",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年12月20日（日）",
+    "part1_headline": "Reutersによると、ポートフォリオマネージャーが、賃金上昇の鈍化によりFRBが金融引き締めで「一息つける」可能性があるとの見方を示したと報じられました。",
+    "part1_points": "・Reutersによると、イエメンのフーシ派がサウジアラビアのガス会社をドローンで攻撃したと報じられました。被害・影響は未確認です（Reuters、12月20日）。\n・Reutersによると、イラク・バスラ港付近で石油タンカー2隻がドローン攻撃を受けたと関係者が述べたと報じられました。攻撃主体・被害の詳細は未確認です（Reuters、12月20日）。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $1.705兆（¥275.6兆）｜24時間取引高 $396.2億（¥6.41兆）\n・ #BTC：$45,934（約742.8万円）｜24時間比 -2.54%\n　（24時間レンジ $45,900〜$47,383）\n・ #ETH：$1,520（約24.6万円）｜24時間比 -2.56%\n　（24時間レンジ $1,516〜$1,582）\n・ #BNB：$447（約7.22万円）｜24時間比 -1.67%\n・市場心理：Fear & Greed 8（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.29%｜ETH 10.92%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月21日07:37 JST、USD/JPY ¥161.71",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $5.04M vs Base上ETH/USDC $47.33M｜参考：Base上DEX全体 $9.543億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $39.52億（¥6,390億）｜24時間比 -0.43%｜USDCドミナンス 82.8%\n・ ETH/USDC（Base）参考APR：0.05% 45.63%（TVL $4.68M／24h出来高 $11.70M）｜0.3% 55.73%（TVL $69.99M／24h出来高 $35.63M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月21日07:37 JST",
+    "part2_flow": "①【出来事・ニュース】Reutersによると、ポートフォリオマネージャーが、賃金上昇の鈍化によりFRBが金融引き締めで「一息つける」可能性があるとの見方を示したと報じられました（Reuters、12月20日） → 【地政学・マクロの変化】労働市場の減速が金融引き締めの長期化観測を和らげる方向で意識された可能性があります → 【暗号通貨価格】 #BTC -2.54%、 #ETH -2.56%（24時間比）で、同時期は一時的に上値を試す場面もみられたものの、上げ幅を縮小し軟調に推移する展開でした。\n②【出来事・ニュース】Reutersによると、イエメンのフーシ派がサウジアラビアのガス会社をドローンで攻撃したと報じられました。被害・影響は未確認です（Reuters、12月20日） → 【地政学・マクロの変化】中東情勢の緊迫化が市場のリスク回避姿勢を強める方向で意識された可能性があります → 【暗号通貨価格】 #BTC -2.54%、 #ETH -2.56%（24時間比）で、同時期はやや軟調な値動きとなりました。\n③【出来事・ニュース】Reutersによると、イラク・バスラ港付近で石油タンカー2隻がドローン攻撃を受けたと関係者が述べたと報じられました。攻撃主体・被害の詳細は未確認です（Reuters、12月20日） → 【地政学・マクロの変化】原油供給ルートを巡る懸念が意識された可能性があります → 【暗号通貨価格】 #BTC -2.54%、 #ETH -2.56%（24時間比）で、同時期は下落基調で推移しました。",
+    "lp_comment": "Base 0.05%プールの参考APRは35.69%→45.63%へ上昇しました（24時間出来高 +26.39%、TVL -1.14%）。\nBase 0.3%プールの参考APRは69.95%→55.73%へ低下しました（24時間出来高 -21.94%、TVL -2.03%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-2.56%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "中東情勢を巡る地政学リスクの高まりとFRBの金融政策を巡る思惑が交錯し、市場の地合いはやや不透明な状況です。年末にかけて関連する続報の有無を見極める必要があります。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "BTC・ETH、荒い値動きで下落基調",
+  "audit_ledger": [
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "title": "Yemen's Houthis hit Saudi gas company with drone - Reuters",
+      "published_at": "Sun, 20 Dec 2026 18:20:37 GMT",
+      "candidate_id": 1,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: 産油・輸送関連施設（サウジのガス会社）へのドローン攻撃の報道で、優先して掲載する対象に該当"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
+      "title": "Two killed in vehicle explosion near Iran's capital - Reuters",
+      "published_at": "Sun, 20 Dec 2026 16:08:03 GMT",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: イラン首都近郊の車両爆発事件で、産油・海上輸送路・軍事行動等の優先対象に当たらない一般ニュース"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+      "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
+      "published_at": "Sun, 20 Dec 2026 15:02:52 GMT",
+      "candidate_id": 3,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: イラク・バスラ港での石油タンカーへのドローン攻撃の報道で、優先して掲載する対象に該当"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90d0g3WS1NclVwY3UxVzNmY0dDdEEzem1kdDFlZVVYQlBRZS1Jbkt2cWVCTnBfX0Z4dWpvTFViUDV0SGpQSUgwLXRHMFlnQzVJRnVoN0hwZnRGUVFld3RHR3F4dmJlaWc?oc=5",
+      "title": "Slowing wage growth allows Fed to take 'deep breath' -portfolio manager - Reuters",
+      "published_at": "Sun, 20 Dec 2026 14:25:16 GMT",
+      "candidate_id": 4,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: 賃金上昇鈍化がFRBの金融政策に与える影響についての市場関係者の見方の報道で、波及経路を説明できる"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zdTg5V0VGemlFSHNYRUhSR0JYYkdDNFI5ZHdETWpYYzhyZGVocV8xbHhZeTFDZzFhMzJ4SG5UaHczaVZGV1I1U0dCcmp4cDBaaDdCOG1CV3plaE1V?oc=5",
+      "title": "Facebook to launch bitcoin digital currency rival - Reuters",
+      "published_at": "Sun, 20 Dec 2026 11:42:49 GMT",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 内容が既存の過去報道と酷似し真偽・時期が確認できないため不採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
+      "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters",
+      "published_at": "Sun, 20 Dec 2026 11:39:44 GMT",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 教皇の発言報道で、停戦の成立自体を報じておらず優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+      "title": "Jordan executes three men over deadly church attack - Reuters",
+      "published_at": "Sun, 20 Dec 2026 11:25:26 GMT",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ヨルダンの死刑執行に関する内容で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxSTTZXWjJkcER5ajhqMl80eUhlcV9vWHNvUVNaM3gzeDRDMEVPZk1MZ0FVaVdENDZVMnVLaUNNNGd1LURCYmlkQ2J2aUIzRTBsb3NKdllzWlY5QkVEWGRjbk1TaXFJR2o5VzVzc1ZLd3djYUkwNkZCSWRPS2lMMTYwb1NKSEUxU1hEdVRDdERHeERzM2dDbmVzSHgtVjRoU3hnZzln?oc=5",
+      "title": "Iran's parliament approves Hamid Bovard as oil minister - Reuters",
+      "published_at": "Sun, 20 Dec 2026 08:41:44 GMT",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 産油国の人事（石油相承認）のため、優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+      "title": "Three people survive strike on drug boat in Pacific, US military says - Reuters",
+      "published_at": "Sun, 20 Dec 2026 05:09:23 GMT",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 麻薬船への軍事攻撃に関する内容で、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5Vbko1LVJnRXhmUU5ORjVRblVLMzdtYS12QnVkYjZ3MktHcUEtT09Rc09hZHRRdG03YW5fNTVkZkNKY3dUTEFfR2ROWm10XzlWZzAtdHBWVkU1WnJteC1QeXdSNGZiMU1veEgyaVVxbGJ5NWhJSnBWZDZfc0FTWWllNW9vcnEwdlZGWHBWVkhwNWk1?oc=5",
+      "title": "US strike on alleged drug boat in Caribbean kills four - Reuters",
+      "published_at": "Sun, 20 Dec 2026 03:17:16 GMT",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 麻薬船への軍事攻撃に関する内容で、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK?oc=5",
+      "title": "Jordan executes perpetrators of deadly church attack, state TV says - Reuters",
+      "published_at": "Sun, 20 Dec 2026 03:06:51 GMT",
+      "candidate_id": 11,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 候補7と同じ事実（ヨルダンの教会襲撃犯処刑）の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xY2lzaV9US21Vb0lQbHFmMHlmdVlnUGNSRW5venJkdUItYUhKTjU3Y3J1clJ1N0ZnaGpJN05FMTBrXzJGNHJqVDYwY0hJOU5QQWdjQ3FoNjU1TzJQM0xsdXpkS0VMVk11enc?oc=5",
+      "title": "Oil-Dri Corporation of America (ODC.Z) | Stock Price & Latest News - Reuters",
+      "published_at": "Sun, 20 Dec 2026 01:14:43 GMT",
+      "candidate_id": 12,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別銘柄の株価ページで、波及経路を説明できる内容が無い"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wUmRPaG8ybmRHc2VldDYtM0E5OVd1OS1WUUx1Ui1yNFdsVzdCUTdiSEJEMDFCcWFudnRfRFlDR1UxcjVNSFFKLTNSRm91QkFMeHVJOW9vdDQ?oc=5",
+      "title": "Morgan Stanley Ethereum Trust (MSSE.N) | Stock Price & Latest News - Reuters",
+      "published_at": "Sat, 19 Dec 2026 23:31:06 GMT",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別銘柄の株価ページで、波及経路を説明できる内容が無い"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HNEk0U3YzRm9SNWxEWXlrR0UzbllhYmJqUnJqOGIyWTNHUVFWZ0FTSjlvQjM4Z3EzSl9kMG8zRTBNcDBQNUFJRUUtNkw1VTVvMTBHc0NvVkRUdUVnX29GRHRVd19JR0MyZ09GT3d3?oc=5",
+      "title": "Samsung S&P GSCI Crude Oil ER Futures ETF (3175.HK) | Stock Price & Latest News - Reuters",
+      "published_at": "Sat, 19 Dec 2026 23:27:37 GMT",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別銘柄の株価ページで、波及経路を説明できる内容が無い"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03bE9KLTVoN2JraVlSaDZEUjZ5Y240NERBcFdxSW1uX29PWUNxODRNNXAyMmdLNVdobzFFTTl6WTVjaERfbUJFTnp4RFNEcmRmazRJYXp1WkU?oc=5",
+      "title": "Northern Trust 2056 Inflation-Linked Dist Ldr ETF (TIPH.N) | Stock Price & Latest News - Reuters",
+      "published_at": "Sat, 19 Dec 2026 23:27:15 GMT",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別銘柄の株価ページで、波及経路を説明できる内容が無い"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+      "published_at": "Sun, 20 Dec 2026 21:48:21 +0000",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独報道で裏付けとなるtier1・tier2・独立2ソースが無いため不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+      "published_at": "Sun, 20 Dec 2026 21:13:10 +0000",
+      "candidate_id": 17,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独報道で裏付けとなるtier1・tier2・独立2ソースが無いため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "published_at": "Sun, 20 Dec 2026 19:00:00 +0000",
+      "candidate_id": 18,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 年間総括の論評記事で、事実報道ではなく独立2ソースの対象にもならない"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+      "published_at": "Sun, 20 Dec 2026 18:12:08 +0000",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独報道（他媒体の同一事実報道が確認できない）で不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "published_at": "Sun, 20 Dec 2026 14:53:50 +0000",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独報道で裏付けとなるtier1・tier2・独立2ソースが無いため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "How the fight against financial crime is helping criminals",
+      "published_at": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 意見記事（論評）で、事実報道ではなく独立2ソースの対象にもならない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Here’s what happened in crypto today",
+      "published_at": "Sun, 20 Dec 2026 12:15:00 +0000",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 日次まとめ記事で個別事実の根拠にならず、独立2ソースの対象にもならない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "published_at": "Sun, 20 Dec 2026 11:53:00 +0000",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独報道（Microsoftの量子暗号化の件を報じる他媒体が確認できない）で不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "published_at": "Sun, 20 Dec 2026 09:05:00 +0000",
+      "candidate_id": 24,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独報道（Ethereumの量子対応の件を報じる他媒体が確認できない）で不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "published_at": "Sun, 20 Dec 2026 07:43:00 +0000",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 韓国投資家の意識調査報道で、金利・為替等への波及経路を説明できない"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "published_at": "Sat, 19 Dec 2026 23:08:53 +0000",
+      "candidate_id": 26,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独報道（Canton Networkの量子署名実装を報じる他媒体が確認できない）で不採用"
+    }
+  ],
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 0
+    },
+    "米財務省": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "failed",
+      "detail": "HTTP 429"
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 6
+    },
+    "Cointelegraph Japan": {
+      "status": "failed",
+      "detail": "HTTP 410"
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 5
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 50
+    }
+  },
+  "news_candidate_count": 26,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC -2.54%、 #ETH -2.56%（24時間比）",
+  "part1_md": "【対象日】2026年12月20日（日）\n\n【ヘッドライン】\nReutersによると、ポートフォリオマネージャーが、賃金上昇の鈍化によりFRBが金融引き締めで「一息つける」可能性があるとの見方を示したと報じられました。\n\n【主要なポイント】\n・Reutersによると、イエメンのフーシ派がサウジアラビアのガス会社をドローンで攻撃したと報じられました。被害・影響は未確認です（Reuters、12月20日）。\n・Reutersによると、イラク・バスラ港付近で石油タンカー2隻がドローン攻撃を受けたと関係者が述べたと報じられました。攻撃主体・被害の詳細は未確認です（Reuters、12月20日）。\n",
+  "part2_md": "【市場のフロー】\n①【出来事・ニュース】Reutersによると、ポートフォリオマネージャーが、賃金上昇の鈍化によりFRBが金融引き締めで「一息つける」可能性があるとの見方を示したと報じられました（Reuters、12月20日） → 【地政学・マクロの変化】労働市場の減速が金融引き締めの長期化観測を和らげる方向で意識された可能性があります → 【暗号通貨価格】 #BTC -2.54%、 #ETH -2.56%（24時間比）で、同時期は一時的に上値を試す場面もみられたものの、上げ幅を縮小し軟調に推移する展開でした。\n②【出来事・ニュース】Reutersによると、イエメンのフーシ派がサウジアラビアのガス会社をドローンで攻撃したと報じられました。被害・影響は未確認です（Reuters、12月20日） → 【地政学・マクロの変化】中東情勢の緊迫化が市場のリスク回避姿勢を強める方向で意識された可能性があります → 【暗号通貨価格】 #BTC -2.54%、 #ETH -2.56%（24時間比）で、同時期はやや軟調な値動きとなりました。\n③【出来事・ニュース】Reutersによると、イラク・バスラ港付近で石油タンカー2隻がドローン攻撃を受けたと関係者が述べたと報じられました。攻撃主体・被害の詳細は未確認です（Reuters、12月20日） → 【地政学・マクロの変化】原油供給ルートを巡る懸念が意識された可能性があります → 【暗号通貨価格】 #BTC -2.54%、 #ETH -2.56%（24時間比）で、同時期は下落基調で推移しました。\n\n【LP運用者向けに一言】\nBase 0.05%プールの参考APRは35.69%→45.63%へ上昇しました（24時間出来高 +26.39%、TVL -1.14%）。\nBase 0.3%プールの参考APRは69.95%→55.73%へ低下しました（24時間出来高 -21.94%、TVL -2.03%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-2.56%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n中東情勢を巡る地政学リスクの高まりとFRBの金融政策を巡る思惑が交錯し、市場の地合いはやや不透明な状況です。年末にかけて関連する続報の有無を見極める必要があります。\n",
+  "numeric_record_md": "【対象日】2026年12月20日（日）\n\n【主要指標】\n・市場全体：時価総額 $1.705兆（¥275.6兆）｜24時間取引高 $396.2億（¥6.41兆）\n・ #BTC：$45,934（約742.8万円）｜24時間比 -2.54%\n　（24時間レンジ $45,900〜$47,383）\n・ #ETH：$1,520（約24.6万円）｜24時間比 -2.56%\n　（24時間レンジ $1,516〜$1,582）\n・ #BNB：$447（約7.22万円）｜24時間比 -1.67%\n・市場心理：Fear & Greed 8（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.29%｜ETH 10.92%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月21日07:37 JST、USD/JPY ¥161.71\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $5.04M vs Base上ETH/USDC $47.33M｜参考：Base上DEX全体 $9.543億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $39.52億（¥6,390億）｜24時間比 -0.43%｜USDCドミナンス 82.8%\n・ ETH/USDC（Base）参考APR：0.05% 45.63%（TVL $4.68M／24h出来高 $11.70M）｜0.3% 55.73%（TVL $69.99M／24h出来高 $35.63M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月21日07:37 JST\n"
+}
