@@ -1,0 +1,126 @@
+{
+  "target_date_jst": "2026-12-23",
+  "level": "L1",
+  "sections": {
+    "part0_target_date": "2026年12月23日（水）",
+    "part1_headline": "直近24時間に暗号通貨市場との関係を確認できる主要なマクロ材料は確認できない。",
+    "part1_points": "補足できる検証済み材料は確認できない。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $1.730兆（¥279.6兆）｜24時間取引高 $594.9億（¥9.62兆）\n・ #BTC：$47,107（約761.4万円）｜24時間比 -2.62%\n　（24時間レンジ $46,073〜$49,500）\n・ #ETH：$1,525（約24.6万円）｜24時間比 -1.75%\n　（24時間レンジ $1,481〜$1,583）\n・ #BNB：$455（約7.35万円）｜24時間比 -1.97%\n・市場心理：Fear & Greed 9（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.81%｜ETH 10.78%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月24日07:38 JST、USD/JPY ¥161.64",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $6.71M vs Base上ETH/USDC $53.71M｜参考：Base上DEX全体 $10.671億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $40.43億（¥6,536億）｜24時間比 -0.26%｜USDCドミナンス 82.8%\n・ ETH/USDC（Base）参考APR：0.05% 38.62%（TVL $4.80M／24h出来高 $10.17M）｜0.3% 66.94%（TVL $71.22M／24h出来高 $43.54M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月24日07:38 JST",
+    "part2_flow": "価格変動との関係を確認できる主要材料は確認できない。",
+    "lp_comment": "参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは52.79%→38.62%へ低下しました（24時間出来高 -26.49%、TVL +0.49%）。\nBase 0.3%プールの参考APRは94.84%→66.94%へ低下しました（24時間出来高 -29.38%、TVL +0.06%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-1.75%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "本日はニュース材料が確認できず、価格動向の背景を裏付ける情報は限定的です。市場全体の方向感は不透明であり、今後の経済指標等の発表を注視する必要があります。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "12月23日（水）の市況｜BTC 下落・ETH 下落",
+  "audit_ledger": null,
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 2
+    },
+    "米財務省": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 2
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "failed",
+      "detail": "HTTP 429"
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 15
+    },
+    "Cointelegraph Japan": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 24
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 19,
+      "kept_count": 6
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 50
+    }
+  },
+  "news_candidate_count": 36,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": null,
+  "part1_md": "【対象日】2026年12月23日（水）\n\n【ヘッドライン】\n直近24時間に暗号通貨市場との関係を確認できる主要なマクロ材料は確認できない。\n\n【主要なポイント】\n補足できる検証済み材料は確認できない。\n",
+  "part2_md": "【市場のフロー】\n価格変動との関係を確認できる主要材料は確認できない。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは52.79%→38.62%へ低下しました（24時間出来高 -26.49%、TVL +0.49%）。\nBase 0.3%プールの参考APRは94.84%→66.94%へ低下しました（24時間出来高 -29.38%、TVL +0.06%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-1.75%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n本日はニュース材料が確認できず、価格動向の背景を裏付ける情報は限定的です。市場全体の方向感は不透明であり、今後の経済指標等の発表を注視する必要があります。\n",
+  "numeric_record_md": "【対象日】2026年12月23日（水）\n\n【主要指標】\n・市場全体：時価総額 $1.730兆（¥279.6兆）｜24時間取引高 $594.9億（¥9.62兆）\n・ #BTC：$47,107（約761.4万円）｜24時間比 -2.62%\n　（24時間レンジ $46,073〜$49,500）\n・ #ETH：$1,525（約24.6万円）｜24時間比 -1.75%\n　（24時間レンジ $1,481〜$1,583）\n・ #BNB：$455（約7.35万円）｜24時間比 -1.97%\n・市場心理：Fear & Greed 9（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.81%｜ETH 10.78%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月24日07:38 JST、USD/JPY ¥161.64\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $6.71M vs Base上ETH/USDC $53.71M｜参考：Base上DEX全体 $10.671億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $40.43億（¥6,536億）｜24時間比 -0.26%｜USDCドミナンス 82.8%\n・ ETH/USDC（Base）参考APR：0.05% 38.62%（TVL $4.80M／24h出来高 $10.17M）｜0.3% 66.94%（TVL $71.22M／24h出来高 $43.54M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月24日07:38 JST\n"
+}
