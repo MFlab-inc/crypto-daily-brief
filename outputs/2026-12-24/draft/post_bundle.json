@@ -1,0 +1,657 @@
+{
+  "target_date_jst": "2026-12-24",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年12月24日（木）",
+    "part1_headline": "Reutersによると、FRBの金利見通しを背景にドルが2022年以来の高値に向かっていると報じられました。",
+    "part1_points": "・Reutersによると、イラン情勢への懸念が和らぎ、原油価格が安定的に推移していると報じられました（Reuters、12月24日）。\n・補足できる検証済み材料は確認できない。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $1.788兆（¥289.3兆）｜24時間取引高 $684.0億（¥11.07兆）\n・ #BTC：$49,139（約795.1万円）｜24時間比 +4.33%\n　（24時間レンジ $46,850〜$49,926）\n・ #ETH：$1,560（約25.2万円）｜24時間比 +2.32%\n　（24時間レンジ $1,513〜$1,602）\n・ #BNB：$464（約7.51万円）｜24時間比 +1.97%\n・市場心理：Fear & Greed 11（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 55.45%｜ETH 10.69%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月25日07:38 JST、USD/JPY ¥161.81",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $8.56M vs Base上ETH/USDC $63.24M｜参考：Base上DEX全体 $9.247億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $41.28億（¥6,679億）｜24時間比 +2.09%｜USDCドミナンス 83.1%\n・ ETH/USDC（Base）参考APR：0.05% 47.06%（TVL $4.90M／24h出来高 $12.64M）｜0.3% 76.85%（TVL $72.09M／24h出来高 $50.59M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月25日07:38 JST",
+    "part2_flow": "・【出来事・ニュース】Reutersによると、FRBの金利見通しを背景にドルが2022年以来の高値に向かっていると報じられました（Reuters、12月24日） → 【地政学・マクロの変化】金融引き締め方向が据え置かれるとの見方が市場で意識された可能性があります → 【中間市場指標・市場心理】ドル高が進む一方でイラン情勢への懸念が和らぎ原油価格は安定的に推移していると報じられ、リスク心理は落ち着きを見せました → 【暗号通貨価格】 #BTC +4.33%、 #ETH +2.32%（24時間比）で、同時期は底堅い動きでした。",
+    "lp_comment": "参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは38.62%→47.06%へ上昇しました（24時間出来高 +24.36%、TVL +2.05%）。\nBase 0.3%プールの参考APRは66.94%→76.85%へ上昇しました（24時間出来高 +16.20%、TVL +1.21%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比+2.32%と上昇中のため、USDC偏り・上限側レンジ外・反落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "為替市場ではドル高基調が意識される一方、地政学リスクの後退で原油相場は落ち着きを見せており、地合いはやや改善の様相です。年末を控え市場参加者が薄い中、方向感については引き続き見極めが必要な状況です。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "ドル堅調、原油安定でリスク心理改善",
+  "audit_ledger": [
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+      "published_at": "Thu, 24 Dec 2026 16:00:00 +0900",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 日銀の会合議事要旨で、暗号通貨との関連が薄い"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
+      "published_at": "Thu, 24 Dec 2026 15:00:00 +0900",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "手続き的な発表のため不採用"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224a.pdf",
+      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "published_at": "Thu, 24 Dec 2026 15:00:00 +0900",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "手続き的な発表のため不採用"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224b.pdf",
+      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "published_at": "Thu, 24 Dec 2026 15:00:00 +0900",
+      "candidate_id": 4,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "手続き的な発表のため不採用"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
+      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
+      "published_at": "Thu, 24 Dec 2026 15:00:00 +0900",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "手続き的な発表のため不採用"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
+      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
+      "published_at": "Thu, 24 Dec 2026 12:47:00 +0900",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 植田総裁のAI講演で、暗号通貨との関連が薄い"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
+      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "published_at": "Thu, 24 Dec 2026 10:00:00 +0900",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "手続き的な発表のため不採用"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
+      "title": "企業向けサービス価格指数（11月）",
+      "published_at": "Thu, 24 Dec 2026 08:50:00 +0900",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 国内物価指数で、波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+      "title": "Presidential Message on Christmas",
+      "published_at": "Thu, 24 Dec 2026 19:34:39 +0000",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: クリスマスメッセージで、金融・暗号通貨と無関係"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+      "published_at": "Thu, 24 Dec 2026 17:30:00 +0000",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 雇用政策の大統領覚書で、波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
+      "published_at": "Thu, 24 Dec 2026 17:30:00 +0000",
+      "candidate_id": 11,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補10と同じ事実（雇用オフショアリング対策）の重複"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
+      "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+      "published_at": "Thu, 24 Dec 2026 17:18:47 +0000",
+      "candidate_id": 12,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 農業法案署名で、波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+      "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+      "published_at": "Wed, 23 Dec 2026 23:25:06 +0000",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 農業政策の覚書で、波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+      "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "published_at": "Wed, 23 Dec 2026 22:47:08 +0000",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: SNAP制度の大統領令で、波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+      "title": "Congressional Bill H.R. 11270 Signed into Law",
+      "published_at": "Wed, 23 Dec 2026 22:37:59 +0000",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補12と同じ事実（農業法案署名）の重複"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+      "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
+      "published_at": "Wed, 23 Dec 2026 22:11:25 +0000",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補12と同じ事実（農業法案署名）の重複"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+      "title": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
+      "published_at": "Wed, 23 Dec 2026 22:06:57 +0000",
+      "candidate_id": 17,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補14と同じ事実（SNAP大統領令）の重複"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+      "title": "Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law",
+      "published_at": "Wed, 23 Dec 2026 22:04:31 +0000",
+      "candidate_id": 18,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補12と同じ事実（農業法案署名）の重複"
+    },
+    {
+      "source": "ホワイトハウス（大統領令等）",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+      "published_at": "Thu, 24 Dec 2026 17:30:00 +0000",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補10と同じ事実（雇用オフショアリング対策）の重複"
+    },
+    {
+      "source": "ホワイトハウス（大統領令等）",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+      "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+      "published_at": "Wed, 23 Dec 2026 23:25:06 +0000",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補13と同じ事実（農業政策覚書）の重複"
+    },
+    {
+      "source": "ホワイトハウス（大統領令等）",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+      "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "published_at": "Wed, 23 Dec 2026 22:47:08 +0000",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補14と同じ事実（SNAP大統領令）の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+      "published_at": "Thu, 24 Dec 2026 20:01:53 GMT",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "B: Reutersによるイラン懸念緩和・原油安定の報道。原油・地政学の波及経路を説明できる"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "published_at": "Thu, 24 Dec 2026 19:43:40 GMT",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
+      "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
+      "published_at": "Thu, 24 Dec 2026 19:27:35 GMT",
+      "candidate_id": 24,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: バイオ燃料配分の議会要請で、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+      "published_at": "Thu, 24 Dec 2026 18:56:25 GMT",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "採用",
+      "reason": "B: Reutersによるドル高・FRB金利見通しの報道。金融政策の波及経路を説明できる"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EbzN1WjJOWG9OdDlySnp4cGdqanhmeUg2YlJ5M2RsU05ZdndFaHBBV3l6bEt2d2hQOUFPTXVwM2tXTHZpeDhzVy1oUHB4cTJoQmROWFVwckU?oc=5",
+      "title": "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF (ISBG.N) | Stock Price & Latest News - Reuters",
+      "published_at": "Thu, 24 Dec 2026 15:53:38 GMT",
+      "candidate_id": 26,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 個別ETF銘柄の株価情報のみで、誰が・何をを書けない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5",
+      "title": "Uzbek president fires state oil and gas company head as fuel runs short - Reuters",
+      "published_at": "Thu, 24 Dec 2026 13:42:20 GMT",
+      "candidate_id": 27,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: ウズベキスタン燃料不足の人事で、優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04VFlxWjlTdjhLaVJ1S0xTQlg3ZjdwRzJjRTZLNkNDdlN1NVRXWlVQcjJSbTRIdG44RGtXSDFZbmVSWXZUYzF3TTJKUEp3WFlCVlVwWTJmVzdqdw?oc=5",
+      "title": "Nicholas Bitcoin and Treasuries AfterDark ETF (NGHT.OQ) | Stock Price & Latest News - Reuters",
+      "published_at": "Thu, 24 Dec 2026 12:17:30 GMT",
+      "candidate_id": 28,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 個別ETF銘柄の株価情報のみで、誰が・何をを書けない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+      "published_at": "Thu, 24 Dec 2026 10:03:44 GMT",
+      "candidate_id": 29,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補25と同じ事実（FRB金利見通し）の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5",
+      "title": "ECB likely to pause rate hikes at next meeting, Stournaras says - Reuters",
+      "published_at": "Thu, 24 Dec 2026 10:01:22 GMT",
+      "candidate_id": 30,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5",
+      "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule - Reuters",
+      "published_at": "Thu, 24 Dec 2026 09:27:55 GMT",
+      "candidate_id": 31,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "主要なポイントの順位により上限4項目に入らない（順位外）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+      "published_at": "Thu, 24 Dec 2026 07:14:38 GMT",
+      "candidate_id": 32,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: フーシ派のミサイル迎撃で、被害未確認かつ優先対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uN1FOZVZpbGlJLTBNREl6aV9hVmZSd3FqVlg4b1Z4cldnUW03cTFuQ1R6U3RKNlZmSHVxRXJseWpVaWlpV3FzMGRKcFZPVjJjYW4tS2xCTDJjbkdpN2Fld3BLTWdDVUtXUlYyUTJR?oc=5",
+      "title": "REX Crypto Growth & Income ETF (CGII.OQ) | Stock Price & Latest News - Reuters",
+      "published_at": "Thu, 24 Dec 2026 04:48:09 GMT",
+      "candidate_id": 33,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 個別ETF銘柄の株価情報のみで、誰が・何をを書けない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlpCYm52RVJpb3hrOXNic3BJLUxPOVRvWFVNa2h1M2VZOGgxQnF4QV8zS2hEVF9mUmNEbkJoNzRhTERYYjNhZjR4eWFtWUg0SC1nRE1mS3JJa3ZVeGg3YlprdHFfX28wZ2pmWkNSMHJULXJNVFpJY2pNYjVBcmlOdXc2a283dFBTcEo1T25vcExlNGhlcFViU04tYXBKdngwOVFNalE4eW5qbVFBU2FpQnNjZW9yeUtVYmczV1VJbGF6SjBrQkE?oc=5",
+      "title": "Fortescue ends China talks, flags stockpile build as H1 sales trail shipments - Reuters",
+      "published_at": "Thu, 24 Dec 2026 02:53:32 GMT",
+      "candidate_id": 34,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別企業の商談動向で、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+      "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
+      "published_at": "Wed, 23 Dec 2026 23:39:48 GMT",
+      "candidate_id": 35,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補25と同じ事実（インフレ・金融政策）の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWV2RWNNbGFXR0otZkxzVmtOU18wckNYcUJTN1JwaDF1MUZMcUZlRFgzdTZiVzhIU1VtU2l3amN0QVE3SzdRME9kLUo3MFFrbEo2MDIzNnh0Z3g1d2NiNk4waGlzZFJoTjdpRXY4QXJyM2J6c3hZdmVaQ2pWWFd5dm5RN3Atc0Uxc0w1WThyWmQwSWttbGJmeFNkZ09EdXk4cmQ1Q3d1Rm1DYWl2enN2XzJ3b2o5ekU?oc=5",
+      "title": "Libya reopens Al-Hamada–AZ Zawiya oil pipeline, resumes operations - Reuters",
+      "published_at": "Wed, 23 Dec 2026 22:48:27 GMT",
+      "candidate_id": 36,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: リビア石油パイプライン再開だが優先対象に当たらない"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "published_at": "Thu, 24 Dec 2026 20:01:02 +0000",
+      "candidate_id": 37,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "published_at": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "candidate_id": 38,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "published_at": "Thu, 24 Dec 2026 17:31:54 +0000",
+      "candidate_id": 39,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "published_at": "Thu, 24 Dec 2026 17:01:02 +0000",
+      "candidate_id": 40,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "published_at": "Thu, 24 Dec 2026 17:00:00 +0000",
+      "candidate_id": 41,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "published_at": "Thu, 24 Dec 2026 16:26:00 +0000",
+      "candidate_id": 42,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "published_at": "Thu, 24 Dec 2026 14:01:02 +0000",
+      "candidate_id": 43,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補44と重なるが分析記事で事実報道でなく非該当"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Here’s what happened in crypto today",
+      "published_at": "Thu, 24 Dec 2026 13:25:01 +0000",
+      "candidate_id": 44,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "まとめ記事で個別事実の報道でなく非該当"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "published_at": "Thu, 24 Dec 2026 12:24:16 +0000",
+      "candidate_id": 45,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "「ビットコインで今年いくら損した？」家族の質問にどう答えるか 暗号資産のプロ4人に聞いたクリスマスの切り返し",
+      "published_at": "Thu, 24 Dec 2026 12:22:00 +0000",
+      "candidate_id": 46,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: クリスマス企画記事で、波及経路を説明できない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "published_at": "Thu, 24 Dec 2026 10:56:22 +0000",
+      "candidate_id": 47,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "ステーブルコイン準備金の争奪戦、ヴァンエックは最低1000ドルから 米新法の施行を前に短期米国債などで運用するファンド",
+      "published_at": "Thu, 24 Dec 2026 10:54:00 +0000",
+      "candidate_id": 48,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/markets/nvidia-apple-stock-tokens-53-point-gap-kraken-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "エヌビディア株トークンは年初来27％安、アップルは26％高 10月に逆転、騰落率の差は53ポイントに",
+      "published_at": "Thu, 24 Dec 2026 10:12:00 +0000",
+      "candidate_id": 49,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 株式トークンの値動き比較で、波及経路を説明できない"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "暗号資産の現物取引高が65％減、ジェミナイが予測市場に活路 スポーツ特化の外部取引所から初の清算業務を受託",
+      "published_at": "Thu, 24 Dec 2026 09:31:00 +0000",
+      "candidate_id": 50,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "published_at": "Thu, 24 Dec 2026 09:08:08 +0000",
+      "candidate_id": 51,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "暗号資産メディアのコインデスク、買収から3年で売却案が浮上 関係者が証言、2027年には記事の有料化も準備",
+      "published_at": "Thu, 24 Dec 2026 06:17:00 +0000",
+      "candidate_id": 52,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独で独立2ソース非該当のため不採用"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "中国、ビットコイン採掘機の製造も禁じる規制案を公表 保管や修理も対象、採掘禁止後も計算能力は世界3位",
+      "published_at": "Thu, 24 Dec 2026 01:52:00 +0000",
+      "candidate_id": 53,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "候補39との重なりは事実が異なり独立2ソース非該当"
+    }
+  ],
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 8
+    },
+    "米財務省": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 10
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 3
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "failed",
+      "detail": "HTTP 429"
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 11
+    },
+    "Cointelegraph Japan": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 17
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 19,
+      "kept_count": 6
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 49
+    }
+  },
+  "news_candidate_count": 53,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC +4.33%、 #ETH +2.32%（24時間比）",
+  "part1_md": "【対象日】2026年12月24日（木）\n\n【ヘッドライン】\nReutersによると、FRBの金利見通しを背景にドルが2022年以来の高値に向かっていると報じられました。\n\n【主要なポイント】\n・Reutersによると、イラン情勢への懸念が和らぎ、原油価格が安定的に推移していると報じられました（Reuters、12月24日）。\n・補足できる検証済み材料は確認できない。\n",
+  "part2_md": "【市場のフロー】\n・【出来事・ニュース】Reutersによると、FRBの金利見通しを背景にドルが2022年以来の高値に向かっていると報じられました（Reuters、12月24日） → 【地政学・マクロの変化】金融引き締め方向が据え置かれるとの見方が市場で意識された可能性があります → 【中間市場指標・市場心理】ドル高が進む一方でイラン情勢への懸念が和らぎ原油価格は安定的に推移していると報じられ、リスク心理は落ち着きを見せました → 【暗号通貨価格】 #BTC +4.33%、 #ETH +2.32%（24時間比）で、同時期は底堅い動きでした。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは38.62%→47.06%へ上昇しました（24時間出来高 +24.36%、TVL +2.05%）。\nBase 0.3%プールの参考APRは66.94%→76.85%へ上昇しました（24時間出来高 +16.20%、TVL +1.21%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比+2.32%と上昇中のため、USDC偏り・上限側レンジ外・反落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n為替市場ではドル高基調が意識される一方、地政学リスクの後退で原油相場は落ち着きを見せており、地合いはやや改善の様相です。年末を控え市場参加者が薄い中、方向感については引き続き見極めが必要な状況です。\n",
+  "numeric_record_md": "【対象日】2026年12月24日（木）\n\n【主要指標】\n・市場全体：時価総額 $1.788兆（¥289.3兆）｜24時間取引高 $684.0億（¥11.07兆）\n・ #BTC：$49,139（約795.1万円）｜24時間比 +4.33%\n　（24時間レンジ $46,850〜$49,926）\n・ #ETH：$1,560（約25.2万円）｜24時間比 +2.32%\n　（24時間レンジ $1,513〜$1,602）\n・ #BNB：$464（約7.51万円）｜24時間比 +1.97%\n・市場心理：Fear & Greed 11（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 55.45%｜ETH 10.69%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月25日07:38 JST、USD/JPY ¥161.81\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $8.56M vs Base上ETH/USDC $63.24M｜参考：Base上DEX全体 $9.247億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $41.28億（¥6,679億）｜24時間比 +2.09%｜USDCドミナンス 83.1%\n・ ETH/USDC（Base）参考APR：0.05% 47.06%（TVL $4.90M／24h出来高 $12.64M）｜0.3% 76.85%（TVL $72.09M／24h出来高 $50.59M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月25日07:38 JST\n"
+}
