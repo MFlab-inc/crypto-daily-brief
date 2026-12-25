@@ -1,0 +1,142 @@
+{
+  "overall": "PASS",
+  "failed": 0,
+  "level": "L0",
+  "checks": [
+    {
+      "id": "C12_banned_terms",
+      "result": "PASS",
+      "detail": "禁止語なし",
+      "terms": []
+    },
+    {
+      "id": "C13_hashtag_boundary",
+      "result": "PASS",
+      "detail": "境界違反なし"
+    },
+    {
+      "id": "C14_no_table",
+      "result": "PASS",
+      "detail": "表形式なし"
+    },
+    {
+      "id": "C15_heading_order",
+      "result": "PASS",
+      "detail": "見出し順序OK"
+    },
+    {
+      "id": "C16_numeric_match",
+      "result": "PASS",
+      "detail": "テンプレート一致"
+    },
+    {
+      "id": "C16b_transcription_scan",
+      "result": "PASS",
+      "detail": "転記検知なし",
+      "hits": []
+    },
+    {
+      "id": "C17_lp_disclaimers",
+      "result": "PASS",
+      "detail": "定型文完全一致"
+    },
+    {
+      "id": "C18_causal_assertion",
+      "result": "PASS",
+      "detail": "断定表現なし"
+    },
+    {
+      "id": "C19_audit_ledger",
+      "result": "PASS",
+      "detail": "40件・全フィールド充足・渡した候補数と一致"
+    },
+    {
+      "id": "C20_image_headline",
+      "result": "PASS",
+      "detail": "全角換算11.0字・#なし"
+    },
+    {
+      "id": "C21_decision_tier_consistency",
+      "result": "PASS",
+      "detail": "40件・整合性OK"
+    },
+    {
+      "id": "C22_headline_tier1_basis",
+      "result": "SKIP",
+      "detail": "材料なし（定型文ヘッドライン）のためSKIP"
+    },
+    {
+      "id": "C23_summary_no_new_entities",
+      "result": "PASS",
+      "detail": "総括に固有名詞候補（ASCII表記）なし"
+    },
+    {
+      "id": "C24_flow_no_unadopted_material",
+      "result": "PASS",
+      "detail": "市場のフローに固有名詞候補（ASCII表記）なし"
+    },
+    {
+      "id": "C26_flow_role_separation",
+      "result": "SKIP",
+      "detail": "縮退時の固定文言のためSKIP"
+    },
+    {
+      "id": "C27_summary_role_separation",
+      "result": "PASS",
+      "detail": "役割分離OK",
+      "patterns": [],
+      "prices": []
+    },
+    {
+      "id": "C28_headline_points_role_separation",
+      "result": "PASS",
+      "detail": "役割分離OK"
+    }
+  ],
+  "warnings": [
+    {
+      "id": "W_geo_rejected_fixed",
+      "detail": "【ヘッドライン】が定型文（材料なし）のまま、呼び出しAが波及経路のある材料（B）と判定した地政学・エネルギー関連の候補が4件、不採用になっています（「内容が薄い」「単独報道」だけで不採用にしていないか要確認。解説・論評・人事など、優先の対象外として不採用にした妥当なものも含まれえます。題名の語による目印で、記事の内容は見ていません）。 ・Reuters「Finland says object it shot down was likely to have been a Russian cruise missil…」［地政学］（理由: B: 一般的な軍事関連記事で優先対象に当たらない） ・Reuters「Russian government says new equipment at oil plants will boost fuel supply - Reu…」［エネルギー・地政学］（理由: B: 燃料供給増強の話で優先対象の種類に当たらない） ・Reuters「UAE markets subdued as US interest rate expectations weigh - Reuters」［地政学］（理由: B: 見出しだけでは詳細を書けない） ・Reuters「South Korea battles oil spill in rough seas after tankers collide - Reuters」［エネルギー］（理由: B: タンカー衝突事故で優先対象の種類に当たらない）",
+      "count": 4,
+      "entries": [
+        {
+          "source": "Reuters",
+          "tier": 2,
+          "title": "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters",
+          "topic": [
+            "地政学"
+          ],
+          "reason": "B: 一般的な軍事関連記事で優先対象に当たらない"
+        },
+        {
+          "source": "Reuters",
+          "tier": 2,
+          "title": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
+          "topic": [
+            "エネルギー",
+            "地政学"
+          ],
+          "reason": "B: 燃料供給増強の話で優先対象の種類に当たらない"
+        },
+        {
+          "source": "Reuters",
+          "tier": 2,
+          "title": "UAE markets subdued as US interest rate expectations weigh - Reuters",
+          "topic": [
+            "地政学"
+          ],
+          "reason": "B: 見出しだけでは詳細を書けない"
+        },
+        {
+          "source": "Reuters",
+          "tier": 2,
+          "title": "South Korea battles oil spill in rough seas after tankers collide - Reuters",
+          "topic": [
+            "エネルギー"
+          ],
+          "reason": "B: タンカー衝突事故で優先対象の種類に当たらない"
+        }
+      ]
+    }
+  ]
+}
