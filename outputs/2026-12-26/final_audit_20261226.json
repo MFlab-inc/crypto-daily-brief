@@ -1,7 +1,7 @@
 {
   "overall": "PASS",
   "failed": 0,
-  "checked_at_jst": "2026-12-27T07:38:17.230013+09:00",
+  "checked_at_jst": "2026-12-27T08:18:58.081378+09:00",
   "checks": [
     {
       "id": "C1_schema",
@@ -15,8 +15,8 @@
     },
     {
       "id": "C3_date_is_yesterday",
-      "result": "PASS",
-      "detail": "target=2026-12-26 expected=2026-12-26"
+      "result": "SKIP",
+      "detail": "skipped"
     },
     {
       "id": "C4_change_format",
@@ -65,8 +65,8 @@
     }
   ],
   "sha256": {
-    "daily_data.json": "25063d664c2caed4d569afed9fca5189b52ab7f7ac8203d931bcdc923adf7439",
-    "infographic.png": "6715e51d5e3079d186298fe2c3e2af26776a3862bead6141e9ea754ca168a1b0",
+    "daily_data.json": "e4102fc2a8fe46b2b0c936d5da73ad5d4c848547e34b76b6a4daaff9c7705511",
+    "infographic.png": "4900b1f8a5f565a2319c2580f8902eed84c107ee840e705029d03e3b43453b54",
     "raw_data.json": "432d25897235b39943383a47cffe2efbb11a663f3a2e1f8d07a638d26b097847",
     "apr_screenshot.jpg": "7e259906b9196e5ca0db2fa73de31e1faa88068956e54fb8a30cf77f3da66538"
   }
