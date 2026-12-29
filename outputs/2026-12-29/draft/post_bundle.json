@@ -1,0 +1,507 @@
+{
+  "target_date_jst": "2026-12-29",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2026年12月29日（火）",
+    "part1_headline": "Reutersによると、イラク沖とホルムズ海峡でそれぞれタンカーが攻撃を受けたとUKMTOが明らかにした一方、原油価格は下落したと報じられました。",
+    "part1_points": "・Reutersによると、FRBの議事録公表を控える中、ドルが約22カ月ぶりの高値に達したと報じられました（Reuters、12月29日）。\n・ホワイトハウスの発表およびReutersの報道によると、トランプ大統領はキューバへの精密攻撃を指示し、同国を「直接的な脅威」だったと述べました。キューバ側の反応や被害の詳細は未確認です（ホワイトハウス、Reuters、12月29日）。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $1.749兆（¥284.3兆）｜24時間取引高 $481.0億（¥7.82兆）\n・ #BTC：$47,975（約780.0万円）｜24時間比 -1.10%\n　（24時間レンジ $47,676〜$49,240）\n・ #ETH：$1,534（約24.9万円）｜24時間比 -1.28%\n　（24時間レンジ $1,522〜$1,586）\n・ #BNB：$458（約7.45万円）｜24時間比 -0.35%\n・市場心理：Fear & Greed 12（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 55.25%｜ETH 10.74%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月30日07:37 JST、USD/JPY ¥162.57",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $4.00M vs Base上ETH/USDC $44.48M｜参考：Base上DEX全体 $8.591億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $40.86億（¥6,643億）｜24時間比 -0.71%｜USDCドミナンス 82.9%\n・ ETH/USDC（Base）参考APR：0.05% 41.89%（TVL $4.84M／24h出来高 $11.11M）｜0.3% 51.34%（TVL $71.18M／24h出来高 $33.37M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月30日07:37 JST",
+    "part2_flow": "①【出来事・ニュース】Reutersによると、イラク沖とホルムズ海峡でそれぞれタンカーが攻撃を受けたとUKMTOが明らかにした一方、原油価格は下落したと報じられました（Reuters、12月29日） → 【地政学・マクロの変化】中東情勢の緊張が市場で意識された可能性がある一方、原油価格自体は下落が確認されており、リスク回避の動きが一様ではないとみられます → 【中間市場指標・市場心理】原油価格の下落が報じられる中、リスク選好・回避の心理は交錯した可能性があります → 【暗号通貨価格】 #BTC -1.10%、 #ETH -1.28%（24時間比）で、同時期はやや軟調な値動きでした。\n②【出来事・ニュース】Reutersによると、FRBの議事録公表を控える中、ドルが約22カ月ぶりの高値に達したと報じられました（Reuters、12月29日） → 【地政学・マクロの変化】FRBの金融政策スタンスを見極めようとする動きが市場で意識された可能性があります → 【中間市場指標・市場心理】ドル高が進行したことで、リスク資産への資金配分には慎重な心理が働いた可能性があります → 【暗号通貨価格】 #BTC -1.10%、 #ETH -1.28%（24時間比）で、同時期はETHが上下に振れる場面を伴いつつ、全体として軟調な値動きでした。\n③【出来事・ニュース】ホワイトハウスの発表およびReutersの報道によると、トランプ大統領はキューバへの精密攻撃を指示し、同国を「直接的な脅威」だったと述べました。キューバ側の反応や被害の詳細は未確認です（ホワイトハウス、Reuters、12月29日） → 【暗号通貨価格】 #BTC -1.10%、 #ETH -1.28%（24時間比）で、同時期はBTC・ETHともに下落基調でした。",
+    "lp_comment": "参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは34.37%→41.89%へ上昇しました（24時間出来高 +22.04%、TVL +0.14%）。\nBase 0.3%プールの参考APRは45.82%→51.34%へ上昇しました（24時間出来高 +11.94%、TVL -0.09%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-1.28%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "中東情勢やキューバを巡る軍事行動の報道、FRBの議事録公表を控えたドル高など、地政学・マクロ両面で不確実性が意識されやすい地合いとなっています。今後は議事録の内容や各地の情勢の推移を見極める必要がありそうです。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "ホルムズ海峡でタンカー攻撃、原油は下落",
+  "audit_ledger": [
+    {
+      "source": "FRB",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "published_at": "Tue, 29 Dec 2026 19:00:00 GMT",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "手続き的な発表のため不採用（銀行規制の資産規模閾値の年次公表）"
+    },
+    {
+      "source": "OCC",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
+      "title": "OCC Issues Final Rule on the Bank Appeals Process",
+      "published_at": "29 Dec 2026 16:00:00 -0500",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "手続き的な発表のため不採用（OCCの控訴手続き最終規則）"
+    },
+    {
+      "source": "日本銀行",
+      "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+      "title": "貸出約定平均金利（11月）",
+      "published_at": "Tue, 29 Dec 2026 08:50:00 +0900",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 日本の貸出金利統計で、暗号通貨・金融政策の波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
+      "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
+      "published_at": "Tue, 29 Dec 2026 16:33:44 +0000",
+      "candidate_id": 4,
+      "verified_by": "official:whitehouse.gov",
+      "decision": "採用",
+      "reason": "B: 米国によるキューバへの軍事攻撃の公式発表。優先対象外の軍事行動だが補足材料として主要なポイントに掲載"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/",
+      "title": "Presidential Message on National Pledge of Allegiance Day",
+      "published_at": "Mon, 28 Dec 2026 23:34:59 +0000",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 国旗への忠誠の誓いに関する大統領メッセージで、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+      "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+      "published_at": "Tue, 29 Dec 2026 21:43:43 GMT",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 候補4・19と同じ事実（キューバのドローン脅威を巡るイスラエル情報・米国への説明）の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+      "title": "Oil prices dip despite Gulf tanker attacks - Reuters",
+      "published_at": "Tue, 29 Dec 2026 19:54:37 GMT",
+      "candidate_id": 7,
+      "verified_by": "reuters",
+      "decision": "採用",
+      "reason": "B: 湾岸でのタンカー攻撃と原油価格動向を報じるReuters記事。主要な海上輸送路の攻撃に関連しヘッドラインに統合"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+      "title": "Gold falls as dollar firms, traders eye Fed minutes - Reuters",
+      "published_at": "Tue, 29 Dec 2026 19:42:48 GMT",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 候補9と同じ事実（ドル高・FRB議事録待ち）の重複のため、候補9にまとめて記載"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+      "title": "Dollar reaches 22-month high as Fed minutes loom - Reuters",
+      "published_at": "Tue, 29 Dec 2026 19:31:43 GMT",
+      "candidate_id": 9,
+      "verified_by": "reuters",
+      "decision": "採用",
+      "reason": "B: FRB議事録公表を控えたドル高を報じるReuters記事。金利・為替の波及経路を説明できる"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+      "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Reuters",
+      "published_at": "Tue, 29 Dec 2026 19:06:50 GMT",
+      "candidate_id": 10,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別企業Sherrittの株価急騰に関する内容で、暗号通貨市場への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNek9RREVzZ2FINFZMdVdZTzZYMmlvMno3NFRIM1docHZPZFM5Vk04SlV3NXJ6VS1mbm14MzJNbDFLZHJ3VFpPS3ExMEh4bmtUVjlkX0xwVjhvVWdsN1FzanJpbUlQcjAyT2VZUGZOREJDTEExVmhqQVJscDl1YnE5Mk5HcGo1VkFXTHRYTkNIdWxNZ19VbXY2QzhRVlRLQnB5N2VSaFl3SXI1VVY3RjRsQV9hV3BSU0EybWZ1ckhxeEpSN3lWckk1Uw?oc=5",
+      "title": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters",
+      "published_at": "Tue, 29 Dec 2026 18:57:46 GMT",
+      "candidate_id": 11,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、キューバ攻撃の余波の補足材料）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr?oc=5",
+      "title": "Airlines suspend flights to Cuba following US military strikes - Reuters",
+      "published_at": "Tue, 29 Dec 2026 18:28:13 GMT",
+      "candidate_id": 12,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、キューバ攻撃の余波の補足材料）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+      "title": "Is the US attack on Cuba legal? - Reuters",
+      "published_at": "Tue, 29 Dec 2026 15:20:06 GMT",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: キューバ攻撃の合法性に関する論評記事のため、優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFRRUXhKR1VtNEJYTml3aWQ5aS1Vb2xMcmFUWVdzV3h3blhSZmIyOVFLX3R6TGVQRXFFS1FCRU51MENCVjdBZTFaby1wNDk5MTVhU242OWg1NGd5OHpHNzNsUEtkOXZMQjAzNHRLQk5RdFhZQVZKaWlxRWlaWlIwRTNsMWZ4dGxXa2RrZDA3TUMzRzhTV2IwemlITDJ4VTJDY1Fva3VRRGJocEFMQjhqdXRrVQ?oc=5",
+      "title": "Russians trim fir-tree spending ahead of New Year as inflation bites - Reuters",
+      "published_at": "Tue, 29 Dec 2026 14:35:37 GMT",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ロシアの年末消費動向に関する内容で、金利・為替等への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVEktQjJ1Wk1teFJqRDJkeDhrN1AyUHdhalc3eE1DVWVJREpzblExWVJWcDhtY1pnMFZmRnZuOXhxODFxWnQ3SkRWMV9NRFAxS2xOSUR6NGVMdWw4eWxXYWZwaWg5c20yWXpCM3NhMklkZy1wRXhTalIyajk0UFIybWxuRjQxWFMzNlAxZWpIa01SaVdaVHNEMFR0Z1RieFVaZUVJUzRJTUtzdzdS?oc=5",
+      "title": "Morgan State poses final pre-SEC challenge for Auburn - Reuters",
+      "published_at": "Tue, 29 Dec 2026 14:14:05 GMT",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 大学スポーツの話題で、暗号通貨・金融市場への波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT01qeG9iNlFyc3ItRlUxYnltVzU5OWExekNjS2Y1aEhQaTBVTE5pVk5rQ04wa0R2Q3NPVm8tMnhqTWp0aVprWE5EZnpUVWNJeHdubTRfTFI5NnZuZlBhMXVmekRQbWhxNWFzZzNicHB1MGxmb2VENll0M3BFQzhzUldrQ3JicGtwcEhoa1VrQ0h2UFhTVkE3Q2VaM3ZROFczcTZwSw?oc=5",
+      "title": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
+      "published_at": "Tue, 29 Dec 2026 13:51:12 GMT",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、湾岸株式市場の動向）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ?oc=5",
+      "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says - Reuters",
+      "published_at": "Tue, 29 Dec 2026 13:22:50 GMT",
+      "candidate_id": 17,
+      "verified_by": "reuters",
+      "decision": "採用",
+      "reason": "B: イラク沖・ホルムズ海峡でのタンカー攻撃をUKMTOの情報として報じるReuters記事。主要な海上輸送路の攻撃に該当しヘッドラインの主題とした"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02SjVpYzBCLWtXOTQteUQ0YktMOElFVDRKcEdnTmlFdmU4cndoclNYZzUxczBrY3N4RnpObGtWVmFLNlFfZzlFT29mNVJFZFNucnBOdGxGSDI?oc=5",
+      "title": "Calamos Bitcoin 80 Series Structured Alt Protection ETF April (CBTA.N) | Stock Price & Latest News - Reuters",
+      "published_at": "Tue, 29 Dec 2026 04:50:55 GMT",
+      "candidate_id": 18,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別ETF銘柄の株価情報のみで、具体的な事実（発表内容）が記載されていない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "published_at": "Tue, 29 Dec 2026 04:33:43 GMT",
+      "candidate_id": 19,
+      "verified_by": "reuters",
+      "decision": "採用",
+      "reason": "B: トランプ大統領がキューバを「直接的脅威」と呼び攻撃を命じたと報じるReuters記事。候補4と同一事実として1項目にまとめた"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "published_at": "Tue, 29 Dec 2026 04:28:28 GMT",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: イランの対話拒否発言に関する内容で、優先して掲載する対象に当たらない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "published_at": "Tue, 29 Dec 2026 21:59:45 +0000",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（候補36とは異なる事実で独立2ソースに該当しない）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "published_at": "Tue, 29 Dec 2026 21:25:13 +0000",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（BitMart関連の資産移動を巡る対立）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "published_at": "Tue, 29 Dec 2026 20:35:54 +0000",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（候補36とは異なる事実で独立2ソースに該当しない）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "published_at": "Tue, 29 Dec 2026 19:07:10 +0000",
+      "candidate_id": 24,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（アルゼンチンの市民権取得に関する暗号資産決済の話）"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+      "published_at": "Tue, 29 Dec 2026 18:54:26 +0000",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（CFTCの単一株式パーペチュアル先物承認を巡る訴訟）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "published_at": "Tue, 29 Dec 2026 17:41:49 +0000",
+      "candidate_id": 26,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（Brasil Bitcoinのハッキング疑惑）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "published_at": "Tue, 29 Dec 2026 16:52:31 +0000",
+      "candidate_id": 27,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（米国債利回り上昇とビットコイン価格見通しの分析記事）"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "published_at": "Tue, 29 Dec 2026 16:17:58 +0000",
+      "candidate_id": 28,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（Initiaのブロックチェーン閉鎖）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "published_at": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "candidate_id": 29,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（ステーブルコインに関するKraken共同CEOの見解記事）"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "ビットコインは週間5.9％高、イーサとXRPも上昇 主要アルトコインの上昇率・下落率上位3銘柄は？",
+      "published_at": "Tue, 29 Dec 2026 13:57:00 +0000",
+      "candidate_id": 30,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（週間の暗号資産価格動向まとめ）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "published_at": "Tue, 29 Dec 2026 13:46:45 +0000",
+      "candidate_id": 31,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（Metaplanetの日本フィンテック企業への投資）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "published_at": "Tue, 29 Dec 2026 12:51:46 +0000",
+      "candidate_id": 32,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（韓国FTCのマーケットメイカー起用方針）"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "暗号資産の盗難が年100億ドル突破 取引所も専用端末も被害、専門家は資産をどう分ける？",
+      "published_at": "Tue, 29 Dec 2026 12:48:00 +0000",
+      "candidate_id": 33,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（暗号資産盗難の年間動向に関する特集記事）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "published_at": "Tue, 29 Dec 2026 12:11:54 +0000",
+      "candidate_id": 34,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（カザフスタンの国家準備金へのビットコイン追加）"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/magazine/is-bitcoin-too-volatile-to-risk-your-retirement-on?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "老後資金の何％をビットコインに？ MIT教授が「ゼロ」と答えた理由",
+      "published_at": "Tue, 29 Dec 2026 11:37:00 +0000",
+      "candidate_id": 35,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（老後資産とビットコインに関する専門家の見解）"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "暗号資産の上場審査に量子コンピューターとAIのリスク 韓国が来年後半に導入へ",
+      "published_at": "Tue, 29 Dec 2026 05:56:00 +0000",
+      "candidate_id": 36,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（韓国の上場審査における量子リスク対応で、候補21・23とは別事実）"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "published_at": "Tue, 29 Dec 2026 10:35:56 +0000",
+      "candidate_id": 37,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（ロシアの暗号資産取引所への課税源泉徴収義務の法律）"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+      "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "published_at": "Tue, 29 Dec 2026 04:36:52 +0000",
+      "candidate_id": 38,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "tier3単独のため不採用（ロシアの違法マイニング厳罰化の法律で、候補37とは別事実）"
+    }
+  ],
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 1
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 1
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 1
+    },
+    "米財務省": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 2
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "failed",
+      "detail": "HTTP 429"
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 17
+    },
+    "Cointelegraph Japan": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 20
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 5
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 50
+    }
+  },
+  "news_candidate_count": 38,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC -1.10%、 #ETH -1.28%（24時間比）",
+  "part1_md": "【対象日】2026年12月29日（火）\n\n【ヘッドライン】\nReutersによると、イラク沖とホルムズ海峡でそれぞれタンカーが攻撃を受けたとUKMTOが明らかにした一方、原油価格は下落したと報じられました。\n\n【主要なポイント】\n・Reutersによると、FRBの議事録公表を控える中、ドルが約22カ月ぶりの高値に達したと報じられました（Reuters、12月29日）。\n・ホワイトハウスの発表およびReutersの報道によると、トランプ大統領はキューバへの精密攻撃を指示し、同国を「直接的な脅威」だったと述べました。キューバ側の反応や被害の詳細は未確認です（ホワイトハウス、Reuters、12月29日）。\n",
+  "part2_md": "【市場のフロー】\n①【出来事・ニュース】Reutersによると、イラク沖とホルムズ海峡でそれぞれタンカーが攻撃を受けたとUKMTOが明らかにした一方、原油価格は下落したと報じられました（Reuters、12月29日） → 【地政学・マクロの変化】中東情勢の緊張が市場で意識された可能性がある一方、原油価格自体は下落が確認されており、リスク回避の動きが一様ではないとみられます → 【中間市場指標・市場心理】原油価格の下落が報じられる中、リスク選好・回避の心理は交錯した可能性があります → 【暗号通貨価格】 #BTC -1.10%、 #ETH -1.28%（24時間比）で、同時期はやや軟調な値動きでした。\n②【出来事・ニュース】Reutersによると、FRBの議事録公表を控える中、ドルが約22カ月ぶりの高値に達したと報じられました（Reuters、12月29日） → 【地政学・マクロの変化】FRBの金融政策スタンスを見極めようとする動きが市場で意識された可能性があります → 【中間市場指標・市場心理】ドル高が進行したことで、リスク資産への資金配分には慎重な心理が働いた可能性があります → 【暗号通貨価格】 #BTC -1.10%、 #ETH -1.28%（24時間比）で、同時期はETHが上下に振れる場面を伴いつつ、全体として軟調な値動きでした。\n③【出来事・ニュース】ホワイトハウスの発表およびReutersの報道によると、トランプ大統領はキューバへの精密攻撃を指示し、同国を「直接的な脅威」だったと述べました。キューバ側の反応や被害の詳細は未確認です（ホワイトハウス、Reuters、12月29日） → 【暗号通貨価格】 #BTC -1.10%、 #ETH -1.28%（24時間比）で、同時期はBTC・ETHともに下落基調でした。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から上昇しました。\nBase 0.05%プールの参考APRは34.37%→41.89%へ上昇しました（24時間出来高 +22.04%、TVL +0.14%）。\nBase 0.3%プールの参考APRは45.82%→51.34%へ上昇しました（24時間出来高 +11.94%、TVL -0.09%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-1.28%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n中東情勢やキューバを巡る軍事行動の報道、FRBの議事録公表を控えたドル高など、地政学・マクロ両面で不確実性が意識されやすい地合いとなっています。今後は議事録の内容や各地の情勢の推移を見極める必要がありそうです。\n",
+  "numeric_record_md": "【対象日】2026年12月29日（火）\n\n【主要指標】\n・市場全体：時価総額 $1.749兆（¥284.3兆）｜24時間取引高 $481.0億（¥7.82兆）\n・ #BTC：$47,975（約780.0万円）｜24時間比 -1.10%\n　（24時間レンジ $47,676〜$49,240）\n・ #ETH：$1,534（約24.9万円）｜24時間比 -1.28%\n　（24時間レンジ $1,522〜$1,586）\n・ #BNB：$458（約7.45万円）｜24時間比 -0.35%\n・市場心理：Fear & Greed 12（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 55.25%｜ETH 10.74%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2026年12月30日07:37 JST、USD/JPY ¥162.57\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $4.00M vs Base上ETH/USDC $44.48M｜参考：Base上DEX全体 $8.591億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $40.86億（¥6,643億）｜24時間比 -0.71%｜USDCドミナンス 82.9%\n・ ETH/USDC（Base）参考APR：0.05% 41.89%（TVL $4.84M／24h出来高 $11.11M）｜0.3% 51.34%（TVL $71.18M／24h出来高 $33.37M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2026年12月30日07:37 JST\n"
+}
