@@ -1,0 +1,457 @@
+{
+  "target_date_jst": "2027-01-01",
+  "level": "L0",
+  "sections": {
+    "part0_target_date": "2027年1月1日（金）",
+    "part1_headline": "Reutersによると、トランプ大統領はイランへの攻撃について「差し迫ってはいない」と述べた一方、イラン側は地域対話を模索していると報じられました。",
+    "part1_points": "・Reutersによると、Binance Walletはセキュリティ上の問題を受けて暗号資産の中継サービスを一時停止したと報じられました（Reuters、1月1日）。\n・Reutersによると、米国はカナダ製乗用車への関税をさらに引き上げ、貿易摩擦が強まっていると報じられました（Reuters、1月1日）。\n・Reutersによると、メキシコ・コアウイラ州のペメックスのパイプラインで火災が発生したと地元メディアが伝えました。被害・影響の詳細は未確認です（Reuters、1月1日）。",
+    "part1_numeric": "【主要指標】\n・市場全体：時価総額 $1.750兆（¥284.8兆）｜24時間取引高 $382.4億（¥6.22兆）\n・ #BTC：$47,764（約777.3万円）｜24時間比 -3.50%\n　（24時間レンジ $47,400〜$49,656）\n・ #ETH：$1,570（約25.6万円）｜24時間比 -2.08%\n　（24時間レンジ $1,559〜$1,628）\n・ #BNB：$454（約7.38万円）｜24時間比 -2.14%\n・市場心理：Fear & Greed 13（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.97%｜ETH 10.99%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2027年1月2日07:37 JST、USD/JPY ¥162.74",
+    "part2_numeric": "【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $3.00M vs Base上ETH/USDC $39.19M｜参考：Base上DEX全体 $9.851億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $41.63億（¥6,775億）｜24時間比 -0.97%｜USDCドミナンス 83.5%\n・ ETH/USDC（Base）参考APR：0.05% 38.94%（TVL $5.07M／24h出来高 $10.82M）｜0.3% 43.10%（TVL $72.09M／24h出来高 $28.37M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2027年1月2日07:37 JST",
+    "part2_flow": "①【出来事・ニュース】Reutersによると、トランプ大統領はイランへの攻撃について「差し迫ってはいない」と述べた一方、イラン側は地域対話を模索していると報じられました（Reuters、1月1日） → 【地政学・マクロの変化】中東情勢を巡る緊張緩和への期待と警戒が混在する形で意識された可能性があります → 【暗号通貨価格】 #BTC -3.50%、 #ETH -2.08%（24時間比）で、同時期は上値を試す場面もみられたものの、上げ幅を縮小し軟調に推移する形でした。\n②【出来事・ニュース】Reutersによると、米国はカナダ製乗用車への関税をさらに引き上げ、貿易摩擦が強まっていると報じられました（Reuters、1月1日） → 【地政学・マクロの変化】貿易摩擦の再燃によりリスク回避姿勢が強まった可能性があります → 【暗号通貨価格】 #BTC -3.50%、 #ETH -2.08%（24時間比）で、同時期は下落が目立つ展開でした。\n③【出来事・ニュース】Reutersによると、Binance Walletはセキュリティ上の問題を受けて暗号資産の中継サービスを一時停止したと報じられました（Reuters、1月1日） → 【暗号通貨価格】 #BTC -3.50%、 #ETH -2.08%（24時間比）で、同時期は軟調な値動きとなりました。",
+    "lp_comment": "参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは70.14%→38.94%へ低下しました（24時間出来高 -46.49%、TVL -3.62%）。\nBase 0.3%プールの参考APRは64.13%→43.10%へ低下しました（24時間出来高 -34.03%、TVL -1.83%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-2.08%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。",
+    "part2_summary": "地政学・貿易摩擦を巡る報道が相次ぎ、市場心理はやや不透明感を帯びています。今後も関連する動向や規制・セキュリティ面のニュースを注視する必要がありそうです。"
+  },
+  "llm_section_keys": [
+    "part1_headline",
+    "part1_points",
+    "part2_flow",
+    "part2_summary"
+  ],
+  "headline_for_image": "BTC・ETHともに下落、値幅は拡大",
+  "audit_ledger": [
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+      "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+      "published_at": "Fri, 01 Jan 2027 17:47:47 +0000",
+      "candidate_id": 1,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: キューバ政策への世論調査結果で、金利・為替・流動性等への波及経路を説明できない"
+    },
+    {
+      "source": "ホワイトハウス",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+      "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+      "published_at": "Thu, 31 Dec 2026 22:00:24 +0000",
+      "candidate_id": 2,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 共産党統制法に基づく調査指示で、波及経路を説明できない一般的な政治・治安の内容"
+    },
+    {
+      "source": "ホワイトハウス（大統領令等）",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+      "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+      "published_at": "Thu, 31 Dec 2026 22:00:24 +0000",
+      "candidate_id": 3,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 同じtierの候補2と同じ事実（キューバ規制に関する大統領覚書）の重複"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "published_at": "Fri, 01 Jan 2027 19:55:02 GMT",
+      "candidate_id": 4,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: イラン情勢を巡るトランプ大統領の発言とイラン側の対話模索の報道で、地政学リスクの波及経路を説明できるため採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15T2lseUVhc3V3T3gydHEtOVNxUThVSHE1UWduZ0g2YlFNdkFfcklXNVhHZTBBVldNTUthcGM5Q2NkVVdvLVpGUWhGVmV2TkNuTzdHdzdQYngzZw?oc=5",
+      "title": "UBS CoreBBG Euro Inflation Linked Bond 1-10 UCITS EUR dis ETF (FRC3.DE) | Stock Price & Latest News - Reuters",
+      "published_at": "Fri, 01 Jan 2027 19:03:11 GMT",
+      "candidate_id": 5,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別ETF銘柄の株価情報のみで、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSnZuc0VNX1RfaHVnOFFaWlZxOVhCQVZmclFUaVF0dzFMV3NreGkxN1YtdDdmUkxMU2NLX2hzMEVNSkRxdDdIQ1BvVWx3bmpodlVveEdxREZFdw?oc=5",
+      "title": "Global X Stablecoin & Tknstn UCITS ETF USD Acc (TKNX.DE) | Stock Price & Latest News - Reuters",
+      "published_at": "Fri, 01 Jan 2027 18:26:04 GMT",
+      "candidate_id": 6,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別ETF銘柄の株価情報のみで、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+      "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+      "published_at": "Fri, 01 Jan 2027 15:39:31 GMT",
+      "candidate_id": 7,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ポッドキャスト紹介で内容が多岐にわたり波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZG5MdlAzczNTNm1qQVpnRDB6NENTaERPRWstZXZXNElOcTJmbU5BZmlyaVR3MEI3YjlsaHdxczNKZVZ0MzM1UkdBZk11bzhTb1dzNWZRMGViSlpMV3YzLVdCZFpNeHZVRF9FVTQ4cmZsVWplamZnTkFmeWdCdjg2SlNPc1BGWFNRLU1hREtwUQ?oc=5",
+      "title": "OIL.AX - Reuters",
+      "published_at": "Fri, 01 Jan 2027 13:00:59 GMT",
+      "candidate_id": 8,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 見出しだけでは「誰が・何を・どこで」を書けない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
+      "title": "India cuts windfall tax on diesel exports to zero - Reuters",
+      "published_at": "Fri, 01 Jan 2027 12:07:20 GMT",
+      "candidate_id": 9,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 優先して掲載する対象に当たらない（インドの関税措置で産油・海上輸送路・制裁等に該当しない）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+      "title": "Binance Wallet suspends crypto relay services after security incident - Reuters",
+      "published_at": "Fri, 01 Jan 2027 11:54:25 GMT",
+      "candidate_id": 10,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "A: 暗号資産取引所関連サービスのセキュリティ事案の一時停止という直接材料のため採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+      "title": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+      "published_at": "Fri, 01 Jan 2027 10:28:34 GMT",
+      "candidate_id": 11,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、インド株式市場の概況）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+      "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+      "published_at": "Fri, 01 Jan 2027 10:10:54 GMT",
+      "candidate_id": 12,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: 米国のカナダ製自動車への追加関税という通商政策材料で、貿易摩擦の波及経路を説明できるため採用"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+      "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
+      "published_at": "Fri, 01 Jan 2027 10:05:23 GMT",
+      "candidate_id": 13,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、インドルピーの為替動向）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pYncxbm10b0d4dThscWdZVHYyaU9LRGNnUUZnRG13RHMxOW9FNmNYN2dOdllKX1MyQWdpbm9hdTlUaGRSbFp3d1B2QUxoN2NuVDJ0aEFpU00ydVVGSVB6S21yVlRSSzY0OVQ5V3lHNjY?oc=5",
+      "title": "Jutal Offshore Oil Services Ltd (JUTOY.PK) | Stock Price & Latest News - Reuters",
+      "published_at": "Fri, 01 Jan 2027 09:42:34 GMT",
+      "candidate_id": 14,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別銘柄の株価情報のみで、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5VmdMOWxDV0ZhNGcxQ3d0NEhJRnNacFk2RWRuUDBoakNzY0VxX3BRdjhHbnVkWk1vX1ZCN0pKTU5DcXVGVTVIU2h0RDQ2bVVNUWF5UUlhQmI4QTA?oc=5",
+      "title": "QR CME CF Bitcoin Reference Rate FDI Inv no Ext (QBTC11.SA) | Stock Price & Latest News - Reuters",
+      "published_at": "Fri, 01 Jan 2027 08:12:19 GMT",
+      "candidate_id": 15,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別ETF銘柄の株価情報のみで、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHlwYkJCNkkxZVVpVklMc193N3hCc2gyclhPd1A4T24yLTJQRkNYNVJVZFVLdzBhMTlWeFMwdjZJVEtHTHo0WldkV1czQ2JHeTh3Zk13Mk9LeTJEV1dnNm9rbWEyX3pRZ3JlUENDMHo1bTFVaG1nQUNYTmYyR2xrbjU3N2M5YlY2Q1poQUotTVRrWUxYUGlpWEc3aGJzMHlKRjUxMTZ0UjZYY2dWV3BRckpwMlVSSzl6?oc=5",
+      "title": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India - Reuters",
+      "published_at": "Fri, 01 Jan 2027 03:03:44 GMT",
+      "candidate_id": 16,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、インド中銀総裁の発言）"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LZFpVd0RSSGhVM29Fb252TWx0VmE5ZlBPbkFUTkk3dzVVV1Z5ZGIxb3lFV2J2dDFsYVg2MzdJcF81RmlRekxUNks4ckwwWTh2d2Z2LXctZEVOSTNtQURIbG5Fb2Y5MHA5bU8w?oc=5",
+      "title": "Direxion Daily S&P Oil & Gas Exp & Prod Bl 2X ETF (GUSH.A) | Stock Price & Latest News - Reuters",
+      "published_at": "Fri, 01 Jan 2027 02:15:26 GMT",
+      "candidate_id": 17,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 個別ETF銘柄の株価情報のみで、波及経路を説明できない"
+    },
+    {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0Nrek5PdzFUVHFkTU9rOVBxbE9GWlpnY2pHLTJLNGtfUE1kbTlGV1BZQlVOMHNmVTNKUmt5Z2VhaFpVbGtodUtURVBfa09oS0M5aU9LX0tDbVdXWEhycjdYRGdGYU13azBhQjNlM21XRXQ3Ylh5VFZQcE1GS2RfU3lacmljZnRhcGJOUGF4MnF6S3RUZDZsbHFVUm4zNl85X1hlTTFRUG5VajBjUXVrU3FpeDNUbEJFSTZrMw?oc=5",
+      "title": "Fire reported at Pemex pipeline in Mexico's Coahuila state, local media says - Reuters",
+      "published_at": "Thu, 31 Dec 2026 23:10:57 GMT",
+      "candidate_id": 18,
+      "verified_by": "Reuters報道",
+      "decision": "採用",
+      "reason": "B: メキシコのペメックスのパイプライン火災で、産油・輸送施設への被害に関わるため優先して掲載する対象に当たり採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+      "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+      "published_at": "Fri, 01 Jan 2027 20:04:02 +0000",
+      "candidate_id": 19,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 暗号資産VC・流動性ファンドの年間総括記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+      "published_at": "Fri, 01 Jan 2027 18:01:02 +0000",
+      "candidate_id": 20,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 新議会の構成に関する展望記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "published_at": "Fri, 01 Jan 2027 17:13:39 +0000",
+      "candidate_id": 21,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 2026年予想の総括記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "published_at": "Fri, 01 Jan 2027 16:14:13 +0000",
+      "candidate_id": 22,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 採掘難易度低下の分析記事で、候補29とは別事実（AI暗号研究の主張）であり組にならずtier3単独のため不採用"
+    },
+    {
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+      "title": "Prediction market mania: Where do they go from here?",
+      "published_at": "Fri, 01 Jan 2027 15:01:02 +0000",
+      "candidate_id": 23,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 予測市場の展望記事（分析）で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "published_at": "Fri, 01 Jan 2027 13:33:03 +0000",
+      "candidate_id": 24,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ビットコインETFの年間資金動向の分析記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Here’s what happened in crypto today",
+      "published_at": "Fri, 01 Jan 2027 13:31:03 +0000",
+      "candidate_id": 25,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 日次まとめ記事で個別事実を特定できず、tier3単独のため不採用"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/magazine/bitcoins-long-term-security-budget-problem-impending-crisis-or-fud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "ビットコインの送金手数料 値上がりを歓迎する保有者がいる理由",
+      "published_at": "Fri, 01 Jan 2027 12:32:00 +0000",
+      "candidate_id": 26,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 送金手数料を巡る意見記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "published_at": "Fri, 01 Jan 2027 12:20:41 +0000",
+      "candidate_id": 27,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ビットコイン価格動向の分析記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "published_at": "Fri, 01 Jan 2027 11:43:13 +0000",
+      "candidate_id": 28,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: Relayのエクスプロイト疑惑報道で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "イーサリアム財団研究者、AIで暗号研究に進展と主張 専門家はビットコインへの当面の脅威を否定",
+      "published_at": "Fri, 01 Jan 2027 11:12:00 +0000",
+      "candidate_id": 29,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: AIによる暗号研究進展の未検証の主張記事で、候補22とは別事実のため組にならずtier3単独のため不採用"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "株式・ETFトークンの時価総額、2026年に約5倍 何に使う？ 暗号資産業界が描く2027年",
+      "published_at": "Fri, 01 Jan 2027 10:23:00 +0000",
+      "candidate_id": 30,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: 業界経営者への2027年の展望インタビュー記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "暗号資産法案に大統領が3度の拒否権 ポーランド企業がラトビアでEUの認可を取る理由",
+      "published_at": "Fri, 01 Jan 2027 09:38:00 +0000",
+      "candidate_id": 31,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ラトビアでのMiCA認可取得事情の解説記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "ビットコインの署名、従来方式も選べる案を支持 米当局の警告受け開発者が理由を説明",
+      "published_at": "Fri, 01 Jan 2027 08:46:00 +0000",
+      "candidate_id": 32,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "C: ビットコイン署名方式を巡る開発者の見解記事で、tier3単独のため新規項目の根拠にしない"
+    },
+    {
+      "source": "Cointelegraph Japan",
+      "url": "https://cointelegraph.jp/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "NY州、ステーブルコインの上場要件を緩和 条件満たせば個別承認は不要、10営業日前までに通知",
+      "published_at": "Fri, 01 Jan 2027 07:37:00 +0000",
+      "candidate_id": 33,
+      "verified_by": "",
+      "decision": "不採用",
+      "reason": "B: 主要なポイントの順位により上限4項目に入らない（順位外、NY州のステーブルコイン規則見直し）"
+    }
+  ],
+  "reusable_for_summary": [],
+  "news_source_status": {
+    "SEC": {
+      "status": "ok",
+      "raw_count": 25,
+      "kept_count": 0
+    },
+    "FRB": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0
+    },
+    "FRB（speeches）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "FRB（testimony）": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "BLS": {
+      "status": "failed",
+      "detail": "HTTP 403"
+    },
+    "OCC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CFTC": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "金融庁": {
+      "status": "ok",
+      "raw_count": 15,
+      "kept_count": 0
+    },
+    "日本銀行": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 0
+    },
+    "米財務省": {
+      "status": "failed",
+      "detail": "HTTP 404"
+    },
+    "USTR": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "ホワイトハウス": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 2
+    },
+    "ホワイトハウス（大統領令等）": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 1
+    },
+    "ADP": {
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0
+    },
+    "CoinDesk": {
+      "status": "failed",
+      "detail": "HTTP 429"
+    },
+    "Cointelegraph": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 6
+    },
+    "Cointelegraph Japan": {
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 20
+    },
+    "The Block": {
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 4
+    },
+    "Google News (Reuters検索)": {
+      "status": "ok",
+      "raw_count": 50,
+      "kept_count": 43
+    }
+  },
+  "news_candidate_count": 33,
+  "format_normalized": {
+    "part1_points": 0,
+    "part2_flow": 0
+  },
+  "flow_price_fragment": " #BTC -3.50%、 #ETH -2.08%（24時間比）",
+  "part1_md": "【対象日】2027年1月1日（金）\n\n【ヘッドライン】\nReutersによると、トランプ大統領はイランへの攻撃について「差し迫ってはいない」と述べた一方、イラン側は地域対話を模索していると報じられました。\n\n【主要なポイント】\n・Reutersによると、Binance Walletはセキュリティ上の問題を受けて暗号資産の中継サービスを一時停止したと報じられました（Reuters、1月1日）。\n・Reutersによると、米国はカナダ製乗用車への関税をさらに引き上げ、貿易摩擦が強まっていると報じられました（Reuters、1月1日）。\n・Reutersによると、メキシコ・コアウイラ州のペメックスのパイプラインで火災が発生したと地元メディアが伝えました。被害・影響の詳細は未確認です（Reuters、1月1日）。\n",
+  "part2_md": "【市場のフロー】\n①【出来事・ニュース】Reutersによると、トランプ大統領はイランへの攻撃について「差し迫ってはいない」と述べた一方、イラン側は地域対話を模索していると報じられました（Reuters、1月1日） → 【地政学・マクロの変化】中東情勢を巡る緊張緩和への期待と警戒が混在する形で意識された可能性があります → 【暗号通貨価格】 #BTC -3.50%、 #ETH -2.08%（24時間比）で、同時期は上値を試す場面もみられたものの、上げ幅を縮小し軟調に推移する形でした。\n②【出来事・ニュース】Reutersによると、米国はカナダ製乗用車への関税をさらに引き上げ、貿易摩擦が強まっていると報じられました（Reuters、1月1日） → 【地政学・マクロの変化】貿易摩擦の再燃によりリスク回避姿勢が強まった可能性があります → 【暗号通貨価格】 #BTC -3.50%、 #ETH -2.08%（24時間比）で、同時期は下落が目立つ展開でした。\n③【出来事・ニュース】Reutersによると、Binance Walletはセキュリティ上の問題を受けて暗号資産の中継サービスを一時停止したと報じられました（Reuters、1月1日） → 【暗号通貨価格】 #BTC -3.50%、 #ETH -2.08%（24時間比）で、同時期は軟調な値動きとなりました。\n\n【LP運用者向けに一言】\n参考APRは両プールとも前日から低下しました。\nBase 0.05%プールの参考APRは70.14%→38.94%へ低下しました（24時間出来高 -46.49%、TVL -3.62%）。\nBase 0.3%プールの参考APRは64.13%→43.10%へ低下しました（24時間出来高 -34.03%、TVL -1.83%）。\nなお参考APRはプール全体の単純年率換算であり、個別ポジションの実現収益とは異なります。\nETHは24時間比-2.08%と下落中のため、ETH偏り・下限側レンジ外・下落耐性を確認してください。\nV3では価格が設定レンジを外れると手数料が発生しません。\nAPR単独ではレンジ幅を判断できないため、出来高の持続性・レンジ外リスク・ILとあわせた確認が必要です。\n\n【総括】\n地政学・貿易摩擦を巡る報道が相次ぎ、市場心理はやや不透明感を帯びています。今後も関連する動向や規制・セキュリティ面のニュースを注視する必要がありそうです。\n",
+  "numeric_record_md": "【対象日】2027年1月1日（金）\n\n【主要指標】\n・市場全体：時価総額 $1.750兆（¥284.8兆）｜24時間取引高 $382.4億（¥6.22兆）\n・ #BTC：$47,764（約777.3万円）｜24時間比 -3.50%\n　（24時間レンジ $47,400〜$49,656）\n・ #ETH：$1,570（約25.6万円）｜24時間比 -2.08%\n　（24時間レンジ $1,559〜$1,628）\n・ #BNB：$454（約7.38万円）｜24時間比 -2.14%\n・市場心理：Fear & Greed 13（Extreme fear、CoinMarketCap API）\n・ドミナンス：BTC 54.97%｜ETH 10.99%\n・出典・取得時刻：CoinMarketCap API／ExchangeRate-API、2027年1月2日07:37 JST、USD/JPY ¥162.74\n\n【主要指標（詳細）】\n・国内大手2社とBase上ETH/USDCの比較（24時間出来高・参考値）：\n国内2社のETH/JPY現物 $3.00M vs Base上ETH/USDC $39.19M｜参考：Base上DEX全体 $9.851億｜集計範囲・市場構造・取得時刻が異なるため、優劣や倍率の評価は行いません\n・Baseチェーン：TVL $41.63億（¥6,775億）｜24時間比 -0.97%｜USDCドミナンス 83.5%\n・ ETH/USDC（Base）参考APR：0.05% 38.94%（TVL $5.07M／24h出来高 $10.82M）｜0.3% 43.10%（TVL $72.09M／24h出来高 $28.37M）※24時間データの単純年率換算\n・出典・取得時刻：CoinMarketCap API／GeckoTerminal／DefiLlama／ExchangeRate-API／bitFlyer公式API／Coincheck公式API、2027年1月2日07:37 JST\n"
+}
