@@ -1,0 +1,120 @@
+{
+  "target_date_jst": "2027-01-01",
+  "weekday_jp": "金",
+  "date_title": "2027年1月1日（金）暗号通貨・DEX市場概況",
+  "summary": "（シャドー運用中：ヘッドラインはフェーズ2で生成）",
+  "assets": [
+    {
+      "asset": "BTC",
+      "usd": "$47,764",
+      "jpy": "約777.3万円",
+      "change_24h": "-3.50%",
+      "direction": "down"
+    },
+    {
+      "asset": "ETH",
+      "usd": "$1,570",
+      "jpy": "約25.6万円",
+      "change_24h": "-2.08%",
+      "direction": "down"
+    },
+    {
+      "asset": "BNB",
+      "usd": "$454",
+      "jpy": "約7.38万円",
+      "change_24h": "-2.14%",
+      "direction": "down"
+    }
+  ],
+  "intraday_range": {
+    "BTC": {
+      "high": "$49,656",
+      "low": "$47,400",
+      "source": "coinbase",
+      "retrieved_at": "2027-01-02T07:37:59.199185+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": true
+    },
+    "ETH": {
+      "high": "$1,628",
+      "low": "$1,559",
+      "source": "coinbase",
+      "retrieved_at": "2027-01-02T07:37:59.248728+09:00",
+      "representative": true,
+      "inconsistent": false,
+      "notable_move": true
+    },
+    "BNB": {
+      "high": "$466",
+      "low": "$451",
+      "source": "coinbase",
+      "retrieved_at": "2027-01-02T07:37:59.290622+09:00",
+      "representative": false,
+      "inconsistent": false
+    }
+  },
+  "scheduled_events": [],
+  "market": {
+    "fear_greed": {
+      "value": 13,
+      "label": "Extreme fear"
+    },
+    "market_cap": "$1.750兆",
+    "market_cap_jpy": "¥284.8兆",
+    "volume_24h": "$382.4億",
+    "volume_24h_jpy": "¥6.22兆",
+    "btc_dominance": "54.97%",
+    "eth_dominance": "10.99%"
+  },
+  "base": {
+    "tvl": "$41.63億",
+    "tvl_jpy": "¥6,775億",
+    "tvl_change": "-0.97%",
+    "tvl_direction": "down",
+    "dex_volume": "$9.851億",
+    "dex_volume_jpy": "¥1,603億",
+    "dex_volume_eth_usdc": "$39.19M",
+    "dex_volume_eth_usdc_jpy": "¥64億",
+    "usdc_dominance": "83.5%"
+  },
+  "lp": {
+    "pools": [
+      {
+        "name": "Base 0.05%プール",
+        "apr": "38.94%",
+        "tvl": "$5.07M",
+        "volume_24h": "$10.82M",
+        "change_vs_prev": {
+          "apr_change": "-44.48%",
+          "volume_24h_change": "-46.49%",
+          "tvl_change": "-3.62%"
+        }
+      },
+      {
+        "name": "Base 0.3%プール",
+        "apr": "43.10%",
+        "tvl": "$72.09M",
+        "volume_24h": "$28.37M",
+        "change_vs_prev": {
+          "apr_change": "-32.80%",
+          "volume_24h_change": "-34.03%",
+          "tvl_change": "-1.83%"
+        }
+      }
+    ],
+    "check_message": "#ETHが下落中。#ETH偏り・下限側レンジ外・下落耐性を確認"
+  },
+  "domestic": {
+    "bitflyer_eth_24h": "1,401.11 ETH",
+    "coincheck_eth_24h": "511.81 ETH",
+    "combined_eth": "1,912.92 ETH",
+    "combined_usd": "$3.00M",
+    "retrieved_at": "2027-01-02 07:37 JST"
+  },
+  "footer": {
+    "retrieved_at": "2027-01-02 07:37 JST",
+    "usd_jpy": "¥162.74",
+    "sources": "CoinMarketCap API / GeckoTerminal / DefiLlama / ExchangeRate-API / bitFlyer公式API / Coincheck公式API"
+  }
+}
